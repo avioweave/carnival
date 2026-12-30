@@ -72,3 +72,7 @@ The model places the rear swing after the spokes fold and before chair storage. 
 Lewis Moten corrected the shaft location to the back edge of the mast with the cylinder across from it. He recalls the low front jacks under a wall, without the paired front jacks shown earlier. He also corrected the tip disks to lie in the plane of each arch, with bulbs around the edge except at the joint.
 
 He suggested that turning the lowered head may have let the crew remove successive arches from the ground. This revision illustrates that possibility. The number and timing of turns, simulated reach height, division of the hoop, support dimensions and exact hydraulic geometry are artist estimates. The recollections do not establish how the load was distributed or how the original unit was serviced.
+
+## Revision history on video
+
+Lewis Moten recorded [the different iterations of the Sky Stitch model](https://www.youtube.com/watch?v=vR3uCu-1YNA) as the reconstruction moved from his earliest recollection sketches through Revision 9. The video documents how corrections above (hinge locations, the mast and trailer rotation, the rack layout, the crown disassembly sequence) changed the model pass by pass. It is a build log, not additional source evidence about the original 1996 ride.
