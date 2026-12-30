@@ -1,0 +1,955 @@
+{
+ "id": "rock",
+ "name": "Rolling Eyelet",
+ "category": "Rides",
+ "alias": "rocking cage wheel, looping tubs",
+ "mode": "station",
+ "units": 8,
+ "placesPerUnit": 2,
+ "capacity": 16,
+ "tickets": 4,
+ "thrill": 4,
+ "queasiness": 5,
+ "motion": "Drive a single wheel and assign a separate pitch joint to each cage. Limit passenger input to the show interval and center each cage at the dock.",
+ "booth": false,
+ "staff": 2,
+ "showKW": 22,
+ "seconds": {
+  "board": 150,
+  "show": 110,
+  "clear": 95
+ },
+ "batchUnits": 1,
+ "groups": [
+  [
+   1
+  ],
+  [
+   2
+  ],
+  [
+   3
+  ],
+  [
+   4
+  ],
+  [
+   5
+  ],
+  [
+   6
+  ],
+  [
+   7
+  ],
+  [
+   8
+  ]
+ ],
+ "restrictionProfile": null,
+ "restraint": "mesh cage rail",
+ "operatorXZ": [
+  678,
+  329
+ ],
+ "light": "a running outline traces one cage at a time",
+ "palette": "orange purple ivory",
+ "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+ "paths": [
+  {
+   "seat": "01-1",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     394,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "01-2",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     406,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "02-1",
+   "unit": 2,
+   "batch": 2,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     394,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "02-2",
+   "unit": 2,
+   "batch": 2,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     406,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "03-1",
+   "unit": 3,
+   "batch": 3,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     394,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "03-2",
+   "unit": 3,
+   "batch": 3,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     406,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "04-1",
+   "unit": 4,
+   "batch": 4,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     394,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "04-2",
+   "unit": 4,
+   "batch": 4,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     406,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "05-1",
+   "unit": 5,
+   "batch": 5,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     394,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "05-2",
+   "unit": 5,
+   "batch": 5,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     406,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "06-1",
+   "unit": 6,
+   "batch": 6,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     394,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "06-2",
+   "unit": 6,
+   "batch": 6,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     406,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "07-1",
+   "unit": 7,
+   "batch": 7,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     394,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "07-2",
+   "unit": 7,
+   "batch": 7,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     406,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "08-1",
+   "unit": 8,
+   "batch": 8,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     394,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "08-2",
+   "unit": 8,
+   "batch": 8,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     365,
+     327
+    ],
+    [
+     406,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     302
+    ],
+    [
+     436,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  }
+ ],
+ "setup": [
+  {
+   "start": 0,
+   "end": 14,
+   "action": "Park the closed load. Spoke bed with eight ball cages."
+  },
+  {
+   "start": 14,
+   "end": 38,
+   "action": "Show the site changing from reserved to prepared. Reveal support props and mark the work area."
+  },
+  {
+   "start": 38,
+   "end": 70,
+   "action": "Open the narrow dock."
+  },
+  {
+   "start": 70,
+   "end": 112,
+   "action": "Spread the wheel spokes around the axle."
+  },
+  {
+   "start": 112,
+   "end": 158,
+   "action": "Show round cages in contrasting pairs."
+  },
+  {
+   "start": 158,
+   "end": 175,
+   "action": "Dress the gates, light strips and operator position. Cut to the empty preview cycle after external release."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 9,
+   "action": "Clear the guest graph and fade to work lights. Cut to the released work scene."
+  },
+  {
+   "start": 9,
+   "end": 25,
+   "action": "Remove the queue dressing and stow light props."
+  },
+  {
+   "start": 25,
+   "end": 54,
+   "action": "Return passenger pieces to their transport poses. Reverse this reveal \u2014 show round cages in contrasting pairs."
+  },
+  {
+   "start": 54,
+   "end": 80,
+   "action": "Collapse the main silhouette in a slow reverse blend \u2014 spread the wheel spokes around the axle."
+  },
+  {
+   "start": 80,
+   "end": 99,
+   "action": "Close the platform or base layers \u2014 open the narrow dock."
+  },
+  {
+   "start": 99,
+   "end": 110,
+   "action": "Show the closed load with inventory complete. Spoke bed with eight ball cages."
+  }
+ ],
+ "cycle": [
+  {
+   "start": 0,
+   "end": 8,
+   "action": "Close the visible mesh cage rail and freeze admissions"
+  },
+  {
+   "start": 8,
+   "end": 28,
+   "action": "Ease into the first movement"
+  },
+  {
+   "start": 28,
+   "end": 82,
+   "action": "Play the feature motion"
+  },
+  {
+   "start": 82,
+   "end": 103,
+   "action": "Coast toward the home pose"
+  },
+  {
+   "start": 103,
+   "end": 110,
+   "action": "Damp residual motion and confirm the dock pose"
+  }
+ ],
+ "setupMin": 175,
+ "strikeMin": 110,
+ "setupCrew": 4,
+ "strikeCrew": 4
+}

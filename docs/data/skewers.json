@@ -1,0 +1,62 @@
+{
+ "id": "skewers",
+ "name": "Threaded Grill",
+ "alias": "kebab stand",
+ "category": "Food",
+ "tickets": null,
+ "LPGkgPerHour": 1.3,
+ "orderSeconds": 75.0,
+ "staff": 2,
+ "showKW": 1.2,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "orange pine",
+ "light": "a warm counter strip and slow alternating perimeter bulbs",
+ "setup": [
+  {
+   "start": 0,
+   "end": 14,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 14,
+   "end": 51,
+   "action": "Raise the awning and expose metal skewers, vegetable trays, grill bars."
+  },
+  {
+   "start": 51,
+   "end": 76,
+   "action": "Reveal the dressed counter, crew and waiting marks."
+  },
+  {
+   "start": 76,
+   "end": 90,
+   "action": "Set the open state and reveal a warm counter strip and slow alternating perimeter bulbs."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 10,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 10,
+   "end": 32,
+   "action": "Close the service window, clear displayed food and roll away supply bins."
+  },
+  {
+   "start": 32,
+   "end": 55,
+   "action": "Transition to packed inventory for metal skewers, vegetable trays, grill bars."
+  },
+  {
+   "start": 55,
+   "end": 65,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 90,
+ "strikeMin": 65,
+ "setupCrew": 3,
+ "strikeCrew": 3
+}

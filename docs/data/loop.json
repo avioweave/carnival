@@ -1,0 +1,1355 @@
+{
+ "id": "loop",
+ "name": "Loop Stitch",
+ "category": "Rides",
+ "alias": "Zipper, traveling cage boom",
+ "mode": "station",
+ "units": 12,
+ "placesPerUnit": 2,
+ "capacity": 24,
+ "tickets": 5,
+ "thrill": 5,
+ "queasiness": 5,
+ "motion": "Animate the main boom plus a separate racetrack path for carriers. Let each cage pitch as the carrier rounds the end. Ease both motions into the station and damp residual rocking before each exchange.",
+ "booth": true,
+ "staff": 3,
+ "showKW": 62,
+ "seconds": {
+  "board": 210,
+  "show": 105,
+  "clear": 150
+ },
+ "batchUnits": 2,
+ "groups": [
+  [
+   1,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   5,
+   6
+  ],
+  [
+   7,
+   8
+  ],
+  [
+   9,
+   10
+  ],
+  [
+   11,
+   12
+  ]
+ ],
+ "restrictionProfile": null,
+ "restraint": "mesh door with integrated padded bar",
+ "operatorXZ": [
+  678,
+  329
+ ],
+ "light": "twin white streaks round the ends under a slow orange outline",
+ "palette": "orange midnight cyan",
+ "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+ "paths": [
+  {
+   "seat": "01-1",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     342,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     342,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "01-2",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     354,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     354,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "02-1",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     446,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     446,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "02-2",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     458,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     458,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "03-1",
+   "unit": 3,
+   "batch": 2,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     342,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     342,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "03-2",
+   "unit": 3,
+   "batch": 2,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     354,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     354,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "04-1",
+   "unit": 4,
+   "batch": 2,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     446,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     446,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "04-2",
+   "unit": 4,
+   "batch": 2,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     458,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     458,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "05-1",
+   "unit": 5,
+   "batch": 3,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     342,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     342,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "05-2",
+   "unit": 5,
+   "batch": 3,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     354,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     354,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "06-1",
+   "unit": 6,
+   "batch": 3,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     446,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     446,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "06-2",
+   "unit": 6,
+   "batch": 3,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     458,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     458,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "07-1",
+   "unit": 7,
+   "batch": 4,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     342,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     342,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "07-2",
+   "unit": 7,
+   "batch": 4,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     354,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     354,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "08-1",
+   "unit": 8,
+   "batch": 4,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     446,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     446,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "08-2",
+   "unit": 8,
+   "batch": 4,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     458,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     458,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "09-1",
+   "unit": 9,
+   "batch": 5,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     342,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     342,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "09-2",
+   "unit": 9,
+   "batch": 5,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     354,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     354,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "10-1",
+   "unit": 10,
+   "batch": 5,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     446,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     446,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "10-2",
+   "unit": 10,
+   "batch": 5,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     458,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     458,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "11-1",
+   "unit": 11,
+   "batch": 6,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     342,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     342,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "11-2",
+   "unit": 11,
+   "batch": 6,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     313,
+     327
+    ],
+    [
+     354,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     354,
+     302
+    ],
+    [
+     384,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "12-1",
+   "unit": 12,
+   "batch": 6,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     446,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     446,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  },
+  {
+   "seat": "12-2",
+   "unit": 12,
+   "batch": 6,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     170,
+     327
+    ],
+    [
+     417,
+     327
+    ],
+    [
+     458,
+     302
+    ]
+   ],
+   "exit": [
+    [
+     458,
+     302
+    ],
+    [
+     488,
+     353
+    ],
+    [
+     549,
+     353
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "station"
+  }
+ ],
+ "setup": [
+  {
+   "start": 0,
+   "end": 19,
+   "action": "Park the closed load. Single trailer carrying a nested oblong boom and cages."
+  },
+  {
+   "start": 19,
+   "end": 53,
+   "action": "Show the site changing from reserved to prepared. Reveal support props and mark the work area."
+  },
+  {
+   "start": 53,
+   "end": 96,
+   "action": "Spread the station wings and narrow return stair."
+  },
+  {
+   "start": 96,
+   "end": 154,
+   "action": "Show hydraulic lift of the long lattice with visible cylinder travel."
+  },
+  {
+   "start": 154,
+   "end": 216,
+   "action": "Fan out the mesh cars along the two straights and around the ends."
+  },
+  {
+   "start": 216,
+   "end": 240,
+   "action": "Dress the gates, light strips and operator position. Cut to the empty preview cycle after external release."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 13,
+   "action": "Clear the guest graph and fade to work lights. Cut to the released work scene."
+  },
+  {
+   "start": 13,
+   "end": 37,
+   "action": "Remove the queue dressing and stow light props."
+  },
+  {
+   "start": 37,
+   "end": 78,
+   "action": "Return passenger pieces to their transport poses. Reverse this reveal \u2014 fan out the mesh cars along the two straights and around the ends."
+  },
+  {
+   "start": 78,
+   "end": 117,
+   "action": "Collapse the main silhouette in a slow reverse blend \u2014 show hydraulic lift of the long lattice with visible cylinder travel."
+  },
+  {
+   "start": 117,
+   "end": 144,
+   "action": "Close the platform or base layers \u2014 spread the station wings and narrow return stair."
+  },
+  {
+   "start": 144,
+   "end": 160,
+   "action": "Show the closed load with inventory complete. Single trailer carrying a nested oblong boom and cages."
+  }
+ ],
+ "cycle": [
+  {
+   "start": 0,
+   "end": 7,
+   "action": "Close the visible mesh door with integrated padded bar and freeze admissions"
+  },
+  {
+   "start": 7,
+   "end": 26,
+   "action": "Ease into the first movement"
+  },
+  {
+   "start": 26,
+   "end": 79,
+   "action": "Play the feature motion"
+  },
+  {
+   "start": 79,
+   "end": 99,
+   "action": "Coast toward the home pose"
+  },
+  {
+   "start": 99,
+   "end": 105,
+   "action": "Damp residual motion and confirm the dock pose"
+  }
+ ],
+ "setupMin": 240,
+ "strikeMin": 160,
+ "setupCrew": 5,
+ "strikeCrew": 5
+}

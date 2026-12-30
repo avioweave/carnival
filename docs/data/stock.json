@@ -1,0 +1,60 @@
+{
+ "id": "stock",
+ "name": "Prize Pantry",
+ "alias": "prize stock trailer",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 0.4,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "pink orange",
+ "light": "steady task spill with a small state indicator",
+ "setup": [
+  {
+   "start": 0,
+   "end": 5,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 5,
+   "end": 20,
+   "action": "Open side doors and reveal color-coded shelves."
+  },
+  {
+   "start": 20,
+   "end": 30,
+   "action": "Reveal clear sacks, rack shelves, tote bins."
+  },
+  {
+   "start": 30,
+   "end": 35,
+   "action": "Set the open state and reveal steady task spill with a small state indicator."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 4,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 4,
+   "end": 12,
+   "action": "Bag remaining plush and nest carts."
+  },
+  {
+   "start": 12,
+   "end": 21,
+   "action": "Transition to packed inventory for clear sacks, rack shelves, tote bins."
+  },
+  {
+   "start": 21,
+   "end": 25,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 35,
+ "strikeMin": 25,
+ "setupCrew": 2,
+ "strikeCrew": 2
+}

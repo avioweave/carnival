@@ -1,0 +1,62 @@
+{
+ "id": "dunk",
+ "name": "Splash Stitch",
+ "alias": "dunk tank",
+ "category": "Games",
+ "tickets": 3,
+ "attempts": 3,
+ "playSeconds": 60,
+ "staff": 2,
+ "showKW": 0.4,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "cyan yellow",
+ "light": "a two-step border chase, steady play light and a three-second result pulse",
+ "setup": [
+  {
+   "start": 0,
+   "end": 13,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 13,
+   "end": 48,
+   "action": "Open the frontage and show clear tank and screened seat."
+  },
+  {
+   "start": 48,
+   "end": 72,
+   "action": "Reveal the dressed counter, crew and waiting marks."
+  },
+  {
+   "start": 72,
+   "end": 85,
+   "action": "Set the open state and reveal a two-step border chase, steady play light and a three-second result pulse."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 8,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 8,
+   "end": 28,
+   "action": "Clear the last round and return loose props and stock to bins."
+  },
+  {
+   "start": 28,
+   "end": 47,
+   "action": "Transition to packed inventory for clear tank and screened seat."
+  },
+  {
+   "start": 47,
+   "end": 55,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 85,
+ "strikeMin": 55,
+ "setupCrew": 3,
+ "strikeCrew": 3
+}

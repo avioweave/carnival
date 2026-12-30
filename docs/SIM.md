@@ -1,0 +1,15 @@
+# Simulation conventions
+
+[Catalog](../README.md) · [Swing example](SWINGS.md)
+
+The included files describe scene states and animation targets. They contain no rigged 3D models. Run `python3 tools/build.py` in the extracted carnival directory to regenerate the cards and data from the pipe-delimited source records. Keep the supplied images beside them. The browser index opens offline. Rebuild that index with `node tools/index.cjs` with the marked package available.
+
+## Data
+
+- Read catalog.json and then data/{id}.json. Group order in a file is illustrative. A seat such as 03-2 means the second place on unit 3. The first batch is 1. Passenger walking points use the 800 × 449 schematic, X right and Z down. To normalize use ((x−400)/800, (z−201)/449). Fit to the asset's actual walkable mesh. These are unscaled waypoint guides, not collision-free routes or surveyed coordinates.
+- Entry ends at the anchor and exit starts there. For indexed rides each group reuses the same physical dock after the last has cleared. The unit ID follows the car, while its route stays at the station. Recompute the last meter from the doorway and seat bones. Reserve aisle nodes and stagger walkers to avoid clipping. Never walk through a hub, fence or passenger.
+- For a full roster, play board, show and clear. The cycle array partitions show seconds. Setup and strike use minutes from the beginning of each montage. Leave no direct interpolation between transport and live operation. Reserve independent flags for inspection, staff presence, hard hold, restraints, visibility, route readiness and external approval. A held state freezes dispatch pending review. A reset does not restart motion.
+- The gate sketch and control panel are a game HUD. A guest entry request advances to the next assigned batch, a hold pauses the scene and stop ends the preview. Separate operator animation, attendant checks and return traffic. With a clear platform, blend lap props from open to seated and back. Walk-throughs use admission instead. Show a walk-away and companion reunion before recycling guests.
+- A null restrictionProfile means unknown. A future verified profile should include model, serial range, revision, source, accompanied height, solo height, maximum height, per-seat and combined mass, party rules and accessible transfer notes. Do not interpret missing data as approval.
+- Ratings run from 1 (gentle or little sustained turning) to 5 (intense or repeated disorientation). Tickets are relative. Approximate wait from a fresh cycle is floor(people ahead / usable places) × cycle seconds, plus any current residual time. Indexed rides may release some guests earlier. Room and block dispatch can overlap in a later simulation.
+- Use separate lamp channels for task, trim and effect. For a chase at lamp j of N use phase = fract(j/N − elapsed/period). Sweep a smooth bright lobe over a dim persistent base. Offset every other bank by half a period for an alternating pattern. Keep a steady reduced-motion option. Use emissive strips beyond close range and pool a few actual lights.

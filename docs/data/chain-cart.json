@@ -1,0 +1,60 @@
+{
+ "id": "chain-cart",
+ "name": "Chain Cradle",
+ "alias": "swing seat staging and chain racks",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 2,
+ "showKW": 0.0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "red zinc",
+ "light": "reflected midway color and no powered decorative lamps",
+ "setup": [
+  {
+   "start": 0,
+   "end": 7,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 7,
+   "end": 26,
+   "action": "Draw chairs from both side lockers and straighten chain splines radially."
+  },
+  {
+   "start": 26,
+   "end": 38,
+   "action": "Reveal painted buckets, zinc chain and sliding rack."
+  },
+  {
+   "start": 38,
+   "end": 45,
+   "action": "Set the open state and reveal reflected midway color and no powered decorative lamps."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 5,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 5,
+   "end": 18,
+   "action": "Blend chain runs into separate piles and send the seat bundles to rack slots."
+  },
+  {
+   "start": 18,
+   "end": 30,
+   "action": "Transition to packed inventory for painted buckets, zinc chain and sliding rack."
+  },
+  {
+   "start": 30,
+   "end": 35,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 45,
+ "strikeMin": 35,
+ "setupCrew": 3,
+ "strikeCrew": 3
+}

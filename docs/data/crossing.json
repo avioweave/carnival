@@ -1,0 +1,60 @@
+{
+ "id": "crossing",
+ "name": "Cable Hem",
+ "alias": "feeder crossing and cable ramp",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 0.0,
+ "site": "Use a prepared walking surface with clear passage at each end.",
+ "palette": "yellow black",
+ "light": "reflected midway color and no powered decorative lamps",
+ "setup": [
+  {
+   "start": 0,
+   "end": 4,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 4,
+   "end": 14,
+   "action": "Extend the curved bundle and reveal a flush run of ramp modules."
+  },
+  {
+   "start": 14,
+   "end": 21,
+   "action": "Reveal black jacket, ribbed polymer, yellow lid."
+  },
+  {
+   "start": 21,
+   "end": 25,
+   "action": "Set the open state and reveal reflected midway color and no powered decorative lamps."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 3,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 3,
+   "end": 10,
+   "action": "Clear the pedestrian route and replace modules with nested stacks."
+  },
+  {
+   "start": 10,
+   "end": 17,
+   "action": "Transition to packed inventory for black jacket, ribbed polymer, yellow lid."
+  },
+  {
+   "start": 17,
+   "end": 20,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 25,
+ "strikeMin": 20,
+ "setupCrew": 2,
+ "strikeCrew": 2
+}

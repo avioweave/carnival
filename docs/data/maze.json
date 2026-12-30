@@ -1,0 +1,353 @@
+{
+ "id": "maze",
+ "name": "Mirror Weave",
+ "category": "Rides",
+ "alias": "glass house, mirror maze",
+ "mode": "walk",
+ "units": 4,
+ "placesPerUnit": 1,
+ "capacity": 4,
+ "tickets": 2,
+ "thrill": 1,
+ "queasiness": 2,
+ "motion": "Release groups on a path with two optional wrong turns. Give reflections matching poses and stop new groups when the first junction fills.",
+ "booth": false,
+ "staff": 2,
+ "showKW": 4,
+ "seconds": {
+  "board": 20,
+  "show": 155,
+  "clear": 12
+ },
+ "batchUnits": 4,
+ "groups": [
+  [
+   1,
+   2,
+   3,
+   4
+  ]
+ ],
+ "restrictionProfile": null,
+ "restraint": "entry turn and open exit",
+ "operatorXZ": [
+  678,
+  329
+ ],
+ "light": "alternating arches appear to recede into the glass",
+ "palette": "aqua pink silver",
+ "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+ "paths": [
+  {
+   "seat": "01-1",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     128,
+     340
+    ],
+    [
+     128,
+     84
+    ],
+    [
+     260,
+     84
+    ],
+    [
+     260,
+     123
+    ]
+   ],
+   "exit": [
+    [
+     260,
+     123
+    ],
+    [
+     260,
+     288
+    ],
+    [
+     549,
+     318
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-1",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     128,
+     340
+    ],
+    [
+     128,
+     84
+    ],
+    [
+     353,
+     84
+    ],
+    [
+     353,
+     123
+    ]
+   ],
+   "exit": [
+    [
+     353,
+     123
+    ],
+    [
+     353,
+     288
+    ],
+    [
+     549,
+     318
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-1",
+   "unit": 3,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     128,
+     340
+    ],
+    [
+     128,
+     84
+    ],
+    [
+     447,
+     84
+    ],
+    [
+     447,
+     123
+    ]
+   ],
+   "exit": [
+    [
+     447,
+     123
+    ],
+    [
+     447,
+     288
+    ],
+    [
+     549,
+     318
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "04-1",
+   "unit": 4,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     128,
+     340
+    ],
+    [
+     128,
+     84
+    ],
+    [
+     540,
+     84
+    ],
+    [
+     540,
+     123
+    ]
+   ],
+   "exit": [
+    [
+     540,
+     123
+    ],
+    [
+     540,
+     288
+    ],
+    [
+     549,
+     318
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  }
+ ],
+ "setup": [
+  {
+   "start": 0,
+   "end": 10,
+   "action": "Park the closed load. Panel racks inside a fold-out gallery."
+  },
+  {
+   "start": 10,
+   "end": 29,
+   "action": "Show the site changing from reserved to prepared. Reveal support props and mark the work area."
+  },
+  {
+   "start": 29,
+   "end": 52,
+   "action": "Open a flat entrance gallery."
+  },
+  {
+   "start": 52,
+   "end": 83,
+   "action": "Show dividers sliding into a zigzag floor pattern."
+  },
+  {
+   "start": 83,
+   "end": 117,
+   "action": "Uncover mirrors and hang the colored fascia."
+  },
+  {
+   "start": 117,
+   "end": 130,
+   "action": "Dress the gates, light strips and operator position. Cut to the empty preview cycle after external release."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 7,
+   "action": "Clear the guest graph and fade to work lights. Cut to the released work scene."
+  },
+  {
+   "start": 7,
+   "end": 20,
+   "action": "Remove the queue dressing and stow light props."
+  },
+  {
+   "start": 20,
+   "end": 42,
+   "action": "Return passenger pieces to their transport poses. Reverse this reveal \u2014 uncover mirrors and hang the colored fascia."
+  },
+  {
+   "start": 42,
+   "end": 62,
+   "action": "Collapse the main silhouette in a slow reverse blend \u2014 show dividers sliding into a zigzag floor pattern."
+  },
+  {
+   "start": 62,
+   "end": 76,
+   "action": "Close the platform or base layers \u2014 open a flat entrance gallery."
+  },
+  {
+   "start": 76,
+   "end": 85,
+   "action": "Show the closed load with inventory complete. Panel racks inside a fold-out gallery."
+  }
+ ],
+ "cycle": [
+  {
+   "start": 0,
+   "end": 11,
+   "action": "Invite the first steps"
+  },
+  {
+   "start": 11,
+   "end": 39,
+   "action": "Move through the attraction"
+  },
+  {
+   "start": 39,
+   "end": 116,
+   "action": "Feature room or lane"
+  },
+  {
+   "start": 116,
+   "end": 146,
+   "action": "Reach the return area"
+  },
+  {
+   "start": 146,
+   "end": 155,
+   "action": "Pause at the clear point"
+  }
+ ],
+ "setupMin": 130,
+ "strikeMin": 85,
+ "setupCrew": 3,
+ "strikeCrew": 3
+}

@@ -1,0 +1,835 @@
+{
+ "id": "dragon",
+ "name": "Dragon Thread",
+ "category": "Rides",
+ "alias": "kiddie coaster, dragon wagon",
+ "mode": "train",
+ "units": 6,
+ "placesPerUnit": 2,
+ "capacity": 12,
+ "tickets": 3,
+ "thrill": 2,
+ "queasiness": 2,
+ "motion": "Drive a linked train around a compact oval with two low crests. Sample each axle by distance along the same spline. Ease into a full-train platform stop.",
+ "booth": false,
+ "staff": 2,
+ "showKW": 14,
+ "seconds": {
+  "board": 80,
+  "show": 84,
+  "clear": 50
+ },
+ "batchUnits": 6,
+ "groups": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ ],
+ "restrictionProfile": null,
+ "restraint": "two-seat lap bars",
+ "operatorXZ": [
+  678,
+  329
+ ],
+ "light": "a golden chase follows the train through green arches",
+ "palette": "jade orange yellow",
+ "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+ "paths": [
+  {
+   "seat": "01-1",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     196,
+     216
+    ],
+    [
+     210,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     210,
+     193
+    ],
+    [
+     236,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "01-2",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     196,
+     216
+    ],
+    [
+     222,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     222,
+     193
+    ],
+    [
+     236,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-1",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     270,
+     216
+    ],
+    [
+     284,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     284,
+     193
+    ],
+    [
+     310,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-2",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     270,
+     216
+    ],
+    [
+     296,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     296,
+     193
+    ],
+    [
+     310,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-1",
+   "unit": 3,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     343,
+     216
+    ],
+    [
+     357,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     357,
+     193
+    ],
+    [
+     383,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-2",
+   "unit": 3,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     343,
+     216
+    ],
+    [
+     369,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     369,
+     193
+    ],
+    [
+     383,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "04-1",
+   "unit": 4,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     416,
+     216
+    ],
+    [
+     430,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     430,
+     193
+    ],
+    [
+     456,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "04-2",
+   "unit": 4,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     416,
+     216
+    ],
+    [
+     442,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     442,
+     193
+    ],
+    [
+     456,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "05-1",
+   "unit": 5,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     490,
+     216
+    ],
+    [
+     504,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     504,
+     193
+    ],
+    [
+     530,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "05-2",
+   "unit": 5,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     490,
+     216
+    ],
+    [
+     516,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     516,
+     193
+    ],
+    [
+     530,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "06-1",
+   "unit": 6,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     563,
+     216
+    ],
+    [
+     577,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     577,
+     193
+    ],
+    [
+     603,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "06-2",
+   "unit": 6,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     563,
+     216
+    ],
+    [
+     589,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     589,
+     193
+    ],
+    [
+     603,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  }
+ ],
+ "setup": [
+  {
+   "start": 0,
+   "end": 17,
+   "action": "Park the closed load. Track nests around a folded spine and a short train."
+  },
+  {
+   "start": 17,
+   "end": 46,
+   "action": "Show the site changing from reserved to prepared. Reveal support props and mark the work area."
+  },
+  {
+   "start": 46,
+   "end": 84,
+   "action": "Show support bents and station deck opening."
+  },
+  {
+   "start": 84,
+   "end": 134,
+   "action": "Join the illustrated curves with shallow hill sections."
+  },
+  {
+   "start": 134,
+   "end": 189,
+   "action": "Place the articulated dragon cars along the station straight."
+  },
+  {
+   "start": 189,
+   "end": 210,
+   "action": "Dress the gates, light strips and operator position. Cut to the empty preview cycle after external release."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 11,
+   "action": "Clear the guest graph and fade to work lights. Cut to the released work scene."
+  },
+  {
+   "start": 11,
+   "end": 31,
+   "action": "Remove the queue dressing and stow light props."
+  },
+  {
+   "start": 31,
+   "end": 66,
+   "action": "Return passenger pieces to their transport poses. Reverse this reveal \u2014 place the articulated dragon cars along the station straight."
+  },
+  {
+   "start": 66,
+   "end": 99,
+   "action": "Collapse the main silhouette in a slow reverse blend \u2014 join the illustrated curves with shallow hill sections."
+  },
+  {
+   "start": 99,
+   "end": 122,
+   "action": "Close the platform or base layers \u2014 show support bents and station deck opening."
+  },
+  {
+   "start": 122,
+   "end": 135,
+   "action": "Show the closed load with inventory complete. Track nests around a folded spine and a short train."
+  }
+ ],
+ "cycle": [
+  {
+   "start": 0,
+   "end": 6,
+   "action": "Close the visible two-seat lap bars and freeze admissions"
+  },
+  {
+   "start": 6,
+   "end": 21,
+   "action": "Ease into the first movement"
+  },
+  {
+   "start": 21,
+   "end": 63,
+   "action": "Play the feature motion"
+  },
+  {
+   "start": 63,
+   "end": 79,
+   "action": "Coast toward the home pose"
+  },
+  {
+   "start": 79,
+   "end": 84,
+   "action": "Damp residual motion and confirm the dock pose"
+  }
+ ],
+ "setupMin": 210,
+ "strikeMin": 135,
+ "setupCrew": 5,
+ "strikeCrew": 4
+}

@@ -1,0 +1,60 @@
+{
+ "id": "rails",
+ "name": "Queue Quilt",
+ "alias": "switchbacks and gates",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 0.0,
+ "site": "Use a prepared walking surface with clear passage at each end.",
+ "palette": "zinc blue",
+ "light": "reflected midway color and no powered decorative lamps",
+ "setup": [
+  {
+   "start": 0,
+   "end": 4,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 4,
+   "end": 17,
+   "action": "Fan nested rail panels along the queue spline."
+  },
+  {
+   "start": 17,
+   "end": 26,
+   "action": "Reveal galvanized rails and rubber shoes."
+  },
+  {
+   "start": 26,
+   "end": 30,
+   "action": "Set the open state and reveal reflected midway color and no powered decorative lamps."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 3,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 3,
+   "end": 10,
+   "action": "Return panels to a wheeled stack."
+  },
+  {
+   "start": 10,
+   "end": 17,
+   "action": "Transition to packed inventory for galvanized rails and rubber shoes."
+  },
+  {
+   "start": 17,
+   "end": 20,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 30,
+ "strikeMin": 20,
+ "setupCrew": 2,
+ "strikeCrew": 2
+}

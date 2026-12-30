@@ -1,0 +1,60 @@
+{
+ "id": "toilets",
+ "name": "Comfort Row",
+ "alias": "portable toilets and wash point",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 0.0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "blue white",
+ "light": "reflected midway color and no powered decorative lamps",
+ "setup": [
+  {
+   "start": 0,
+   "end": 8,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 8,
+   "end": 31,
+   "action": "Line up the molded cabins and handwash station."
+  },
+  {
+   "start": 31,
+   "end": 47,
+   "action": "Reveal ribbed plastic doors, sinks and indicator slides."
+  },
+  {
+   "start": 47,
+   "end": 55,
+   "action": "Set the open state and reveal reflected midway color and no powered decorative lamps."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 6,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 6,
+   "end": 20,
+   "action": "Swap occupied indicators to closed and reveal the transport rack."
+  },
+  {
+   "start": 20,
+   "end": 34,
+   "action": "Transition to packed inventory for ribbed plastic doors, sinks and indicator slides."
+  },
+  {
+   "start": 34,
+   "end": 40,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 55,
+ "strikeMin": 40,
+ "setupCrew": 3,
+ "strikeCrew": 3
+}

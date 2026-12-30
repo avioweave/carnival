@@ -1,0 +1,488 @@
+{
+ "id": "ghost",
+ "name": "Ghost Thread",
+ "category": "Rides",
+ "alias": "ghost train, haunted dark ride",
+ "mode": "train",
+ "units": 3,
+ "placesPerUnit": 2,
+ "capacity": 6,
+ "tickets": 3,
+ "thrill": 3,
+ "queasiness": 1,
+ "motion": "Release cars into separated scene blocks. Trigger doors, silhouettes and sound by car location. Stop at the return platform with effects fading behind.",
+ "booth": true,
+ "staff": 3,
+ "showKW": 12,
+ "seconds": {
+  "board": 18,
+  "show": 95,
+  "clear": 12
+ },
+ "batchUnits": 1,
+ "groups": [
+  [
+   1
+  ],
+  [
+   2
+  ],
+  [
+   3
+  ]
+ ],
+ "restrictionProfile": null,
+ "restraint": "bench gate",
+ "operatorXZ": [
+  678,
+  329
+ ],
+ "light": "dim window glints and a crawling lantern glow",
+ "palette": "purple green amber",
+ "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+ "paths": [
+  {
+   "seat": "01-1",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     305,
+     216
+    ],
+    [
+     319,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     319,
+     193
+    ],
+    [
+     345,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "01-2",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     305,
+     216
+    ],
+    [
+     331,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     331,
+     193
+    ],
+    [
+     345,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-1",
+   "unit": 2,
+   "batch": 2,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     380,
+     216
+    ],
+    [
+     394,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     193
+    ],
+    [
+     420,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-2",
+   "unit": 2,
+   "batch": 2,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     380,
+     216
+    ],
+    [
+     406,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     193
+    ],
+    [
+     420,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-1",
+   "unit": 3,
+   "batch": 3,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     455,
+     216
+    ],
+    [
+     469,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     469,
+     193
+    ],
+    [
+     495,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-2",
+   "unit": 3,
+   "batch": 3,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     455,
+     216
+    ],
+    [
+     481,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     481,
+     193
+    ],
+    [
+     495,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  }
+ ],
+ "setup": [
+  {
+   "start": 0,
+   "end": 22,
+   "action": "Park the closed load. Folded scenic facade with separate interior flats."
+  },
+  {
+   "start": 22,
+   "end": 59,
+   "action": "Show the site changing from reserved to prepared. Reveal support props and mark the work area."
+  },
+  {
+   "start": 59,
+   "end": 108,
+   "action": "Reveal the return platform and dark floor."
+  },
+  {
+   "start": 108,
+   "end": 173,
+   "action": "Raise false parapets and interior partitions."
+  },
+  {
+   "start": 173,
+   "end": 243,
+   "action": "Show cars on their route and hinged scenery doors."
+  },
+  {
+   "start": 243,
+   "end": 270,
+   "action": "Dress the gates, light strips and operator position. Cut to the empty preview cycle after external release."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 15,
+   "action": "Clear the guest graph and fade to work lights. Cut to the released work scene."
+  },
+  {
+   "start": 15,
+   "end": 44,
+   "action": "Remove the queue dressing and stow light props."
+  },
+  {
+   "start": 44,
+   "end": 93,
+   "action": "Return passenger pieces to their transport poses. Reverse this reveal \u2014 show cars on their route and hinged scenery doors."
+  },
+  {
+   "start": 93,
+   "end": 139,
+   "action": "Collapse the main silhouette in a slow reverse blend \u2014 raise false parapets and interior partitions."
+  },
+  {
+   "start": 139,
+   "end": 171,
+   "action": "Close the platform or base layers \u2014 reveal the return platform and dark floor."
+  },
+  {
+   "start": 171,
+   "end": 190,
+   "action": "Show the closed load with inventory complete. Folded scenic facade with separate interior flats."
+  }
+ ],
+ "cycle": [
+  {
+   "start": 0,
+   "end": 7,
+   "action": "Close the visible bench gate and freeze admissions"
+  },
+  {
+   "start": 7,
+   "end": 24,
+   "action": "Ease into the first movement"
+  },
+  {
+   "start": 24,
+   "end": 71,
+   "action": "Play the feature motion"
+  },
+  {
+   "start": 71,
+   "end": 89,
+   "action": "Coast toward the home pose"
+  },
+  {
+   "start": 89,
+   "end": 95,
+   "action": "Damp residual motion and confirm the dock pose"
+  }
+ ],
+ "setupMin": 270,
+ "strikeMin": 190,
+ "setupCrew": 5,
+ "strikeCrew": 5
+}

@@ -1,0 +1,366 @@
+{
+ "id": "flume",
+ "name": "Waterfall Weft",
+ "category": "Rides",
+ "alias": "portable flume, log ride",
+ "mode": "train",
+ "units": 1,
+ "placesPerUnit": 4,
+ "capacity": 4,
+ "tickets": 4,
+ "thrill": 3,
+ "queasiness": 2,
+ "motion": "Follow a trough spline, blending from bobbing to conveyor motion, a descent and a wake spreading into the catch pool. Ease to a platform stop.",
+ "booth": true,
+ "staff": 4,
+ "showKW": 82,
+ "seconds": {
+  "board": 28,
+  "show": 105,
+  "clear": 16
+ },
+ "batchUnits": 1,
+ "groups": [
+  [
+   1
+  ]
+ ],
+ "restrictionProfile": null,
+ "restraint": "boat seating and station gates",
+ "operatorXZ": [
+  678,
+  329
+ ],
+ "light": "blue edge runners end in a white splash",
+ "palette": "blue green cedar",
+ "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+ "paths": [
+  {
+   "seat": "01-1",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     380,
+     216
+    ],
+    [
+     382,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     382,
+     193
+    ],
+    [
+     420,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "01-2",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     380,
+     216
+    ],
+    [
+     394,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     193
+    ],
+    [
+     420,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "01-3",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     380,
+     216
+    ],
+    [
+     406,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     193
+    ],
+    [
+     420,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "01-4",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     216
+    ],
+    [
+     380,
+     216
+    ],
+    [
+     418,
+     193
+    ]
+   ],
+   "exit": [
+    [
+     418,
+     193
+    ],
+    [
+     420,
+     170
+    ],
+    [
+     590,
+     170
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  }
+ ],
+ "setup": [
+  {
+   "start": 0,
+   "end": 53,
+   "action": "Park the closed load. Nested channels, lift carrier and pump trailer."
+  },
+  {
+   "start": 53,
+   "end": 145,
+   "action": "Show the site changing from reserved to prepared. Reveal support props and mark the work area."
+  },
+  {
+   "start": 145,
+   "end": 264,
+   "action": "Show a lined lower basin and dock."
+  },
+  {
+   "start": 264,
+   "end": 422,
+   "action": "Add raised chute and sloped return."
+  },
+  {
+   "start": 422,
+   "end": 594,
+   "action": "Reveal water level, boats and spray effects."
+  },
+  {
+   "start": 594,
+   "end": 660,
+   "action": "Dress the gates, light strips and operator position. Cut to the empty preview cycle after external release."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 35,
+   "action": "Clear the guest graph and fade to work lights. Cut to the released work scene."
+  },
+  {
+   "start": 35,
+   "end": 101,
+   "action": "Remove the queue dressing and stow light props."
+  },
+  {
+   "start": 101,
+   "end": 216,
+   "action": "Return passenger pieces to their transport poses. Reverse this reveal \u2014 reveal water level, boats and spray effects."
+  },
+  {
+   "start": 216,
+   "end": 321,
+   "action": "Collapse the main silhouette in a slow reverse blend \u2014 add raised chute and sloped return."
+  },
+  {
+   "start": 321,
+   "end": 396,
+   "action": "Close the platform or base layers \u2014 show a lined lower basin and dock."
+  },
+  {
+   "start": 396,
+   "end": 440,
+   "action": "Show the closed load with inventory complete. Nested channels, lift carrier and pump trailer."
+  }
+ ],
+ "cycle": [
+  {
+   "start": 0,
+   "end": 7,
+   "action": "Close the visible boat seating and station gates and freeze admissions"
+  },
+  {
+   "start": 7,
+   "end": 26,
+   "action": "Ease into the first movement"
+  },
+  {
+   "start": 26,
+   "end": 79,
+   "action": "Play the feature motion"
+  },
+  {
+   "start": 79,
+   "end": 99,
+   "action": "Coast toward the home pose"
+  },
+  {
+   "start": 99,
+   "end": 105,
+   "action": "Damp residual motion and confirm the dock pose"
+  }
+ ],
+ "setupMin": 660,
+ "strikeMin": 440,
+ "setupCrew": 9,
+ "strikeCrew": 8
+}

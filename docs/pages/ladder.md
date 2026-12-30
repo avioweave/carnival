@@ -1,0 +1,59 @@
+# Loose Ladder
+
+![rope ladder climb](../art/ladder.webp)
+
+**rope ladder climb** · Games · [Scene data](../data/ladder.json)
+
+> Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
+
+Reach the bell without rolling the ladder over. A fall ends the turn.
+
+**3 tickets** · 1 attempt(s) in a 65 s turn · 2 host(s). Allow another 30 s for turnover. Scores and tickets are relative game values.
+
+### What makes it tricky
+
+The ladder can roll around its center line. The host moves opposite limbs together slowly. The demonstration uses the same equipment and rules as a guest. Show the winning condition before collecting tickets.
+
+### Interaction
+
+Queue at left, claim a free position and start the turn at the play line. At timeout, resolve the last action before the next round. Show the result, hand off any award to the right and restore the play surface. The host faces the line with stock behind. Leave a clear one-person activity bay.
+
+## Art and service notes
+
+- **Inventory** · rope rungs over a padded inflatable.
+- **Palette** · blue yellow. Show a two-step border chase, steady play light and a three-second result pulse.
+- **Surface story** · polished center rungs. Atmosphere cue — no combustion plume.
+- **Sim demand** · 0.4 kW electric · 2 assigned during use. Controls below describe the simulation overlay even on unpowered props.
+
+![Guest and crew layout](../svg/ladder-map.svg)
+
+![Fictional interface](../svg/ladder-panel.svg)
+
+
+## From truck to midway
+
+**Scene budget** · 3 people for 85 min in · 3 people for 55 min out. Elapsed game time, including staging. Each row is a visual transition between modeled states. Engineering work, safety checks and release to service take place off screen.
+
+### Build montage
+
+| min | Scene cue |
+|---|---|
+| 0–13 | Show the packed load at the reserved pitch. |
+| 13–48 | Open the frontage and show rope rungs over a padded inflatable. |
+| 48–72 | Reveal the dressed counter, crew and waiting marks. |
+| 72–85 | Set the open state and reveal a two-step border chase, steady play light and a three-second result pulse. |
+
+### Strike montage
+
+| min | Scene cue |
+|---|---|
+| 0–8 | Stop arrivals and clear the frontage. |
+| 8–28 | Clear the last round and return loose props and stock to bins. |
+| 28–47 | Transition to packed inventory for rope rungs over a padded inflatable. |
+| 47–55 | Show an empty pitch with only surface marks. |
+
+### Placement
+
+Reserve a serviced pitch with a firm frontage and a separate backstage access strip. On approved grass, draw broad support pads, local ground impressions and a level floor independent of the terrain mesh. On hardstand, add rubber shadows and scuff decals. Ground approval is an external scene flag. If absent, show the transport state. No assumed soil capacity or slope tolerance.
+
+[Site and power](../SITE.md) · [Evidence and assumptions](../SOURCES.md) · [Back to midway](../../README.md)

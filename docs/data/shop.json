@@ -1,0 +1,60 @@
+{
+ "id": "shop",
+ "name": "Mending Van",
+ "alias": "mobile workshop",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 4.0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "red steel",
+ "light": "steady task spill with a small state indicator",
+ "setup": [
+  {
+   "start": 0,
+   "end": 7,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 7,
+   "end": 26,
+   "action": "Swing out the tool wall and task lamps."
+  },
+  {
+   "start": 26,
+   "end": 38,
+   "action": "Reveal drawers, vise and storage bins."
+  },
+  {
+   "start": 38,
+   "end": 45,
+   "action": "Set the open state and reveal steady task spill with a small state indicator."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 5,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 5,
+   "end": 18,
+   "action": "Return tool silhouettes to drawers and close the hatch."
+  },
+  {
+   "start": 18,
+   "end": 30,
+   "action": "Transition to packed inventory for drawers, vise and storage bins."
+  },
+  {
+   "start": 30,
+   "end": 35,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 45,
+ "strikeMin": 35,
+ "setupCrew": 2,
+ "strikeCrew": 2
+}

@@ -1,0 +1,60 @@
+{
+ "id": "bunk",
+ "name": "Sleeper Stitch",
+ "alias": "crew bunkhouse",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 7.0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "ivory gray",
+ "light": "steady task spill with a small state indicator",
+ "setup": [
+  {
+   "start": 0,
+   "end": 9,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 9,
+   "end": 34,
+   "action": "Extend step units and shade canopies."
+  },
+  {
+   "start": 34,
+   "end": 51,
+   "action": "Reveal ribbed siding, vents and step treads."
+  },
+  {
+   "start": 51,
+   "end": 60,
+   "action": "Set the open state and reveal steady task spill with a small state indicator."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 8,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 8,
+   "end": 25,
+   "action": "Retract steps and show latched windows."
+  },
+  {
+   "start": 25,
+   "end": 42,
+   "action": "Transition to packed inventory for ribbed siding, vents and step treads."
+  },
+  {
+   "start": 42,
+   "end": 50,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 60,
+ "strikeMin": 50,
+ "setupCrew": 2,
+ "strikeCrew": 2
+}

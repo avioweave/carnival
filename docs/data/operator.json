@@ -1,0 +1,60 @@
+{
+ "id": "operator",
+ "name": "Control Thimble",
+ "alias": "operator kiosk",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 0.5,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "navy cream",
+ "light": "steady task spill with a small state indicator",
+ "setup": [
+  {
+   "start": 0,
+   "end": 6,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 6,
+   "end": 23,
+   "action": "Open glare hood and reveal the selected panel."
+  },
+  {
+   "start": 23,
+   "end": 34,
+   "action": "Reveal glazed shelter, stool, console and radio."
+  },
+  {
+   "start": 34,
+   "end": 40,
+   "action": "Set the open state and reveal steady task spill with a small state indicator."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 4,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 4,
+   "end": 15,
+   "action": "Blank the panel and cover the windows."
+  },
+  {
+   "start": 15,
+   "end": 26,
+   "action": "Transition to packed inventory for glazed shelter, stool, console and radio."
+  },
+  {
+   "start": 26,
+   "end": 30,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 40,
+ "strikeMin": 30,
+ "setupCrew": 2,
+ "strikeCrew": 2
+}

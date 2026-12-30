@@ -1,0 +1,60 @@
+{
+ "id": "trash",
+ "name": "Tidy Thread",
+ "alias": "refuse and recycling stations",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 0.0,
+ "site": "Use a prepared walking surface with clear passage at each end.",
+ "palette": "blue charcoal",
+ "light": "reflected midway color and no powered decorative lamps",
+ "setup": [
+  {
+   "start": 0,
+   "end": 2,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 2,
+   "end": 9,
+   "action": "Place paired bins at the downstream side of tables."
+  },
+  {
+   "start": 9,
+   "end": 13,
+   "action": "Reveal molded wheeled bins and hinged covers."
+  },
+  {
+   "start": 13,
+   "end": 15,
+   "action": "Set the open state and reveal reflected midway color and no powered decorative lamps."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 2,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 2,
+   "end": 5,
+   "action": "Swap full liners for closed transport bins."
+  },
+  {
+   "start": 5,
+   "end": 8,
+   "action": "Transition to packed inventory for molded wheeled bins and hinged covers."
+  },
+  {
+   "start": 8,
+   "end": 10,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 15,
+ "strikeMin": 10,
+ "setupCrew": 1,
+ "strikeCrew": 1
+}

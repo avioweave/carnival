@@ -1,0 +1,60 @@
+{
+ "id": "tickets",
+ "name": "Ticket Loom",
+ "alias": "ticket wagon",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 2,
+ "showKW": 2.0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "scarlet white",
+ "light": "steady task spill with a small state indicator",
+ "setup": [
+  {
+   "start": 0,
+   "end": 7,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 7,
+   "end": 26,
+   "action": "Lift window shutters and roll out the switchback rails."
+  },
+  {
+   "start": 26,
+   "end": 38,
+   "action": "Reveal ticket rolls, tear edge, drawer."
+  },
+  {
+   "start": 38,
+   "end": 45,
+   "action": "Set the open state and reveal steady task spill with a small state indicator."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 4,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 4,
+   "end": 15,
+   "action": "Retract the till drawer and blank the display."
+  },
+  {
+   "start": 15,
+   "end": 26,
+   "action": "Transition to packed inventory for ticket rolls, tear edge, drawer."
+  },
+  {
+   "start": 26,
+   "end": 30,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 45,
+ "strikeMin": 30,
+ "setupCrew": 2,
+ "strikeCrew": 2
+}

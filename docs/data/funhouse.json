@@ -1,0 +1,353 @@
+{
+ "id": "funhouse",
+ "name": "Crooked Hem",
+ "category": "Rides",
+ "alias": "fun house, crazy house",
+ "mode": "walk",
+ "units": 4,
+ "placesPerUnit": 1,
+ "capacity": 4,
+ "tickets": 3,
+ "thrill": 2,
+ "queasiness": 2,
+ "motion": "Admit a small party when the first room clears. Loop an optical drum, crooked mirrors and a wobble bridge. Hold the last turn until the slide landing clears.",
+ "booth": false,
+ "staff": 2,
+ "showKW": 8,
+ "seconds": {
+  "board": 15,
+  "show": 120,
+  "clear": 10
+ },
+ "batchUnits": 4,
+ "groups": [
+  [
+   1,
+   2,
+   3,
+   4
+  ]
+ ],
+ "restrictionProfile": null,
+ "restraint": "walk-through portals",
+ "operatorXZ": [
+  678,
+  329
+ ],
+ "light": "bulbs run the wrong way around crooked windows",
+ "palette": "coral lemon blue",
+ "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+ "paths": [
+  {
+   "seat": "01-1",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     128,
+     340
+    ],
+    [
+     128,
+     84
+    ],
+    [
+     260,
+     84
+    ],
+    [
+     260,
+     123
+    ]
+   ],
+   "exit": [
+    [
+     260,
+     123
+    ],
+    [
+     260,
+     288
+    ],
+    [
+     549,
+     318
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-1",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     128,
+     340
+    ],
+    [
+     128,
+     84
+    ],
+    [
+     353,
+     84
+    ],
+    [
+     353,
+     123
+    ]
+   ],
+   "exit": [
+    [
+     353,
+     123
+    ],
+    [
+     353,
+     288
+    ],
+    [
+     549,
+     318
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-1",
+   "unit": 3,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     128,
+     340
+    ],
+    [
+     128,
+     84
+    ],
+    [
+     447,
+     84
+    ],
+    [
+     447,
+     123
+    ]
+   ],
+   "exit": [
+    [
+     447,
+     123
+    ],
+    [
+     447,
+     288
+    ],
+    [
+     549,
+     318
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "04-1",
+   "unit": 4,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     128,
+     340
+    ],
+    [
+     128,
+     84
+    ],
+    [
+     540,
+     84
+    ],
+    [
+     540,
+     123
+    ]
+   ],
+   "exit": [
+    [
+     540,
+     123
+    ],
+    [
+     540,
+     288
+    ],
+    [
+     549,
+     318
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  }
+ ],
+ "setup": [
+  {
+   "start": 0,
+   "end": 12,
+   "action": "Park the closed load. Two story folding facade trailer."
+  },
+  {
+   "start": 12,
+   "end": 33,
+   "action": "Show the site changing from reserved to prepared. Reveal support props and mark the work area."
+  },
+  {
+   "start": 33,
+   "end": 60,
+   "action": "Draw the porch out and open the side walls."
+  },
+  {
+   "start": 60,
+   "end": 96,
+   "action": "Show upper scenery rising over the balcony."
+  },
+  {
+   "start": 96,
+   "end": 135,
+   "action": "Extend the slide and reveal the interior room dividers."
+  },
+  {
+   "start": 135,
+   "end": 150,
+   "action": "Dress the gates, light strips and operator position. Cut to the empty preview cycle after external release."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 8,
+   "action": "Clear the guest graph and fade to work lights. Cut to the released work scene."
+  },
+  {
+   "start": 8,
+   "end": 23,
+   "action": "Remove the queue dressing and stow light props."
+  },
+  {
+   "start": 23,
+   "end": 49,
+   "action": "Return passenger pieces to their transport poses. Reverse this reveal \u2014 extend the slide and reveal the interior room dividers."
+  },
+  {
+   "start": 49,
+   "end": 73,
+   "action": "Collapse the main silhouette in a slow reverse blend \u2014 show upper scenery rising over the balcony."
+  },
+  {
+   "start": 73,
+   "end": 90,
+   "action": "Close the platform or base layers \u2014 draw the porch out and open the side walls."
+  },
+  {
+   "start": 90,
+   "end": 100,
+   "action": "Show the closed load with inventory complete. Two story folding facade trailer."
+  }
+ ],
+ "cycle": [
+  {
+   "start": 0,
+   "end": 8,
+   "action": "Invite the first steps"
+  },
+  {
+   "start": 8,
+   "end": 30,
+   "action": "Move through the attraction"
+  },
+  {
+   "start": 30,
+   "end": 90,
+   "action": "Feature room or lane"
+  },
+  {
+   "start": 90,
+   "end": 113,
+   "action": "Reach the return area"
+  },
+  {
+   "start": 113,
+   "end": 120,
+   "action": "Pause at the clear point"
+  }
+ ],
+ "setupMin": 150,
+ "strikeMin": 100,
+ "setupCrew": 4,
+ "strikeCrew": 4
+}

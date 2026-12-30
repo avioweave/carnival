@@ -1,0 +1,60 @@
+{
+ "id": "dining",
+ "name": "Table Weave",
+ "alias": "picnic canopy",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 0.5,
+ "site": "Use a prepared walking surface with clear passage at each end.",
+ "palette": "green cream",
+ "light": "steady task spill with a small state indicator",
+ "setup": [
+  {
+   "start": 0,
+   "end": 13,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 13,
+   "end": 48,
+   "action": "Unfold the roof silhouette and fan tables into rows."
+  },
+  {
+   "start": 48,
+   "end": 72,
+   "action": "Reveal wood tops, folding legs and fabric roof."
+  },
+  {
+   "start": 72,
+   "end": 85,
+   "action": "Set the open state and reveal steady task spill with a small state indicator."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 9,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 9,
+   "end": 30,
+   "action": "Stack benches on the table wagon."
+  },
+  {
+   "start": 30,
+   "end": 51,
+   "action": "Transition to packed inventory for wood tops, folding legs and fabric roof."
+  },
+  {
+   "start": 51,
+   "end": 60,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 85,
+ "strikeMin": 60,
+ "setupCrew": 4,
+ "strikeCrew": 4
+}

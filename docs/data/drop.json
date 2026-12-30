@@ -1,0 +1,1065 @@
+{
+ "id": "drop",
+ "name": "Dropped Stitch",
+ "category": "Rides",
+ "alias": "drop tower, free fall",
+ "mode": "rows",
+ "units": 4,
+ "placesPerUnit": 4,
+ "capacity": 16,
+ "tickets": 5,
+ "thrill": 5,
+ "queasiness": 2,
+ "motion": "Raise the seat ring on its guide, pause, play a fast descent with an eased bottom transition and a small rebound. Dock flush to the deck.",
+ "booth": true,
+ "staff": 3,
+ "showKW": 70,
+ "seconds": {
+  "board": 110,
+  "show": 67,
+  "clear": 65
+ },
+ "batchUnits": 4,
+ "groups": [
+  [
+   1,
+   2,
+   3,
+   4
+  ]
+ ],
+ "restrictionProfile": null,
+ "restraint": "individual shoulder yokes",
+ "operatorXZ": [
+  678,
+  329
+ ],
+ "light": "an amber ladder builds upward then a white curtain falls",
+ "palette": "violet white gold",
+ "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+ "paths": [
+  {
+   "seat": "01-1",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     136
+    ],
+    [
+     380,
+     136
+    ],
+    [
+     382,
+     113
+    ]
+   ],
+   "exit": [
+    [
+     382,
+     113
+    ],
+    [
+     420,
+     90
+    ],
+    [
+     590,
+     90
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "01-2",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     136
+    ],
+    [
+     380,
+     136
+    ],
+    [
+     394,
+     113
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     113
+    ],
+    [
+     420,
+     90
+    ],
+    [
+     590,
+     90
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "01-3",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     136
+    ],
+    [
+     380,
+     136
+    ],
+    [
+     406,
+     113
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     113
+    ],
+    [
+     420,
+     90
+    ],
+    [
+     590,
+     90
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "01-4",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     136
+    ],
+    [
+     380,
+     136
+    ],
+    [
+     418,
+     113
+    ]
+   ],
+   "exit": [
+    [
+     418,
+     113
+    ],
+    [
+     420,
+     90
+    ],
+    [
+     590,
+     90
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-1",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     196
+    ],
+    [
+     380,
+     196
+    ],
+    [
+     382,
+     173
+    ]
+   ],
+   "exit": [
+    [
+     382,
+     173
+    ],
+    [
+     420,
+     150
+    ],
+    [
+     590,
+     150
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-2",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     196
+    ],
+    [
+     380,
+     196
+    ],
+    [
+     394,
+     173
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     173
+    ],
+    [
+     420,
+     150
+    ],
+    [
+     590,
+     150
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-3",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     196
+    ],
+    [
+     380,
+     196
+    ],
+    [
+     406,
+     173
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     173
+    ],
+    [
+     420,
+     150
+    ],
+    [
+     590,
+     150
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-4",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     196
+    ],
+    [
+     380,
+     196
+    ],
+    [
+     418,
+     173
+    ]
+   ],
+   "exit": [
+    [
+     418,
+     173
+    ],
+    [
+     420,
+     150
+    ],
+    [
+     590,
+     150
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-1",
+   "unit": 3,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     256
+    ],
+    [
+     380,
+     256
+    ],
+    [
+     382,
+     233
+    ]
+   ],
+   "exit": [
+    [
+     382,
+     233
+    ],
+    [
+     420,
+     210
+    ],
+    [
+     590,
+     210
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-2",
+   "unit": 3,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     256
+    ],
+    [
+     380,
+     256
+    ],
+    [
+     394,
+     233
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     233
+    ],
+    [
+     420,
+     210
+    ],
+    [
+     590,
+     210
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-3",
+   "unit": 3,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     256
+    ],
+    [
+     380,
+     256
+    ],
+    [
+     406,
+     233
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     233
+    ],
+    [
+     420,
+     210
+    ],
+    [
+     590,
+     210
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-4",
+   "unit": 3,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     256
+    ],
+    [
+     380,
+     256
+    ],
+    [
+     418,
+     233
+    ]
+   ],
+   "exit": [
+    [
+     418,
+     233
+    ],
+    [
+     420,
+     210
+    ],
+    [
+     590,
+     210
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "04-1",
+   "unit": 4,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     316
+    ],
+    [
+     380,
+     316
+    ],
+    [
+     382,
+     293
+    ]
+   ],
+   "exit": [
+    [
+     382,
+     293
+    ],
+    [
+     420,
+     270
+    ],
+    [
+     590,
+     270
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "04-2",
+   "unit": 4,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     316
+    ],
+    [
+     380,
+     316
+    ],
+    [
+     394,
+     293
+    ]
+   ],
+   "exit": [
+    [
+     394,
+     293
+    ],
+    [
+     420,
+     270
+    ],
+    [
+     590,
+     270
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "04-3",
+   "unit": 4,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     316
+    ],
+    [
+     380,
+     316
+    ],
+    [
+     406,
+     293
+    ]
+   ],
+   "exit": [
+    [
+     406,
+     293
+    ],
+    [
+     420,
+     270
+    ],
+    [
+     590,
+     270
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "04-4",
+   "unit": 4,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     316
+    ],
+    [
+     380,
+     316
+    ],
+    [
+     418,
+     293
+    ]
+   ],
+   "exit": [
+    [
+     418,
+     293
+    ],
+    [
+     420,
+     270
+    ],
+    [
+     590,
+     270
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  }
+ ],
+ "setup": [
+  {
+   "start": 0,
+   "end": 23,
+   "action": "Park the closed load. Nested mast lying over a tandem bed."
+  },
+  {
+   "start": 23,
+   "end": 63,
+   "action": "Show the site changing from reserved to prepared. Reveal support props and mark the work area."
+  },
+  {
+   "start": 63,
+   "end": 114,
+   "action": "Unfold the platform corners."
+  },
+  {
+   "start": 114,
+   "end": 182,
+   "action": "Animate the mast lifting and extending in sections."
+  },
+  {
+   "start": 182,
+   "end": 256,
+   "action": "Reveal four linked banks of seats around the base."
+  },
+  {
+   "start": 256,
+   "end": 285,
+   "action": "Dress the gates, light strips and operator position. Cut to the empty preview cycle after external release."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 15,
+   "action": "Clear the guest graph and fade to work lights. Cut to the released work scene."
+  },
+  {
+   "start": 15,
+   "end": 43,
+   "action": "Remove the queue dressing and stow light props."
+  },
+  {
+   "start": 43,
+   "end": 91,
+   "action": "Return passenger pieces to their transport poses. Reverse this reveal \u2014 reveal four linked banks of seats around the base."
+  },
+  {
+   "start": 91,
+   "end": 135,
+   "action": "Collapse the main silhouette in a slow reverse blend \u2014 animate the mast lifting and extending in sections."
+  },
+  {
+   "start": 135,
+   "end": 166,
+   "action": "Close the platform or base layers \u2014 unfold the platform corners."
+  },
+  {
+   "start": 166,
+   "end": 185,
+   "action": "Show the closed load with inventory complete. Nested mast lying over a tandem bed."
+  }
+ ],
+ "cycle": [
+  {
+   "start": 0,
+   "end": 5,
+   "action": "Close the visible individual shoulder yokes and freeze admissions"
+  },
+  {
+   "start": 5,
+   "end": 17,
+   "action": "Ease into the first movement"
+  },
+  {
+   "start": 17,
+   "end": 50,
+   "action": "Play the feature motion"
+  },
+  {
+   "start": 50,
+   "end": 63,
+   "action": "Coast toward the home pose"
+  },
+  {
+   "start": 63,
+   "end": 67,
+   "action": "Damp residual motion and confirm the dock pose"
+  }
+ ],
+ "setupMin": 285,
+ "strikeMin": 185,
+ "setupCrew": 6,
+ "strikeCrew": 5
+}

@@ -1,0 +1,298 @@
+{
+ "id": "slide",
+ "name": "Ribbon Rapids",
+ "category": "Rides",
+ "alias": "super slide, sack slide",
+ "mode": "slide",
+ "units": 3,
+ "placesPerUnit": 1,
+ "capacity": 3,
+ "tickets": 2,
+ "thrill": 2,
+ "queasiness": 1,
+ "motion": "Meter the top landing into three lanes. Animate a seated mat following a downhill spline, ease along the flat apron and send mats back to the return rack.",
+ "booth": false,
+ "staff": 3,
+ "showKW": 2,
+ "seconds": {
+  "board": 15,
+  "show": 36,
+  "clear": 9
+ },
+ "batchUnits": 3,
+ "groups": [
+  [
+   1,
+   2,
+   3
+  ]
+ ],
+ "restrictionProfile": null,
+ "restraint": "lane release and mat",
+ "operatorXZ": [
+  678,
+  329
+ ],
+ "light": "uphill rail chase followed by three downhill ribbons",
+ "palette": "yellow pink blue",
+ "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+ "paths": [
+  {
+   "seat": "01-1",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     128,
+     340
+    ],
+    [
+     128,
+     84
+    ],
+    [
+     260,
+     84
+    ],
+    [
+     260,
+     123
+    ]
+   ],
+   "exit": [
+    [
+     260,
+     123
+    ],
+    [
+     260,
+     288
+    ],
+    [
+     549,
+     318
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-1",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     128,
+     340
+    ],
+    [
+     128,
+     84
+    ],
+    [
+     400,
+     84
+    ],
+    [
+     400,
+     123
+    ]
+   ],
+   "exit": [
+    [
+     400,
+     123
+    ],
+    [
+     400,
+     288
+    ],
+    [
+     549,
+     318
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-1",
+   "unit": 3,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     128,
+     340
+    ],
+    [
+     128,
+     84
+    ],
+    [
+     540,
+     84
+    ],
+    [
+     540,
+     123
+    ]
+   ],
+   "exit": [
+    [
+     540,
+     123
+    ],
+    [
+     540,
+     288
+    ],
+    [
+     549,
+     318
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  }
+ ],
+ "setup": [
+  {
+   "start": 0,
+   "end": 10,
+   "action": "Park the closed load. Stacked fiberglass flumes with folding stair trailer."
+  },
+  {
+   "start": 10,
+   "end": 28,
+   "action": "Show the site changing from reserved to prepared. Reveal support props and mark the work area."
+  },
+  {
+   "start": 28,
+   "end": 50,
+   "action": "Unfold the runout and stair base."
+  },
+  {
+   "start": 50,
+   "end": 80,
+   "action": "Elevate the nested hill silhouette."
+  },
+  {
+   "start": 80,
+   "end": 112,
+   "action": "Extend lane panels and expose the top awning."
+  },
+  {
+   "start": 112,
+   "end": 125,
+   "action": "Dress the gates, light strips and operator position. Cut to the empty preview cycle after external release."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 6,
+   "action": "Clear the guest graph and fade to work lights. Cut to the released work scene."
+  },
+  {
+   "start": 6,
+   "end": 18,
+   "action": "Remove the queue dressing and stow light props."
+  },
+  {
+   "start": 18,
+   "end": 39,
+   "action": "Return passenger pieces to their transport poses. Reverse this reveal \u2014 extend lane panels and expose the top awning."
+  },
+  {
+   "start": 39,
+   "end": 58,
+   "action": "Collapse the main silhouette in a slow reverse blend \u2014 elevate the nested hill silhouette."
+  },
+  {
+   "start": 58,
+   "end": 72,
+   "action": "Close the platform or base layers \u2014 unfold the runout and stair base."
+  },
+  {
+   "start": 72,
+   "end": 80,
+   "action": "Show the closed load with inventory complete. Stacked fiberglass flumes with folding stair trailer."
+  }
+ ],
+ "cycle": [
+  {
+   "start": 0,
+   "end": 3,
+   "action": "Invite the first steps"
+  },
+  {
+   "start": 3,
+   "end": 9,
+   "action": "Move through the attraction"
+  },
+  {
+   "start": 9,
+   "end": 27,
+   "action": "Feature room or lane"
+  },
+  {
+   "start": 27,
+   "end": 34,
+   "action": "Reach the return area"
+  },
+  {
+   "start": 34,
+   "end": 36,
+   "action": "Pause at the clear point"
+  }
+ ],
+ "setupMin": 125,
+ "strikeMin": 80,
+ "setupCrew": 4,
+ "strikeCrew": 3
+}

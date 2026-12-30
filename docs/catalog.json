@@ -1,0 +1,2711 @@
+[
+  {
+    "id": "sky-stitch",
+    "name": "Sky Stitch",
+    "category": "Rides",
+    "alias": "chain swings, Yo-Yo, chair swing",
+    "mode": "ring",
+    "units": 32,
+    "placesPerUnit": 1,
+    "capacity": 32,
+    "tickets": 4,
+    "thrill": 3,
+    "queasiness": 3,
+    "booth": true,
+    "staff": 2,
+    "showKW": 65,
+    "seconds": {
+      "board": 95,
+      "show": 105,
+      "clear": 65
+    },
+    "batchUnits": 32,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "individual chain clip and lap strap",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "aqua coral gold",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 180,
+    "strikeMin": 110,
+    "setupCrew": 5,
+    "strikeCrew": 4
+  },
+  {
+    "id": "roulette",
+    "name": "Roulette Rosette",
+    "category": "Rides",
+    "alias": "Casino variant, Trabant, satellite wheel",
+    "mode": "ring",
+    "units": 16,
+    "placesPerUnit": 2,
+    "capacity": 32,
+    "tickets": 4,
+    "thrill": 4,
+    "queasiness": 4,
+    "booth": true,
+    "staff": 2,
+    "showKW": 48,
+    "seconds": {
+      "board": 90,
+      "show": 110,
+      "clear": 55
+    },
+    "batchUnits": 16,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "paired lap rail",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "scarlet black ivory",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 210,
+    "strikeMin": 125,
+    "setupCrew": 5,
+    "strikeCrew": 4
+  },
+  {
+    "id": "coil",
+    "name": "Coil Twist",
+    "category": "Rides",
+    "alias": "Cobra family, cluster spinner",
+    "mode": "cluster",
+    "units": 12,
+    "placesPerUnit": 2,
+    "capacity": 24,
+    "tickets": 4,
+    "thrill": 4,
+    "queasiness": 5,
+    "booth": true,
+    "staff": 2,
+    "showKW": 55,
+    "seconds": {
+      "board": 90,
+      "show": 100,
+      "clear": 50
+    },
+    "batchUnits": 12,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "swing-down bench rail",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "lime plum silver",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 240,
+    "strikeMin": 145,
+    "setupCrew": 6,
+    "strikeCrew": 5
+  },
+  {
+    "id": "egg",
+    "name": "Egg Whisk",
+    "category": "Rides",
+    "alias": "egg scrambler, twist, grass cutter",
+    "mode": "cluster",
+    "units": 12,
+    "placesPerUnit": 3,
+    "capacity": 36,
+    "tickets": 4,
+    "thrill": 3,
+    "queasiness": 4,
+    "booth": false,
+    "staff": 2,
+    "showKW": 28,
+    "seconds": {
+      "board": 90,
+      "show": 110,
+      "clear": 55
+    },
+    "batchUnits": 12,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "side gate and shared rail",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "chrome cherry turquoise",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 135,
+    "strikeMin": 90,
+    "setupCrew": 4,
+    "strikeCrew": 4
+  },
+  {
+    "id": "loop",
+    "name": "Loop Stitch",
+    "category": "Rides",
+    "alias": "Zipper, traveling cage boom",
+    "mode": "station",
+    "units": 12,
+    "placesPerUnit": 2,
+    "capacity": 24,
+    "tickets": 5,
+    "thrill": 5,
+    "queasiness": 5,
+    "booth": true,
+    "staff": 3,
+    "showKW": 62,
+    "seconds": {
+      "board": 210,
+      "show": 105,
+      "clear": 150
+    },
+    "batchUnits": 2,
+    "groups": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "mesh door with integrated padded bar",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "orange midnight cyan",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 240,
+    "strikeMin": 160,
+    "setupCrew": 5,
+    "strikeCrew": 5
+  },
+  {
+    "id": "wheel",
+    "name": "Bobbin Wheel",
+    "category": "Rides",
+    "alias": "Ferris wheel, gondola wheel",
+    "mode": "station",
+    "units": 12,
+    "placesPerUnit": 4,
+    "capacity": 48,
+    "tickets": 4,
+    "thrill": 2,
+    "queasiness": 1,
+    "booth": true,
+    "staff": 3,
+    "showKW": 26,
+    "seconds": {
+      "board": 240,
+      "show": 165,
+      "clear": 144
+    },
+    "batchUnits": 1,
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        9
+      ],
+      [
+        10
+      ],
+      [
+        11
+      ],
+      [
+        12
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "cabin door and seated rail",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "royal blue ivory gold",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 360,
+    "strikeMin": 220,
+    "setupCrew": 6,
+    "strikeCrew": 6
+  },
+  {
+    "id": "ship",
+    "name": "Shuttle Ship",
+    "category": "Rides",
+    "alias": "pirate ship, swinging galleon",
+    "mode": "rows",
+    "units": 6,
+    "placesPerUnit": 4,
+    "capacity": 24,
+    "tickets": 3,
+    "thrill": 3,
+    "queasiness": 3,
+    "booth": false,
+    "staff": 2,
+    "showKW": 24,
+    "seconds": {
+      "board": 80,
+      "show": 105,
+      "clear": 50
+    },
+    "batchUnits": 6,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "row lap bars",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "burgundy brass ocean",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 150,
+    "strikeMin": 95,
+    "setupCrew": 4,
+    "strikeCrew": 4
+  },
+  {
+    "id": "carousel",
+    "name": "Satin Carousel",
+    "category": "Rides",
+    "alias": "merry-go-round, galloper",
+    "mode": "ring",
+    "units": 24,
+    "placesPerUnit": 1,
+    "capacity": 24,
+    "tickets": 3,
+    "thrill": 1,
+    "queasiness": 1,
+    "booth": false,
+    "staff": 2,
+    "showKW": 16,
+    "seconds": {
+      "board": 100,
+      "show": 125,
+      "clear": 75
+    },
+    "batchUnits": 24,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "mount belt or carriage entry",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "cream ruby gold",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 300,
+    "strikeMin": 200,
+    "setupCrew": 6,
+    "strikeCrew": 5
+  },
+  {
+    "id": "dragon",
+    "name": "Dragon Thread",
+    "category": "Rides",
+    "alias": "kiddie coaster, dragon wagon",
+    "mode": "train",
+    "units": 6,
+    "placesPerUnit": 2,
+    "capacity": 12,
+    "tickets": 3,
+    "thrill": 2,
+    "queasiness": 2,
+    "booth": false,
+    "staff": 2,
+    "showKW": 14,
+    "seconds": {
+      "board": 80,
+      "show": 84,
+      "clear": 50
+    },
+    "batchUnits": 6,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "two-seat lap bars",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "jade orange yellow",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 210,
+    "strikeMin": 135,
+    "setupCrew": 5,
+    "strikeCrew": 4
+  },
+  {
+    "id": "funhouse",
+    "name": "Crooked Hem",
+    "category": "Rides",
+    "alias": "fun house, crazy house",
+    "mode": "walk",
+    "units": 4,
+    "placesPerUnit": 1,
+    "capacity": 4,
+    "tickets": 3,
+    "thrill": 2,
+    "queasiness": 2,
+    "booth": false,
+    "staff": 2,
+    "showKW": 8,
+    "seconds": {
+      "board": 15,
+      "show": 120,
+      "clear": 10
+    },
+    "batchUnits": 4,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "walk-through portals",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "coral lemon blue",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 150,
+    "strikeMin": 100,
+    "setupCrew": 4,
+    "strikeCrew": 4
+  },
+  {
+    "id": "boats",
+    "name": "Bobbin Bay",
+    "category": "Rides",
+    "alias": "dry boats, boat merry-go-round",
+    "mode": "ring",
+    "units": 8,
+    "placesPerUnit": 2,
+    "capacity": 16,
+    "tickets": 2,
+    "thrill": 1,
+    "queasiness": 1,
+    "booth": false,
+    "staff": 2,
+    "showKW": 5,
+    "seconds": {
+      "board": 65,
+      "show": 90,
+      "clear": 45
+    },
+    "batchUnits": 8,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "little side chains and belts",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "aqua cream coral",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 75,
+    "strikeMin": 45,
+    "setupCrew": 3,
+    "strikeCrew": 2
+  },
+  {
+    "id": "planes",
+    "name": "Flying Shuttles",
+    "category": "Rides",
+    "alias": "flying planes, kiddie jets",
+    "mode": "ring",
+    "units": 8,
+    "placesPerUnit": 2,
+    "capacity": 16,
+    "tickets": 2,
+    "thrill": 2,
+    "queasiness": 1,
+    "booth": false,
+    "staff": 2,
+    "showKW": 10,
+    "seconds": {
+      "board": 80,
+      "show": 100,
+      "clear": 50
+    },
+    "batchUnits": 8,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "individual lap belts",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "red cyan butter",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 100,
+    "strikeMin": 65,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "dodgems",
+    "name": "Bumper Binding",
+    "category": "Rides",
+    "alias": "bumper cars, dodgems",
+    "mode": "arena",
+    "units": 12,
+    "placesPerUnit": 2,
+    "capacity": 24,
+    "tickets": 3,
+    "thrill": 2,
+    "queasiness": 1,
+    "booth": true,
+    "staff": 3,
+    "showKW": 32,
+    "seconds": {
+      "board": 90,
+      "show": 120,
+      "clear": 55
+    },
+    "batchUnits": 12,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "seat belts",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "violet amber blue",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 330,
+    "strikeMin": 215,
+    "setupCrew": 6,
+    "strikeCrew": 5
+  },
+  {
+    "id": "tilt",
+    "name": "Tumbling Thimble",
+    "category": "Rides",
+    "alias": "tilting tubs, whirl ride",
+    "mode": "ring",
+    "units": 7,
+    "placesPerUnit": 3,
+    "capacity": 21,
+    "tickets": 4,
+    "thrill": 3,
+    "queasiness": 5,
+    "booth": false,
+    "staff": 2,
+    "showKW": 24,
+    "seconds": {
+      "board": 75,
+      "show": 115,
+      "clear": 50
+    },
+    "batchUnits": 7,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "arched bench rail",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "cherry cream teal",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 225,
+    "strikeMin": 165,
+    "setupCrew": 5,
+    "strikeCrew": 4
+  },
+  {
+    "id": "cups",
+    "name": "Porcelain Purl",
+    "category": "Rides",
+    "alias": "tea cups, spinning cups",
+    "mode": "ring",
+    "units": 6,
+    "placesPerUnit": 4,
+    "capacity": 24,
+    "tickets": 3,
+    "thrill": 2,
+    "queasiness": 4,
+    "booth": false,
+    "staff": 2,
+    "showKW": 9,
+    "seconds": {
+      "board": 75,
+      "show": 95,
+      "clear": 45
+    },
+    "batchUnits": 6,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "small cup doors",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "pink jade white",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 110,
+    "strikeMin": 70,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "train",
+    "name": "Spool Express",
+    "category": "Rides",
+    "alias": "miniature railway, kiddie train",
+    "mode": "train",
+    "units": 5,
+    "placesPerUnit": 4,
+    "capacity": 20,
+    "tickets": 2,
+    "thrill": 1,
+    "queasiness": 1,
+    "booth": false,
+    "staff": 2,
+    "showKW": 6,
+    "seconds": {
+      "board": 80,
+      "show": 150,
+      "clear": 55
+    },
+    "batchUnits": 5,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "coach doors",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "forest red brass",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 140,
+    "strikeMin": 90,
+    "setupCrew": 4,
+    "strikeCrew": 3
+  },
+  {
+    "id": "slide",
+    "name": "Ribbon Rapids",
+    "category": "Rides",
+    "alias": "super slide, sack slide",
+    "mode": "slide",
+    "units": 3,
+    "placesPerUnit": 1,
+    "capacity": 3,
+    "tickets": 2,
+    "thrill": 2,
+    "queasiness": 1,
+    "booth": false,
+    "staff": 3,
+    "showKW": 2,
+    "seconds": {
+      "board": 15,
+      "show": 36,
+      "clear": 9
+    },
+    "batchUnits": 3,
+    "groups": [
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "lane release and mat",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "yellow pink blue",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 125,
+    "strikeMin": 80,
+    "setupCrew": 4,
+    "strikeCrew": 3
+  },
+  {
+    "id": "saucer",
+    "name": "Orbit Overlock",
+    "category": "Rides",
+    "alias": "enclosed rotor, spinning spaceship",
+    "mode": "ring",
+    "units": 24,
+    "placesPerUnit": 1,
+    "capacity": 24,
+    "tickets": 4,
+    "thrill": 4,
+    "queasiness": 5,
+    "booth": true,
+    "staff": 2,
+    "showKW": 42,
+    "seconds": {
+      "board": 85,
+      "show": 100,
+      "clear": 65
+    },
+    "batchUnits": 24,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "padded wall bays",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "silver teal pink",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 200,
+    "strikeMin": 135,
+    "setupCrew": 4,
+    "strikeCrew": 4
+  },
+  {
+    "id": "rotor",
+    "name": "Upright Reel",
+    "category": "Rides",
+    "alias": "open rotor, Round-Up, standing Casino variant",
+    "mode": "ring",
+    "units": 24,
+    "placesPerUnit": 1,
+    "capacity": 24,
+    "tickets": 4,
+    "thrill": 4,
+    "queasiness": 5,
+    "booth": true,
+    "staff": 2,
+    "showKW": 40,
+    "seconds": {
+      "board": 95,
+      "show": 105,
+      "clear": 65
+    },
+    "batchUnits": 24,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "standing bays with chains",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "emerald white ruby",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 200,
+    "strikeMin": 135,
+    "setupCrew": 5,
+    "strikeCrew": 4
+  },
+  {
+    "id": "drop",
+    "name": "Dropped Stitch",
+    "category": "Rides",
+    "alias": "drop tower, free fall",
+    "mode": "rows",
+    "units": 4,
+    "placesPerUnit": 4,
+    "capacity": 16,
+    "tickets": 5,
+    "thrill": 5,
+    "queasiness": 2,
+    "booth": true,
+    "staff": 3,
+    "showKW": 70,
+    "seconds": {
+      "board": 110,
+      "show": 67,
+      "clear": 65
+    },
+    "batchUnits": 4,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "individual shoulder yokes",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "violet white gold",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 285,
+    "strikeMin": 185,
+    "setupCrew": 6,
+    "strikeCrew": 5
+  },
+  {
+    "id": "music",
+    "name": "Rhythm Seam",
+    "category": "Rides",
+    "alias": "music express, Himalaya, flying bobs",
+    "mode": "ring",
+    "units": 16,
+    "placesPerUnit": 2,
+    "capacity": 32,
+    "tickets": 4,
+    "thrill": 3,
+    "queasiness": 4,
+    "booth": true,
+    "staff": 3,
+    "showKW": 52,
+    "seconds": {
+      "board": 85,
+      "show": 135,
+      "clear": 55
+    },
+    "batchUnits": 16,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "side-closing shared rails",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "plum cyan magenta",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 330,
+    "strikeMin": 200,
+    "setupCrew": 6,
+    "strikeCrew": 5
+  },
+  {
+    "id": "carpet",
+    "name": "Loom Lift",
+    "category": "Rides",
+    "alias": "magic carpet, orbital bench",
+    "mode": "rows",
+    "units": 2,
+    "placesPerUnit": 8,
+    "capacity": 16,
+    "tickets": 4,
+    "thrill": 3,
+    "queasiness": 2,
+    "booth": false,
+    "staff": 2,
+    "showKW": 37,
+    "seconds": {
+      "board": 85,
+      "show": 95,
+      "clear": 55
+    },
+    "batchUnits": 2,
+    "groups": [
+      [
+        1,
+        2
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "banked lap bars",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "saffron blue rose",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 155,
+    "strikeMin": 100,
+    "setupCrew": 4,
+    "strikeCrew": 4
+  },
+  {
+    "id": "pendulum",
+    "name": "Shuttle Storm",
+    "category": "Rides",
+    "alias": "spinning pendulum, frisbee ride",
+    "mode": "ring",
+    "units": 20,
+    "placesPerUnit": 1,
+    "capacity": 20,
+    "tickets": 5,
+    "thrill": 5,
+    "queasiness": 5,
+    "booth": true,
+    "staff": 4,
+    "showKW": 95,
+    "seconds": {
+      "board": 135,
+      "show": 130,
+      "clear": 75
+    },
+    "batchUnits": 20,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "individual shoulder harnesses",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "orange cobalt white",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 480,
+    "strikeMin": 315,
+    "setupCrew": 8,
+    "strikeCrew": 7
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost Thread",
+    "category": "Rides",
+    "alias": "ghost train, haunted dark ride",
+    "mode": "train",
+    "units": 3,
+    "placesPerUnit": 2,
+    "capacity": 6,
+    "tickets": 3,
+    "thrill": 3,
+    "queasiness": 1,
+    "booth": true,
+    "staff": 3,
+    "showKW": 12,
+    "seconds": {
+      "board": 18,
+      "show": 95,
+      "clear": 12
+    },
+    "batchUnits": 1,
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "bench gate",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "purple green amber",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 270,
+    "strikeMin": 190,
+    "setupCrew": 5,
+    "strikeCrew": 5
+  },
+  {
+    "id": "maze",
+    "name": "Mirror Weave",
+    "category": "Rides",
+    "alias": "glass house, mirror maze",
+    "mode": "walk",
+    "units": 4,
+    "placesPerUnit": 1,
+    "capacity": 4,
+    "tickets": 2,
+    "thrill": 1,
+    "queasiness": 2,
+    "booth": false,
+    "staff": 2,
+    "showKW": 4,
+    "seconds": {
+      "board": 20,
+      "show": 155,
+      "clear": 12
+    },
+    "batchUnits": 4,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "entry turn and open exit",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "aqua pink silver",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 130,
+    "strikeMin": 85,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "bounce",
+    "name": "Pillow Patch",
+    "category": "Rides",
+    "alias": "bounce house, moonwalk",
+    "mode": "arena",
+    "units": 6,
+    "placesPerUnit": 1,
+    "capacity": 6,
+    "tickets": 2,
+    "thrill": 2,
+    "queasiness": 1,
+    "booth": false,
+    "staff": 2,
+    "showKW": 2,
+    "seconds": {
+      "board": 55,
+      "show": 180,
+      "clear": 45
+    },
+    "batchUnits": 6,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "soft entry flap and shoe cubbies",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "yellow red blue",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 45,
+    "strikeMin": 40,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "convoy",
+    "name": "Hemline Highway",
+    "category": "Rides",
+    "alias": "kiddie convoy, jeep ride",
+    "mode": "ring",
+    "units": 8,
+    "placesPerUnit": 2,
+    "capacity": 16,
+    "tickets": 2,
+    "thrill": 1,
+    "queasiness": 1,
+    "booth": false,
+    "staff": 2,
+    "showKW": 6,
+    "seconds": {
+      "board": 70,
+      "show": 100,
+      "clear": 45
+    },
+    "batchUnits": 8,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "side latches and lap belts",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "red yellow pine",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 85,
+    "strikeMin": 55,
+    "setupCrew": 3,
+    "strikeCrew": 2
+  },
+  {
+    "id": "chutes",
+    "name": "Parasol Stitch",
+    "category": "Rides",
+    "alias": "paratrooper, umbrella ride",
+    "mode": "ring",
+    "units": 10,
+    "placesPerUnit": 2,
+    "capacity": 20,
+    "tickets": 4,
+    "thrill": 3,
+    "queasiness": 3,
+    "booth": true,
+    "staff": 2,
+    "showKW": 32,
+    "seconds": {
+      "board": 100,
+      "show": 115,
+      "clear": 60
+    },
+    "batchUnits": 10,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "swinging seat rails",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "ruby turquoise yellow",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 210,
+    "strikeMin": 155,
+    "setupCrew": 5,
+    "strikeCrew": 4
+  },
+  {
+    "id": "octopus",
+    "name": "Eight Ply",
+    "category": "Rides",
+    "alias": "octopus, spider",
+    "mode": "cluster",
+    "units": 10,
+    "placesPerUnit": 2,
+    "capacity": 20,
+    "tickets": 4,
+    "thrill": 4,
+    "queasiness": 4,
+    "booth": false,
+    "staff": 2,
+    "showKW": 38,
+    "seconds": {
+      "board": 90,
+      "show": 105,
+      "clear": 60
+    },
+    "batchUnits": 10,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "paired lap rails",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "purple lime coral",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 185,
+    "strikeMin": 120,
+    "setupCrew": 5,
+    "strikeCrew": 4
+  },
+  {
+    "id": "double",
+    "name": "Double Bobbin",
+    "category": "Rides",
+    "alias": "double wheel, sky wheel",
+    "mode": "station",
+    "units": 16,
+    "placesPerUnit": 2,
+    "capacity": 32,
+    "tickets": 5,
+    "thrill": 4,
+    "queasiness": 3,
+    "booth": true,
+    "staff": 4,
+    "showKW": 55,
+    "seconds": {
+      "board": 275,
+      "show": 175,
+      "clear": 180
+    },
+    "batchUnits": 1,
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ],
+      [
+        9
+      ],
+      [
+        10
+      ],
+      [
+        11
+      ],
+      [
+        12
+      ],
+      [
+        13
+      ],
+      [
+        14
+      ],
+      [
+        15
+      ],
+      [
+        16
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "gondola gates",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "cyan red gold",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 540,
+    "strikeMin": 390,
+    "setupCrew": 8,
+    "strikeCrew": 7
+  },
+  {
+    "id": "tower",
+    "name": "Sky Spindle",
+    "category": "Rides",
+    "alias": "tower swings, flying chairs",
+    "mode": "ring",
+    "units": 12,
+    "placesPerUnit": 2,
+    "capacity": 24,
+    "tickets": 5,
+    "thrill": 4,
+    "queasiness": 3,
+    "booth": true,
+    "staff": 3,
+    "showKW": 68,
+    "seconds": {
+      "board": 110,
+      "show": 120,
+      "clear": 80
+    },
+    "batchUnits": 12,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "paired seat guards",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "white aqua orange",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 420,
+    "strikeMin": 270,
+    "setupCrew": 7,
+    "strikeCrew": 6
+  },
+  {
+    "id": "hammers",
+    "name": "Cross Stitch",
+    "category": "Rides",
+    "alias": "twin hammers, looping pendulums",
+    "mode": "rows",
+    "units": 4,
+    "placesPerUnit": 6,
+    "capacity": 24,
+    "tickets": 5,
+    "thrill": 5,
+    "queasiness": 5,
+    "booth": true,
+    "staff": 3,
+    "showKW": 88,
+    "seconds": {
+      "board": 130,
+      "show": 105,
+      "clear": 90
+    },
+    "batchUnits": 4,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "individual over-shoulder bars",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "scarlet silver blue",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 300,
+    "strikeMin": 200,
+    "setupCrew": 6,
+    "strikeCrew": 5
+  },
+  {
+    "id": "rock",
+    "name": "Rolling Eyelet",
+    "category": "Rides",
+    "alias": "rocking cage wheel, looping tubs",
+    "mode": "station",
+    "units": 8,
+    "placesPerUnit": 2,
+    "capacity": 16,
+    "tickets": 4,
+    "thrill": 4,
+    "queasiness": 5,
+    "booth": false,
+    "staff": 2,
+    "showKW": 22,
+    "seconds": {
+      "board": 150,
+      "show": 110,
+      "clear": 95
+    },
+    "batchUnits": 1,
+    "groups": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "mesh cage rail",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "orange purple ivory",
+    "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+    "setupMin": 175,
+    "strikeMin": 110,
+    "setupCrew": 4,
+    "strikeCrew": 4
+  },
+  {
+    "id": "ring",
+    "name": "Continuous Loop",
+    "category": "Rides",
+    "alias": "ring coaster, looping train",
+    "mode": "train",
+    "units": 6,
+    "placesPerUnit": 4,
+    "capacity": 24,
+    "tickets": 5,
+    "thrill": 5,
+    "queasiness": 5,
+    "booth": true,
+    "staff": 3,
+    "showKW": 90,
+    "seconds": {
+      "board": 135,
+      "show": 100,
+      "clear": 85
+    },
+    "batchUnits": 6,
+    "groups": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "individual shoulder bars",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "red black gold",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 345,
+    "strikeMin": 225,
+    "setupCrew": 7,
+    "strikeCrew": 6
+  },
+  {
+    "id": "mouse",
+    "name": "Mouse Tail",
+    "category": "Rides",
+    "alias": "wild mouse, switchback coaster",
+    "mode": "train",
+    "units": 1,
+    "placesPerUnit": 4,
+    "capacity": 4,
+    "tickets": 5,
+    "thrill": 4,
+    "queasiness": 3,
+    "booth": true,
+    "staff": 4,
+    "showKW": 62,
+    "seconds": {
+      "board": 27,
+      "show": 96,
+      "clear": 16
+    },
+    "batchUnits": 1,
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "individual lap bars",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "yellow teal pink",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 780,
+    "strikeMin": 510,
+    "setupCrew": 10,
+    "strikeCrew": 8
+  },
+  {
+    "id": "flume",
+    "name": "Waterfall Weft",
+    "category": "Rides",
+    "alias": "portable flume, log ride",
+    "mode": "train",
+    "units": 1,
+    "placesPerUnit": 4,
+    "capacity": 4,
+    "tickets": 4,
+    "thrill": 3,
+    "queasiness": 2,
+    "booth": true,
+    "staff": 4,
+    "showKW": 82,
+    "seconds": {
+      "board": 28,
+      "show": 105,
+      "clear": 16
+    },
+    "batchUnits": 1,
+    "groups": [
+      [
+        1
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "boat seating and station gates",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "blue green cedar",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 660,
+    "strikeMin": 440,
+    "setupCrew": 9,
+    "strikeCrew": 8
+  },
+  {
+    "id": "rings",
+    "name": "Ring Around the Spool",
+    "alias": "ring toss",
+    "category": "Games",
+    "tickets": 2,
+    "attempts": 8,
+    "playSeconds": 45,
+    "staff": 1,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "gold green",
+    "setupMin": 40,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "darts",
+    "name": "Pin Cushion",
+    "alias": "balloon darts",
+    "category": "Games",
+    "tickets": 3,
+    "attempts": 3,
+    "playSeconds": 40,
+    "staff": 2,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "ruby cyan",
+    "setupMin": 40,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "water",
+    "name": "Water Warp",
+    "alias": "water gun race",
+    "category": "Games",
+    "tickets": 3,
+    "attempts": 1,
+    "playSeconds": 35,
+    "staff": 2,
+    "showKW": 1.5,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "blue yellow",
+    "setupMin": 85,
+    "strikeMin": 55,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "ducks",
+    "name": "Lucky Duck Stitch",
+    "alias": "duck pond",
+    "category": "Games",
+    "tickets": 2,
+    "attempts": 2,
+    "playSeconds": 25,
+    "staff": 1,
+    "showKW": 1.5,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "yellow aqua",
+    "setupMin": 85,
+    "strikeMin": 55,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "hoops",
+    "name": "Hoop Hem",
+    "alias": "basketball toss",
+    "category": "Games",
+    "tickets": 3,
+    "attempts": 3,
+    "playSeconds": 50,
+    "staff": 1,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "orange navy",
+    "setupMin": 40,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "bottles",
+    "name": "Topple the Bobbins",
+    "alias": "milk bottle knockdown",
+    "category": "Games",
+    "tickets": 3,
+    "attempts": 3,
+    "playSeconds": 45,
+    "staff": 1,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "silver scarlet",
+    "setupMin": 40,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "hammer",
+    "name": "Bell Pull",
+    "alias": "high striker",
+    "category": "Games",
+    "tickets": 3,
+    "attempts": 2,
+    "playSeconds": 40,
+    "staff": 2,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "red gold",
+    "setupMin": 85,
+    "strikeMin": 55,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "ladder",
+    "name": "Loose Ladder",
+    "alias": "rope ladder climb",
+    "category": "Games",
+    "tickets": 3,
+    "attempts": 1,
+    "playSeconds": 65,
+    "staff": 2,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "blue yellow",
+    "setupMin": 85,
+    "strikeMin": 55,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "roll",
+    "name": "Roll the Bobbin",
+    "alias": "alley roller",
+    "category": "Games",
+    "tickets": 2,
+    "attempts": 6,
+    "playSeconds": 70,
+    "staff": 1,
+    "showKW": 1.5,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "amber blue",
+    "setupMin": 85,
+    "strikeMin": 55,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "bowls",
+    "name": "Ripple Toss",
+    "alias": "fishbowl toss",
+    "category": "Games",
+    "tickets": 2,
+    "attempts": 5,
+    "playSeconds": 45,
+    "staff": 1,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "aqua coral",
+    "setupMin": 40,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "cats",
+    "name": "Patch Cats",
+    "alias": "knock down cats",
+    "category": "Games",
+    "tickets": 3,
+    "attempts": 3,
+    "playSeconds": 45,
+    "staff": 1,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "pink violet",
+    "setupMin": 40,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "basket",
+    "name": "Bushel Bounce",
+    "alias": "bushel basket toss",
+    "category": "Games",
+    "tickets": 2,
+    "attempts": 3,
+    "playSeconds": 35,
+    "staff": 1,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "red lime",
+    "setupMin": 40,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "dunk",
+    "name": "Splash Stitch",
+    "alias": "dunk tank",
+    "category": "Games",
+    "tickets": 3,
+    "attempts": 3,
+    "playSeconds": 60,
+    "staff": 2,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "cyan yellow",
+    "setupMin": 85,
+    "strikeMin": 55,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "fortune",
+    "name": "Fortune Reel",
+    "alias": "prize wheel",
+    "category": "Games",
+    "tickets": 2,
+    "attempts": 1,
+    "playSeconds": 25,
+    "staff": 1,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "violet gold",
+    "setupMin": 40,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "claw",
+    "name": "Plush Picker",
+    "alias": "claw crane",
+    "category": "Games",
+    "tickets": 3,
+    "attempts": 1,
+    "playSeconds": 45,
+    "staff": 1,
+    "showKW": 1.5,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "pink teal",
+    "setupMin": 85,
+    "strikeMin": 55,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "moles",
+    "name": "Mending Mallets",
+    "alias": "pop-up target game",
+    "category": "Games",
+    "tickets": 2,
+    "attempts": 1,
+    "playSeconds": 35,
+    "staff": 1,
+    "showKW": 1.5,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "green orange",
+    "setupMin": 85,
+    "strikeMin": 55,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "fish",
+    "name": "Hook and Line",
+    "alias": "magnetic fishing",
+    "category": "Games",
+    "tickets": 2,
+    "attempts": 3,
+    "playSeconds": 45,
+    "staff": 1,
+    "showKW": 1.5,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "aqua gold",
+    "setupMin": 85,
+    "strikeMin": 55,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "face",
+    "name": "Painted Patch",
+    "alias": "face painting",
+    "category": "Games",
+    "tickets": 4,
+    "attempts": 1,
+    "playSeconds": 240,
+    "staff": 2,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "pink violet",
+    "setupMin": 40,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "funnel",
+    "name": "Lace Cakes",
+    "alias": "funnel cake trailer",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 1.5,
+    "orderSeconds": 110.0,
+    "staff": 3,
+    "showKW": 3.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "cream red",
+    "setupMin": 90,
+    "strikeMin": 65,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "dogs",
+    "name": "Stick Stitch",
+    "alias": "corn dog stand",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 1.2,
+    "orderSeconds": 55.0,
+    "staff": 3,
+    "showKW": 3.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "red mustard",
+    "setupMin": 90,
+    "strikeMin": 65,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "floss",
+    "name": "Candy Floss",
+    "alias": "cotton candy cart",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 0.0,
+    "orderSeconds": 55.0,
+    "staff": 1,
+    "showKW": 2.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "pink sky",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "pop",
+    "name": "Poplin Pops",
+    "alias": "popcorn wagon",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 0.0,
+    "orderSeconds": 22.0,
+    "staff": 1,
+    "showKW": 2.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "gold scarlet",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon Loop",
+    "alias": "fresh lemonade kiosk",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 0.0,
+    "orderSeconds": 40.0,
+    "staff": 2,
+    "showKW": 1.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "lemon green",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "apples",
+    "name": "Ruby Bobbins",
+    "alias": "candy apple display",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 0.0,
+    "orderSeconds": 20.0,
+    "staff": 1,
+    "showKW": 1.8,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "red white",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "pizza",
+    "name": "Pie Chart",
+    "alias": "pizza truck",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 2.4,
+    "orderSeconds": 65.0,
+    "staff": 3,
+    "showKW": 4.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "tomato green",
+    "setupMin": 90,
+    "strikeMin": 65,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "grill",
+    "name": "Sausage Seam",
+    "alias": "sausage and peppers grill",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 1.6,
+    "orderSeconds": 75.0,
+    "staff": 3,
+    "showKW": 2.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "green scarlet",
+    "setupMin": 90,
+    "strikeMin": 65,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "cream",
+    "name": "Soft Spiral",
+    "alias": "soft serve van",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 0.0,
+    "orderSeconds": 40.0,
+    "staff": 2,
+    "showKW": 6.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "blue cream",
+    "setupMin": 90,
+    "strikeMin": 65,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "fries",
+    "name": "Golden Fringe",
+    "alias": "fries truck",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 1.8,
+    "orderSeconds": 60.0,
+    "staff": 3,
+    "showKW": 3.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "gold red",
+    "setupMin": 90,
+    "strikeMin": 65,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "kettle",
+    "name": "Kettle Knot",
+    "alias": "kettle corn tent",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 1.0,
+    "orderSeconds": 50.0,
+    "staff": 2,
+    "showKW": 0.6,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "amber crimson",
+    "setupMin": 90,
+    "strikeMin": 65,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "ice",
+    "name": "Frost Fringe",
+    "alias": "shaved ice and slush",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 0.0,
+    "orderSeconds": 35.0,
+    "staff": 2,
+    "showKW": 3.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "blue lime",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "smoke",
+    "name": "Smoky Selvage",
+    "alias": "barbecue pit trailer",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 0.0,
+    "orderSeconds": 85.0,
+    "staff": 3,
+    "showKW": 1.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "black copper",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "skewers",
+    "name": "Threaded Grill",
+    "alias": "kebab stand",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 1.3,
+    "orderSeconds": 75.0,
+    "staff": 2,
+    "showKW": 1.2,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "orange pine",
+    "setupMin": 90,
+    "strikeMin": 65,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "pretzel",
+    "name": "Salt Knot",
+    "alias": "pretzel cart",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 0.0,
+    "orderSeconds": 18.0,
+    "staff": 1,
+    "showKW": 1.8,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "gold blue",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "corn",
+    "name": "Silk Spool",
+    "alias": "roasted corn booth",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 1.1,
+    "orderSeconds": 55.0,
+    "staff": 2,
+    "showKW": 1.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "green yellow",
+    "setupMin": 90,
+    "strikeMin": 65,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "ear",
+    "name": "Velvet Fold",
+    "alias": "elephant ear trailer",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 1.4,
+    "orderSeconds": 105.0,
+    "staff": 3,
+    "showKW": 2.5,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "red cream",
+    "setupMin": 90,
+    "strikeMin": 65,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "fudge",
+    "name": "Candy Bolt",
+    "alias": "fudge and caramel corn counter",
+    "category": "Food",
+    "tickets": null,
+    "LPGkgPerHour": 0.0,
+    "orderSeconds": 38.0,
+    "staff": 2,
+    "showKW": 1.5,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "brown ruby",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "tickets",
+    "name": "Ticket Loom",
+    "alias": "ticket wagon",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 2,
+    "showKW": 2.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "scarlet white",
+    "setupMin": 45,
+    "strikeMin": 30,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "arch",
+    "name": "Welcome Warp",
+    "alias": "entry arch",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 1.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "gold red",
+    "setupMin": 80,
+    "strikeMin": 50,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "rails",
+    "name": "Queue Quilt",
+    "alias": "switchbacks and gates",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 0.0,
+    "site": "Use a prepared walking surface with clear passage at each end.",
+    "palette": "zinc blue",
+    "setupMin": 30,
+    "strikeMin": 20,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "diesel",
+    "name": "Power Bobbin",
+    "alias": "diesel generator trailer",
+    "category": "Grounds",
+    "tickets": null,
+    "fuelCurve": [
+      [
+        0.5,
+        28
+      ],
+      [
+        0.75,
+        41
+      ],
+      [
+        1,
+        56
+      ]
+    ],
+    "primeKW": 182,
+    "staff": 1,
+    "showKW": 0.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "amber charcoal",
+    "setupMin": 100,
+    "strikeMin": 80,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "crossing",
+    "name": "Cable Hem",
+    "alias": "feeder crossing and cable ramp",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 0.0,
+    "site": "Use a prepared walking surface with clear passage at each end.",
+    "palette": "yellow black",
+    "setupMin": 25,
+    "strikeMin": 20,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "distro",
+    "name": "Current Quilt",
+    "alias": "power distribution enclosure",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 0.1,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "gray blue",
+    "setupMin": 60,
+    "strikeMin": 45,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "lights",
+    "name": "Light Spindle",
+    "alias": "portable light tower",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 1.5,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "ivory yellow",
+    "setupMin": 35,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "water-tank",
+    "name": "Water Shuttle",
+    "alias": "water delivery tanker",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 1.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "silver teal",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "toilets",
+    "name": "Comfort Row",
+    "alias": "portable toilets and wash point",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 0.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "blue white",
+    "setupMin": 55,
+    "strikeMin": 40,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  },
+  {
+    "id": "aid",
+    "name": "Care Patch",
+    "alias": "first aid and reunion tent",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 2,
+    "showKW": 1.2,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "white green",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "dining",
+    "name": "Table Weave",
+    "alias": "picnic canopy",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 0.5,
+    "site": "Use a prepared walking surface with clear passage at each end.",
+    "palette": "green cream",
+    "setupMin": 85,
+    "strikeMin": 60,
+    "setupCrew": 4,
+    "strikeCrew": 4
+  },
+  {
+    "id": "trash",
+    "name": "Tidy Thread",
+    "alias": "refuse and recycling stations",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 0.0,
+    "site": "Use a prepared walking surface with clear passage at each end.",
+    "palette": "blue charcoal",
+    "setupMin": 15,
+    "strikeMin": 10,
+    "setupCrew": 1,
+    "strikeCrew": 1
+  },
+  {
+    "id": "haul",
+    "name": "Long Spool",
+    "alias": "road tractor and folded ride",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 0.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "silver red",
+    "setupMin": 40,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "bunk",
+    "name": "Sleeper Stitch",
+    "alias": "crew bunkhouse",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 7.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "ivory gray",
+    "setupMin": 60,
+    "strikeMin": 50,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "shop",
+    "name": "Mending Van",
+    "alias": "mobile workshop",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 4.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "red steel",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "stock",
+    "name": "Prize Pantry",
+    "alias": "prize stock trailer",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "pink orange",
+    "setupMin": 35,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "operator",
+    "name": "Control Thimble",
+    "alias": "operator kiosk",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 0.5,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "navy cream",
+    "setupMin": 40,
+    "strikeMin": 30,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "chain-cart",
+    "name": "Chain Cradle",
+    "alias": "swing seat staging and chain racks",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 2,
+    "showKW": 0.0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "red zinc",
+    "setupMin": 45,
+    "strikeMin": 35,
+    "setupCrew": 3,
+    "strikeCrew": 3
+  }
+]

@@ -1,0 +1,60 @@
+{
+ "id": "arch",
+ "name": "Welcome Warp",
+ "alias": "entry arch",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 1.0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "gold red",
+ "light": "an amber chase over the entry",
+ "setup": [
+  {
+   "start": 0,
+   "end": 12,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 12,
+   "end": 46,
+   "action": "Raise the segmented arch silhouette and extend pennants."
+  },
+  {
+   "start": 46,
+   "end": 68,
+   "action": "Reveal tube truss, bulb strips, pennants."
+  },
+  {
+   "start": 68,
+   "end": 80,
+   "action": "Set the open state and reveal an amber chase over the entry."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 8,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 8,
+   "end": 25,
+   "action": "Remove pennant spans and dim the marquee."
+  },
+  {
+   "start": 25,
+   "end": 42,
+   "action": "Transition to packed inventory for tube truss, bulb strips, pennants."
+  },
+  {
+   "start": 42,
+   "end": 50,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 80,
+ "strikeMin": 50,
+ "setupCrew": 3,
+ "strikeCrew": 3
+}

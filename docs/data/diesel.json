@@ -1,0 +1,75 @@
+{
+ "id": "diesel",
+ "name": "Power Bobbin",
+ "alias": "diesel generator trailer",
+ "category": "Grounds",
+ "tickets": null,
+ "fuelCurve": [
+  [
+   0.5,
+   28
+  ],
+  [
+   0.75,
+   41
+  ],
+  [
+   1,
+   56
+  ]
+ ],
+ "primeKW": 182,
+ "staff": 1,
+ "showKW": 0.0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "amber charcoal",
+ "light": "steady task spill with a small state indicator",
+ "setup": [
+  {
+   "start": 0,
+   "end": 15,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 15,
+   "end": 57,
+   "action": "Show the closed enclosure, guarded yard and feeder route."
+  },
+  {
+   "start": 57,
+   "end": 85,
+   "action": "Reveal vented steel shell, silencer, bundled cable tails."
+  },
+  {
+   "start": 85,
+   "end": 100,
+   "action": "Set the open state and reveal steady task spill with a small state indicator."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 12,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 12,
+   "end": 40,
+   "action": "Fade the simulated load to zero before the parked state."
+  },
+  {
+   "start": 40,
+   "end": 68,
+   "action": "Transition to packed inventory for vented steel shell, silencer, bundled cable tails."
+  },
+  {
+   "start": 68,
+   "end": 80,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 100,
+ "strikeMin": 80,
+ "setupCrew": 3,
+ "strikeCrew": 3
+}

@@ -1,0 +1,487 @@
+{
+ "id": "bounce",
+ "name": "Pillow Patch",
+ "category": "Rides",
+ "alias": "bounce house, moonwalk",
+ "mode": "arena",
+ "units": 6,
+ "placesPerUnit": 1,
+ "capacity": 6,
+ "tickets": 2,
+ "thrill": 2,
+ "queasiness": 1,
+ "motion": "Animate the blower continuously. Use shallow local cloth dips and staggered jumps. End with a walking phase back to the soft step.",
+ "booth": false,
+ "staff": 2,
+ "showKW": 2,
+ "seconds": {
+  "board": 55,
+  "show": 180,
+  "clear": 45
+ },
+ "batchUnits": 6,
+ "groups": [
+  [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ ],
+ "restrictionProfile": null,
+ "restraint": "soft entry flap and shoe cubbies",
+ "operatorXZ": [
+  678,
+  329
+ ],
+ "light": "steady external pennant bulbs outside the net",
+ "palette": "yellow red blue",
+ "site": "Use a prepared pitch with a clear rear service lane and separate queue frontage.",
+ "paths": [
+  {
+   "seat": "01-1",
+   "unit": 1,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     136
+    ],
+    [
+     267,
+     136
+    ],
+    [
+     287,
+     113
+    ]
+   ],
+   "exit": [
+    [
+     287,
+     113
+    ],
+    [
+     307,
+     90
+    ],
+    [
+     590,
+     90
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "02-1",
+   "unit": 2,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     136
+    ],
+    [
+     342,
+     136
+    ],
+    [
+     362,
+     113
+    ]
+   ],
+   "exit": [
+    [
+     362,
+     113
+    ],
+    [
+     382,
+     90
+    ],
+    [
+     590,
+     90
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "03-1",
+   "unit": 3,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     136
+    ],
+    [
+     417,
+     136
+    ],
+    [
+     437,
+     113
+    ]
+   ],
+   "exit": [
+    [
+     437,
+     113
+    ],
+    [
+     457,
+     90
+    ],
+    [
+     590,
+     90
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "04-1",
+   "unit": 4,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     136
+    ],
+    [
+     492,
+     136
+    ],
+    [
+     512,
+     113
+    ]
+   ],
+   "exit": [
+    [
+     512,
+     113
+    ],
+    [
+     532,
+     90
+    ],
+    [
+     590,
+     90
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "05-1",
+   "unit": 5,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     316
+    ],
+    [
+     267,
+     316
+    ],
+    [
+     287,
+     293
+    ]
+   ],
+   "exit": [
+    [
+     287,
+     293
+    ],
+    [
+     307,
+     270
+    ],
+    [
+     590,
+     270
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  },
+  {
+   "seat": "06-1",
+   "unit": 6,
+   "batch": 1,
+   "enter": [
+    [
+     170,
+     413
+    ],
+    [
+     170,
+     374
+    ],
+    [
+     115,
+     356
+    ],
+    [
+     115,
+     316
+    ],
+    [
+     342,
+     316
+    ],
+    [
+     362,
+     293
+    ]
+   ],
+   "exit": [
+    [
+     362,
+     293
+    ],
+    [
+     382,
+     270
+    ],
+    [
+     590,
+     270
+    ],
+    [
+     590,
+     359
+    ],
+    [
+     549,
+     374
+    ],
+    [
+     549,
+     413
+    ]
+   ],
+   "anchor": "home"
+  }
+ ],
+ "setup": [
+  {
+   "start": 0,
+   "end": 4,
+   "action": "Park the closed load. Rolled vinyl bundle on a hand truck."
+  },
+  {
+   "start": 4,
+   "end": 10,
+   "action": "Show the site changing from reserved to prepared. Reveal support props and mark the work area."
+  },
+  {
+   "start": 10,
+   "end": 18,
+   "action": "Show the ground cloth and soft footprint."
+  },
+  {
+   "start": 18,
+   "end": 29,
+   "action": "Inflate walls from flat to wrinkled to taut."
+  },
+  {
+   "start": 29,
+   "end": 40,
+   "action": "Reveal the entry step, blower duct and boundary."
+  },
+  {
+   "start": 40,
+   "end": 45,
+   "action": "Dress the gates, light strips and operator position. Cut to the empty preview cycle after external release."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 3,
+   "action": "Clear the guest graph and fade to work lights. Cut to the released work scene."
+  },
+  {
+   "start": 3,
+   "end": 9,
+   "action": "Remove the queue dressing and stow light props."
+  },
+  {
+   "start": 9,
+   "end": 20,
+   "action": "Return passenger pieces to their transport poses. Reverse this reveal \u2014 reveal the entry step, blower duct and boundary."
+  },
+  {
+   "start": 20,
+   "end": 29,
+   "action": "Collapse the main silhouette in a slow reverse blend \u2014 inflate walls from flat to wrinkled to taut."
+  },
+  {
+   "start": 29,
+   "end": 36,
+   "action": "Close the platform or base layers \u2014 show the ground cloth and soft footprint."
+  },
+  {
+   "start": 36,
+   "end": 40,
+   "action": "Show the closed load with inventory complete. Rolled vinyl bundle on a hand truck."
+  }
+ ],
+ "cycle": [
+  {
+   "start": 0,
+   "end": 13,
+   "action": "Invite the first steps"
+  },
+  {
+   "start": 13,
+   "end": 45,
+   "action": "Move through the attraction"
+  },
+  {
+   "start": 45,
+   "end": 135,
+   "action": "Feature room or lane"
+  },
+  {
+   "start": 135,
+   "end": 169,
+   "action": "Reach the return area"
+  },
+  {
+   "start": 169,
+   "end": 180,
+   "action": "Pause at the clear point"
+  }
+ ],
+ "setupMin": 45,
+ "strikeMin": 40,
+ "setupCrew": 2,
+ "strikeCrew": 2
+}
