@@ -46,7 +46,7 @@ Extend the mast slowly, spin the crown, flare hanging chairs and introduce a rol
 | 79–99 | Coast toward the home pose |
 | 99–105 | Damp residual motion and confirm the dock pose |
 
-[Open the swing rig storyboard](../SWINGS.md) · [Separate chain cart](chain-cart.md)
+[Open the swing rig storyboard](../SWINGS.md) · [Build notes and recollections](../SKY-STITCH-WHITE-ROOM.md) · [Sources and revisions](../SKY-STITCH-SOURCES.md) · [Separate chain cart](chain-cart.md)
 
 ## From truck to midway
 

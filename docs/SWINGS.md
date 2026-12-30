@@ -1,6 +1,6 @@
 # Sky Stitch · from rack to running
 
-[Ride card](pages/sky-stitch.md) · [Chain staging](pages/chain-cart.md) · [Midway](../README.md)
+[Ride card](pages/sky-stitch.md) · [Chain staging](pages/chain-cart.md) · [Midway](../README.md) · [Build notes and recollections](SKY-STITCH-WHITE-ROOM.md) · [Sources and revisions](SKY-STITCH-SOURCES.md)
 
 ![Chain swing storyboard with six representative chairs](svg/swing.svg)
 
