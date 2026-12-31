@@ -54,4 +54,6 @@ Orders enter left and pickup is on the right. Split the register and the prepara
 
 Reserve a serviced pitch with a firm frontage and a separate backstage access strip. On approved grass, draw broad support pads, local ground impressions and a level floor independent of the terrain mesh. On hardstand, add rubber shadows and scuff decals. Ground approval is an external scene flag. If absent, show the transport state. No assumed soil capacity or slope tolerance.
 
+A fuller 3D model of this food now exists as one of nine configurations on the shared [Midway Booth](midway-booth.md) trailer — see the [3D viewer](../viewer.html?model=elephant-ears).
+
 [Site and power](../SITE.md) · [Evidence and assumptions](../SOURCES.md) · [Back to midway](../../README.md)

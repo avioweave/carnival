@@ -1,0 +1,53 @@
+{
+ "id": "midway-booth",
+ "name": "Midway Booth",
+ "category": "Food",
+ "alias": "configurable concession trailer",
+ "tickets": null,
+ "staff": 3,
+ "showKW": 3.0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "concession-specific (set per configuration)",
+ "light": "a warm counter strip, chasing marquee bulbs and slow alternating perimeter bulbs",
+ "cycleSeconds": 40,
+ "clip": "Road_to_service_and_back",
+ "bodyLengthFormula": "0.52 + 1.68 * bays (meters, model units)",
+ "bays": {
+  "short": 2,
+  "standard": 3,
+  "long": 4
+ },
+ "surfaceFamilies": ["stainless", "enamel", "rubber", "polymer", "canvas", "skirt vinyl", "tread plate", "asphalt (scenery)"],
+ "configurations": [
+  {"food": "Lemonade", "model": "lemonade", "body": "Standard", "bays": 3, "equipment": "Drink dispensers and fresh fruit"},
+  {"food": "Popcorn", "model": "popcorn", "body": "Long", "bays": 4, "equipment": "Heated popcorn displays"},
+  {"food": "Cotton Candy", "model": "cotton-candy", "body": "Short", "bays": 2, "equipment": "Spinning bowl and finished cones"},
+  {"food": "Pretzels", "model": "pretzels", "body": "Standard", "bays": 3, "equipment": "Trays of twisted pretzels", "condimentTray": true},
+  {"food": "Elephant Ears", "model": "elephant-ears", "body": "Standard", "bays": 3, "equipment": "Racks of fried dough"},
+  {"food": "Hot Dogs", "model": "hot-dogs", "body": "Standard", "bays": 3, "equipment": "Roller grill, soda fountain and cups", "condimentTray": true},
+  {"food": "Steak & Cheese", "model": "cheesesteaks", "body": "Long", "bays": 4, "equipment": "Griddle, fries and servings", "condimentTray": true},
+  {"food": "Soft Serve", "model": "soft-serve", "body": "Standard", "bays": 3, "equipment": "Three-handle dispenser and cones"},
+  {"food": "Snow Cones", "model": "snow-cones", "body": "Short", "bays": 2, "equipment": "Syrup bottles and shaved ice"}
+ ],
+ "setup": [
+  {"start": 0, "end": 2, "action": "Road position, jack feet lower."},
+  {"start": 2, "end": 5.3, "action": "End signs rise, skirt extends, steps slide out and door opens."},
+  {"start": 4.3, "end": 7.2, "action": "Main sign lifts."},
+  {"start": 7.3, "end": 11.5, "action": "Flag poles, fabric, shutters and shelf supports open."},
+  {"start": 11.6, "end": 16.8, "action": "Shelves lower, side tray slides out."},
+  {"start": 16.8, "end": 23.2, "action": "Service and chasing lights."}
+ ],
+ "strike": [
+  {"start": 23.2, "end": 40, "action": "Reverse sequence."}
+ ],
+ "setupMin": 23.2,
+ "strikeMin": 16.8,
+ "setupCrew": 3,
+ "strikeCrew": 3,
+ "sources": [
+  "https://nationalsupplyonline.com/Carnival_Concession_flags.html",
+  "https://nationalsupplyonline.com/flags-vertical-stripe.html",
+  "https://www.nationalsupplyonline.com/Carnival_Concession_Flag.html",
+  "https://www.amusementline.com/flags/concession-flags.html"
+ ]
+}
