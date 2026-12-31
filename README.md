@@ -43,6 +43,30 @@ still in progress (wedge feeders, flywheel, bellows/reservoir mechanism):**
 A dedicated check (`tools/check_midway9.py`) verifies both stay fully absent from the repo on every
 run, alongside the existing `tools/check.py` card/path/SVG validator.
 
+### Satin Carousel v9 upgrade
+
+The v9 drop's own `install.mjs` refused to land the carousel automatically: its upgrade path only
+overwrites `docs/models/carousel.glb` when the file currently live in the target checkout hashes to
+one of a small list of known v1–v8 hashes recorded in the drop's `old-hashes.json`. The live v5
+carousel's actual sha256 wasn't in that list, so `install.mjs --upgrade` threw `Would overwrite a
+different model` even with `--upgrade` passed — a deliberate safety check against clobbering an
+unexpected file, not a sign of an actual conflict. Lewis confirmed this is the intended v9 upgrade
+(new drum-plinth/collar upright geometry, updated chariots and refreshed artwork per `Organs.md`'s
+own "Satin Carousel" section), so it was landed by hand instead of through the installer:
+
+- The previous v5 `docs/models/carousel.glb`, `docs/data/carousel.json`, `docs/pages/carousel.md`
+  and `docs/art/carousel.webp` were backed up to `.midway-backup-<timestamp>/` (same naming/shape
+  as `install.mjs --apply`'s own backup folder) before anything was overwritten.
+- `docs/models/carousel.glb` now ships the v9 model (meshopt + WebP, matching the drop's own
+  `deploy/models/carousel.glb`); `docs/art/carousel.webp` was re-rendered from the real v9 geometry.
+- The ride's real measured 16.12 × 20.93 m footprint is now registered in `layout-core.js`'s
+  `MEASURED` table (it previously had none, so it rendered as a ghost-box placeholder in the
+  sitewide grounds layout despite already having a v5 model).
+- See [docs/pages/carousel.md](docs/pages/carousel.md) for the geometry changes, and
+  [docs/textures/README.md](docs/textures/README.md) for the new near/far texture-resolution split
+  added for the shared paint/UV atlas — it's sized for the organ pieces' eventual reuse, not just
+  this ride, even though the organs themselves stay excluded for now.
+
 ## Rides
 
 | | | |

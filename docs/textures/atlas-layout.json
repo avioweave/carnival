@@ -1,0 +1,143 @@
+{
+  "channel": "TEXCOORD_0",
+  "origin": "top left",
+  "maps": {
+    "paintings": {
+      "file": "textures/paintings.png",
+      "material": "EnamelPanels",
+      "tiles": [
+        {
+          "label": "Trumpet",
+          "uMin": 0.0075,
+          "vMin": 0.0075,
+          "uMax": 0.4925,
+          "vMax": 0.4925
+        },
+        {
+          "label": "Harp",
+          "uMin": 0.5075,
+          "vMin": 0.0075,
+          "uMax": 0.9924999999999999,
+          "vMax": 0.4925
+        },
+        {
+          "label": "Castle",
+          "uMin": 0.0075,
+          "vMin": 0.5075,
+          "uMax": 0.4925,
+          "vMax": 0.9924999999999999
+        },
+        {
+          "label": "Carousel",
+          "uMin": 0.5075,
+          "vMin": 0.5075,
+          "uMax": 0.9924999999999999,
+          "vMax": 0.9924999999999999
+        }
+      ]
+    },
+    "scenes": {
+      "file": "textures/scenes.png",
+      "material": "scenes",
+      "tiles": [
+        {
+          "label": "Swan",
+          "uMin": 0.005,
+          "vMin": 0.005,
+          "uMax": 0.3283333333333333,
+          "vMax": 0.3283333333333333
+        },
+        {
+          "label": "Swallows",
+          "uMin": 0.3383333333333333,
+          "vMin": 0.005,
+          "uMax": 0.6616666666666666,
+          "vMax": 0.3283333333333333
+        },
+        {
+          "label": "Peacock",
+          "uMin": 0.6716666666666667,
+          "vMin": 0.005,
+          "uMax": 0.9950000000000001,
+          "vMax": 0.3283333333333333
+        },
+        {
+          "label": "Valley",
+          "uMin": 0.005,
+          "vMin": 0.3383333333333333,
+          "uMax": 0.3283333333333333,
+          "vMax": 0.6616666666666666
+        },
+        {
+          "label": "Steam train",
+          "uMin": 0.3383333333333333,
+          "vMin": 0.3383333333333333,
+          "uMax": 0.6616666666666666,
+          "vMax": 0.6616666666666666
+        },
+        {
+          "label": "Clipper",
+          "uMin": 0.6716666666666667,
+          "vMin": 0.3383333333333333,
+          "uMax": 0.9950000000000001,
+          "vMax": 0.6616666666666666
+        },
+        {
+          "label": "Pony",
+          "uMin": 0.005,
+          "vMin": 0.6716666666666667,
+          "uMax": 0.3283333333333333,
+          "vMax": 0.9950000000000001
+        },
+        {
+          "label": "Balloons",
+          "uMin": 0.3383333333333333,
+          "vMin": 0.6716666666666667,
+          "uMax": 0.6616666666666666,
+          "vMax": 0.9950000000000001
+        },
+        {
+          "label": "Ferris wheel",
+          "uMin": 0.6716666666666667,
+          "vMin": 0.6716666666666667,
+          "uMax": 0.9950000000000001,
+          "vMax": 0.9950000000000001
+        }
+      ]
+    },
+    "brocade": {
+      "file": "textures/brocade.png",
+      "material": "brocade",
+      "tiles": [
+        {
+          "label": "Roses",
+          "uMin": 0.0075,
+          "vMin": 0.0075,
+          "uMax": 0.4925,
+          "vMax": 0.4925
+        },
+        {
+          "label": "Diamonds",
+          "uMin": 0.5075,
+          "vMin": 0.0075,
+          "uMax": 0.9924999999999999,
+          "vMax": 0.4925
+        },
+        {
+          "label": "Stars",
+          "uMin": 0.0075,
+          "vMin": 0.5075,
+          "uMax": 0.4925,
+          "vMax": 0.9924999999999999
+        },
+        {
+          "label": "Wings",
+          "uMin": 0.5075,
+          "vMin": 0.5075,
+          "uMax": 0.9924999999999999,
+          "vMax": 0.9924999999999999
+        }
+      ]
+    }
+  }
+}
