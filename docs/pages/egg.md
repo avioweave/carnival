@@ -2,7 +2,7 @@
 
 ![egg scrambler, twist, grass cutter](../art/egg.webp)
 
-**egg scrambler, twist, grass cutter** · Rides · [Scene data](../data/egg.json)
+**egg scrambler, twist, grass cutter** · Rides · [Scene data](../data/egg.json) · [3D model](../viewer.html?model=egg-whisk)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 
@@ -12,11 +12,11 @@ The car seems headed for the fence until an abrupt sideways sweep. People slide 
 
 ## Dispatch and passenger movement
 
-12 units × 3 place(s) = **36 places**. All units accept guests together. Fill the farthest places first.
+12 units × 2 place(s) = **24 places**. All units accept guests together. Fill the farthest places first.
 
 | Board | Experience incl. transitions | Clear | One full group ahead at cycle start | Ideal guests/h |
 |---|---|---|---|---|
-| 90 s | 110 s | 55 s | 255 s | 508 |
+| 90 s | 110 s | 55 s | 255 s | 338 |
 
 This estimate runs one complete roster at a time. Empty places reduce throughput. A walk-through can overlap groups if the scene tracks room occupancy.
 
