@@ -41,15 +41,16 @@ small{color:#9fc3dd}
   <label>Seed <input id=seed type=number step=1 value=1></label>
   <label>Carnival size <select id=size>
    <option value=small>Small (roadside carnival)</option>
-   <option value=medium selected>Medium (county fair)</option>
-   <option value=large>Large (state fair, full catalog)</option>
+   <option value=medium>Medium (county fair)</option>
+   <option value=large selected>Large (state fair, full catalog)</option>
   </select></label>
   <button id=reroll>🎲 Reroll (new seed)</button>
   <button id=same>↻ Re-solve (same seed)</button>
   <label><input id=showZones type=checkbox checked> Zone rings</label>
+  <label><input id=builtOnly type=checkbox checked> Built attractions only (hide placeholder boxes)</label>
  </div>
  <div class=bar>
-  <label>☀️ Day <input id=night type=range min=0 max=100 value=15> 🌙 Night</label>
+  <label>☀️ Day <input id=night type=range min=0 max=100 value=85> 🌙 Night</label>
   <label><input id=steady type=checkbox> Steady lamps (no flicker chase)</label>
   <button id=playAnim class=on>⏸ Pause clips</button>
  </div>
@@ -336,7 +337,9 @@ let animTime = 0;
 
 function runSolve(seed, sizeKey) {
   const preset = SIZE_PRESETS[sizeKey];
-  const { subset, counts } = selectSubset(catalog, preset.frac, (seed ^ 0x9e3779b9) >>> 0);
+  const builtOnly = document.getElementById('builtOnly').checked;
+  const pool = builtOnly ? catalog.filter((c) => MEASURED[c.id]) : catalog;
+  const { subset, counts } = selectSubset(pool, preset.frac, (seed ^ 0x9e3779b9) >>> 0);
   const sol = solve(seed >>> 0, subset);
   currentSolution = sol;
   addZoneRings(sol);
@@ -353,7 +356,7 @@ function runSolve(seed, sizeKey) {
   const grandPicked = Object.values(counts).reduce((s, c) => s + c.picked, 0);
   const grandTotal = Object.values(counts).reduce((s, c) => s + c.total, 0);
   document.getElementById('reportBody').innerHTML = `
-    Seed <code>${seed}</code> · size <strong>${preset.label}</strong> (${Math.round(preset.frac * 100)}% of each category)<br>
+    Seed <code>${seed}</code> · size <strong>${preset.label}</strong> (${Math.round(preset.frac * 100)}% of each category)${builtOnly ? ' · <strong>built-only</strong>: sampled from the ' + pool.length + ' catalog ids that already have a real landed 3D model' : ''}<br>
     <table><tr><th>Category</th><th>placed</th><th>in full catalog</th></tr>${rows}<tr><td><strong>Total</strong></td><td><strong>${grandPicked}</strong></td><td><strong>${grandTotal}</strong></td></tr></table>
     ${total} items placed in this layout (${sol.rides.length} rides ring, ${sol.interior.length} interior, ${sol.back.length} backstage) · ${measuredCount} render as real loaded 3D models, ${total - measuredCount} are wireframe placeholders (no landed GLB yet).<br>
     Zone checks: <span class="${report.fail ? 'fail' : 'pass'}">${report.pass} pass / ${report.fail} fail</span>
@@ -428,6 +431,7 @@ fetch('catalog.json').then((r) => r.json()).then((data) => {
   document.getElementById('same').onclick = () => runSolve(parseInt(seedInput.value, 10) || 1, sizeSelect.value);
   sizeSelect.onchange = () => runSolve(parseInt(seedInput.value, 10) || 1, sizeSelect.value);
   document.getElementById('showZones').onchange = (e) => { zoneGroup.visible = e.target.checked; };
+  document.getElementById('builtOnly').onchange = () => runSolve(parseInt(seedInput.value, 10) || 1, sizeSelect.value);
   document.getElementById('night').oninput = (e) => applyNight(e.target.value / 100);
   document.getElementById('playAnim').onclick = (e) => {
     animPlaying = !animPlaying;
