@@ -1,0 +1,102 @@
+<!doctype html><html><head><meta charset=utf-8>
+<style>html,body{margin:0;background:#07172a}#stage{width:800px;height:400px}canvas{display:block}</style>
+</head><body>
+<div id="stage"></div>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+
+const W = 800, H = 400;
+const stage = document.getElementById('stage');
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x07172a);
+const camera = new THREE.PerspectiveCamera(42, W / H, 0.05, 4000);
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(W, H, false);
+stage.appendChild(renderer.domElement);
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x223344, 2.3));
+const dl = new THREE.DirectionalLight(0xffffff, 2.6);
+dl.position.set(6, 12, 6);
+scene.add(dl);
+const dl2 = new THREE.DirectionalLight(0xbfe0ff, 1.0);
+dl2.position.set(-8, 5, -6);
+scene.add(dl2);
+
+const dracoLoader = new DRACOLoader();
+dracoLoader.setDecoderPath('./vendor/jsm/libs/draco/gltf/');
+const loader = new GLTFLoader();
+loader.setDRACOLoader(dracoLoader);
+loader.setMeshoptDecoder(MeshoptDecoder);
+
+window.__status = 'loading';
+const params = new URLSearchParams(location.search);
+const id = params.get('model');
+
+loader.load(`./models/${id}.glb`, (gltf) => {
+  const root = gltf.scene;
+  scene.add(root);
+
+  // play first animation at a representative pose/time if present
+  if (gltf.animations && gltf.animations.length) {
+    const mixer = new THREE.AnimationMixer(root);
+    const clip = gltf.animations[0];
+    const action = mixer.clipAction(clip);
+    action.play();
+    mixer.update(clip.duration * 0.35);
+  }
+
+  if (params.get('debug')) {
+    const info = [];
+    root.traverse((o) => {
+      if (o.isMesh) {
+        const b = new THREE.Box3().setFromObject(o);
+        const s = b.getSize(new THREE.Vector3());
+        const c = b.getCenter(new THREE.Vector3());
+        info.push({ name: o.name, size: [s.x.toFixed(2), s.y.toFixed(2), s.z.toFixed(2)], center: [c.x.toFixed(2), c.y.toFixed(2), c.z.toFixed(2)] });
+      }
+    });
+    console.log('MESHINFO ' + JSON.stringify(info));
+  }
+
+  // Default: frame the whole model, same as the shared viewer. One model in this batch
+  // (egg-whisk) bakes extra wide-set background dressing far from the ride itself, which would
+  // otherwise shrink the ride to a speck; for that one id only, drop meshes whose center sits
+  // beyond a radius that was checked by hand against the ride's own real extent (so one model's
+  // override never silently changes how any other model gets framed).
+  const FRAME_MAX_RADIUS = { 'egg-whisk': 15 };
+  const maxRadius = FRAME_MAX_RADIUS[id];
+  const box = new THREE.Box3();
+  if (maxRadius) {
+    root.traverse((o) => {
+      if (!o.isMesh) return;
+      const b = new THREE.Box3().setFromObject(o);
+      if (!isFinite(b.min.x)) return;
+      if (b.getCenter(new THREE.Vector3()).length() <= maxRadius) box.union(b);
+    });
+    if (!isFinite(box.min.x)) box.setFromObject(root);
+  } else {
+    box.setFromObject(root);
+  }
+  const size = box.getSize(new THREE.Vector3());
+  const center = box.getCenter(new THREE.Vector3());
+  const len = size.length() || 10;
+  // 3/4 front-left-above view, same framing style as the shared viewer
+  const dir = new THREE.Vector3(0.62, 0.42, 0.66).normalize();
+  camera.position.copy(center).addScaledVector(dir, len * 0.95);
+  camera.near = Math.max(len / 200, 0.01);
+  camera.far = len * 25;
+  camera.lookAt(center);
+  camera.updateProjectionMatrix();
+
+  renderer.render(scene, camera);
+  window.__status = 'rendered';
+}, undefined, (err) => {
+  window.__status = 'error: ' + (err && err.message ? err.message : String(err));
+});
+</script>
+</body></html>
