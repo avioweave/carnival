@@ -14,6 +14,7 @@ input[type=number]{width:110px}
 #stage{position:relative;width:100%;aspect-ratio:16/10;background:#07172a;border-radius:12px;overflow:hidden;border:1px solid #1d3b57}
 #stage canvas{display:block;width:100%;height:100%}
 #tip{position:absolute;pointer-events:none;background:#0d263eee;border:1px solid #34516b;border-radius:8px;padding:6px 10px;font-size:13px;display:none;max-width:260px}
+#loading{position:absolute;top:10px;left:10px;background:#0d263eee;border:1px solid #34516b;border-radius:8px;padding:6px 12px;font-size:13px;color:#f8c66e;display:none}
 .legend{display:flex;gap:16px;flex-wrap:wrap;padding:12px 0;font-size:13px;color:#abc4db}
 .legend span{display:inline-flex;align-items:center;gap:6px}
 .sw{width:12px;height:12px;border-radius:3px;display:inline-block}
@@ -34,13 +35,14 @@ small{color:#9fc3dd}
   <button id=same>↻ Re-solve (same seed)</button>
   <label><input id=showZones type=checkbox checked> Show zone rings</label>
  </div>
- <div id=stage><div id=tip></div></div>
+ <div id=stage><div id=tip></div><div id=loading>Loading 3D models… <span id=loadingCount></span></div></div>
  <div class=legend>
   <span><i class=sw style="background:#6ce4d8"></i>Rides (outer ring)</span>
   <span><i class=sw style="background:#f8c66e"></i>Games (interior)</span>
   <span><i class=sw style="background:#ff9f68"></i>Food (interior)</span>
   <span><i class=sw style="background:#9fe36c"></i>Grounds · public (interior)</span>
   <span><i class=sw style="background:#8a6bff"></i>Grounds · utility (backstage, screened)</span>
+  <span><i class=sw style="background:#cfe3f5;border:1px dashed #cfe3f5"></i>Wireframe = no real model yet (placeholder)</span>
  </div>
  <div id=report><h3>Placement verification</h3><div id=reportBody>Solving…</div></div>
 </main>
@@ -48,6 +50,9 @@ small{color:#9fc3dd}
 <script type="module">
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 
 // ---------------------------------------------------------------------
 // Measured real footprints (meters), read from the landed GLBs in
@@ -58,12 +63,22 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 // (documented in the repo commit for this page). Items not in this table
 // have no landed model yet and use the documented fallback rule below.
 // ---------------------------------------------------------------------
-const MEASURED = {"sky-stitch":{"x":17.44,"z":8.4,"model":"sky-stitch"},"grand-bobbin":{"x":32.44,"z":11.56,"model":"grand-bobbin"},"egg":{"x":59.61,"z":49.51,"model":"egg-whisk"},"wheel":{"x":21.56,"z":11.56,"model":"bobbin-gondola"},"floss":{"x":2.63,"z":1.99,"model":"cart-cotton-candy"},"pop":{"x":1.66,"z":0.91,"model":"cart-popcorn"},"lemon":{"x":7.22,"z":2.96,"model":"lemonade"},"cream":{"x":7.22,"z":2.96,"model":"soft-serve"},"ice":{"x":5.53,"z":2.96,"model":"snow-cones"},"pretzel":{"x":1.65,"z":0.91,"model":"cart-soft-pretzels"},"ear":{"x":7.22,"z":2.96,"model":"elephant-ears"},"griddle":{"x":2.64,"z":1.99,"model":"cart-hot-dogs"},"nuts":{"x":2.62,"z":1.99,"model":"cart-roasted-nuts"},"peanuts":{"x":1.79,"z":1.68,"model":"cart-boiled-peanuts"},"barrel":{"x":1.02,"z":1.1,"model":"cart-pickle-barrel"},"dill":{"x":1.61,"z":1.68,"model":"cart-pickle-stand"},"darts":{"x":7.85,"z":5.45,"model":"game-darts"},"ducks":{"x":4.93,"z":4.93,"model":"game-ducks"},"rings":{"x":4.93,"z":4.93,"model":"game-rings"},"hoops":{"x":7.85,"z":5.45,"model":"game-hoops"},"bottles":{"x":6.58,"z":3.64,"model":"game-bottles"},"moles":{"x":7.85,"z":5.45,"model":"game-moles"},"roll":{"x":7.85,"z":5.45,"model":"game-roll"},"fish":{"x":4.93,"z":4.93,"model":"game-fish"}};
+const MEASURED = {"sky-stitch":{"x":17.44,"z":8.4,"model":"sky-stitch"},"grand-bobbin":{"x":32.44,"z":11.56,"model":"grand-bobbin"},"egg":{"x":59.61,"z":49.51,"model":"egg-whisk"},"wheel":{"x":21.56,"z":11.56,"model":"bobbin-gondola"},"floss":{"x":2.63,"z":1.99,"model":"cart-cotton-candy"},"pop":{"x":1.66,"z":0.91,"model":"cart-popcorn"},"lemon":{"x":7.22,"z":2.96,"model":"lemonade"},"cream":{"x":7.22,"z":2.96,"model":"soft-serve"},"ice":{"x":5.53,"z":2.96,"model":"snow-cones"},"pretzel":{"x":1.65,"z":0.91,"model":"cart-soft-pretzels"},"ear":{"x":7.22,"z":2.96,"model":"elephant-ears"},"griddle":{"x":2.64,"z":1.99,"model":"cart-hot-dogs"},"nuts":{"x":2.62,"z":1.99,"model":"cart-roasted-nuts"},"peanuts":{"x":1.79,"z":1.68,"model":"cart-boiled-peanuts"},"barrel":{"x":1.02,"z":1.1,"model":"cart-pickle-barrel"},"dill":{"x":1.61,"z":1.68,"model":"cart-pickle-stand"},"darts":{"x":7.85,"z":5.45,"model":"game-darts"},"ducks":{"x":4.93,"z":4.93,"model":"game-ducks"},"rings":{"x":4.93,"z":4.93,"model":"game-rings"},"hoops":{"x":7.85,"z":5.45,"model":"game-hoops"},"bottles":{"x":6.58,"z":3.64,"model":"game-bottles"},"moles":{"x":7.85,"z":5.45,"model":"game-moles"},"roll":{"x":7.85,"z":5.45,"model":"game-roll"},"fishtoss":{"x":4.93,"z":4.93,"model":"game-fish"}};
 
 // Catalog ids that also appear verbatim as a viewer.html <option value>
 // (confirmed against viewer.html's <select id=model> list). Everything
 // else routes to its index.html#pages/<id> story page instead.
 const VIEWER_IDS = new Set(["sky-stitch","grand-bobbin","egg-whisk","bobbin-gondola","cart-cotton-candy","cart-popcorn","lemonade","soft-serve","snow-cones","cart-soft-pretzels","elephant-ears","cart-hot-dogs","cart-roasted-nuts","cart-boiled-peanuts","cart-pickle-barrel","cart-pickle-stand","game-darts","game-ducks","game-rings","game-hoops","game-bottles","game-moles","game-roll","game-fish"]);
+
+// Midway Games category ids use the '-far' LOD tier for this scattered
+// top-down scene (see docs/pages/midway-games.md's triangle-budget
+// section: near tier is 98k-276k tris each, meant for a single close-up
+// view; far tier (~25k-39k tris) is exactly the "distant background
+// booth" case this all-at-once grounds scene is).
+function modelUrlFor(item, m) {
+  const suffix = item.category === 'Games' ? '-far' : '';
+  return `models/${m.model}${suffix}.glb`;
+}
 
 // Grounds utility/service subset that must stay screened behind the ride
 // ring, off the public guest route — per Lewis's ask and the pages/bunk
@@ -286,6 +301,7 @@ camera.lookAt(0, 0, 0);
 
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableRotate = true;
+window.__camera = camera; window.__controls = controls; window.__scene = scene;
 controls.maxPolarAngle = Math.PI * 0.49;
 controls.minDistance = 20;
 controls.maxDistance = 600;
@@ -295,11 +311,50 @@ const sun = new THREE.DirectionalLight(0xffffff, 0.8);
 sun.position.set(80, 140, 60);
 scene.add(sun);
 
+// GLTF loading pipeline reused verbatim from viewer.html (same Draco +
+// Meshopt setup) so real models decode identically here.
+const dracoLoader = new DRACOLoader();
+dracoLoader.setDecoderPath('./vendor/jsm/libs/draco/gltf/');
+const gltfLoader = new GLTFLoader();
+gltfLoader.setDRACOLoader(dracoLoader);
+gltfLoader.setMeshoptDecoder(MeshoptDecoder);
+
+// Cache loaded GLB scenes by URL so an id that shares its source file
+// with another id (e.g. any future cart-* cross-link) only triggers one
+// network fetch/parse; every placed instance clones the already-parsed
+// Object3D (geometry/material buffers are shared by reference, only the
+// lightweight node graph + transforms are duplicated per clone).
+const modelCache = new Map(); // url -> Promise<THREE.Object3D template>
+function loadModelTemplate(url) {
+  if (!modelCache.has(url)) {
+    modelCache.set(url, new Promise((resolve, reject) => {
+      gltfLoader.load(url, (gltf) => resolve(gltf.scene), undefined, reject);
+    }));
+  }
+  return modelCache.get(url);
+}
+
+const loadingEl = document.getElementById('loading');
+const loadingCountEl = document.getElementById('loadingCount');
+let pendingLoads = 0;
+window.__pendingModelLoads = 0;
+function bumpLoading(delta) {
+  pendingLoads += delta;
+  window.__pendingModelLoads = pendingLoads;
+  if (pendingLoads > 0) {
+    loadingEl.style.display = 'block';
+    loadingCountEl.textContent = `(${pendingLoads} left)`;
+  } else {
+    loadingEl.style.display = 'none';
+  }
+}
+
 const COLORS = { Rides: 0x6ce4d8, Games: 0xf8c66e, Food: 0xff9f68, GroundsPublic: 0x9fe36c, GroundsBack: 0x8a6bff };
 
 let itemGroup = new THREE.Group();
 let zoneGroup = new THREE.Group();
 scene.add(itemGroup, zoneGroup);
+window.__itemGroup = itemGroup;
 const raycaster = new THREE.Raycaster();
 const pointer = new THREE.Vector2();
 
@@ -354,17 +409,72 @@ function colorFor(p) {
   return 0xffffff;
 }
 
+// A clearly "not real" ghost box: thin wireframe edges + a near-invisible
+// fill (so raycasting/hover still works) instead of the old solid box,
+// so placeholders read as obviously less detailed than a loaded model.
+function makeGhostBox(p) {
+  const h = 2.2;
+  const geo = new THREE.BoxGeometry(p.fp.x, h, p.fp.z);
+  const wire = new THREE.LineSegments(
+    new THREE.EdgesGeometry(geo),
+    new THREE.LineBasicMaterial({ color: colorFor(p), transparent: true, opacity: 0.85 })
+  );
+  const fill = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: colorFor(p), transparent: true, opacity: 0.1, depthWrite: false }));
+  const g = new THREE.Group();
+  g.add(fill, wire);
+  g.position.y = h / 2;
+  return g;
+}
+
+// Center a loaded GLB template's clone on the ground directly below the
+// item's wrapper group (which already sits at the item's x/z). No
+// rescaling: MEASURED's x/z IS the model's own real footprint, so the
+// model is placed at its authored scale.
+function groundModel(inst) {
+  const box = new THREE.Box3().setFromObject(inst);
+  const center = box.getCenter(new THREE.Vector3());
+  inst.position.x -= center.x;
+  inst.position.z -= center.z;
+  inst.position.y -= box.min.y;
+  return inst;
+}
+
+// Resolve the per-item wrapper group (the thing carrying userData) from
+// any mesh deep inside a loaded GLTF hit by the raycaster.
+function rootDataOf(object) {
+  let o = object;
+  while (o && o.parent !== itemGroup) o = o.parent;
+  return o ? o.userData : null;
+}
+
+let renderGen = 0;
 function renderSolution(sol) {
+  const myGen = ++renderGen;
   itemGroup.clear();
   const everything = [...sol.interior, ...sol.rides, ...sol.back];
   for (const p of everything) {
-    const h = p.fp.measured ? 4 : 2.2;
-    const geo = new THREE.BoxGeometry(p.fp.x, h, p.fp.z);
-    const mat = new THREE.MeshStandardMaterial({ color: colorFor(p), opacity: p.fp.measured ? 1 : 0.85, transparent: !p.fp.measured });
-    const mesh = new THREE.Mesh(geo, mat);
-    mesh.position.set(p.x, h / 2, p.z);
-    mesh.userData = { id: p.id, name: p.name, category: p.category, measured: p.fp.measured, link: linkFor(p) };
-    itemGroup.add(mesh);
+    const group = new THREE.Group();
+    group.position.set(p.x, 0, p.z);
+    group.userData = { id: p.id, name: p.name, category: p.category, measured: p.fp.measured, loaded: false, link: linkFor(p) };
+    itemGroup.add(group);
+
+    const ghost = makeGhostBox(p);
+    group.add(ghost);
+
+    if (p.fp.measured) {
+      const m = MEASURED[p.id];
+      const url = modelUrlFor(p, m);
+      bumpLoading(1);
+      loadModelTemplate(url).then((template) => {
+        if (myGen !== renderGen) return; // scene rerolled before this landed
+        const inst = groundModel(template.clone(true));
+        group.remove(ghost);
+        group.add(inst);
+        group.userData.loaded = true;
+      }).catch((err) => {
+        console.error('model load failed for', p.id, url, err);
+      }).finally(() => bumpLoading(-1));
+    }
   }
   document.getElementById('showZones').onchange = (e) => { zoneGroup.visible = e.target.checked; };
 }
@@ -381,13 +491,14 @@ renderer.domElement.addEventListener('pointermove', (e) => {
   pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
   pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
   raycaster.setFromCamera(pointer, camera);
-  const hits = raycaster.intersectObjects(itemGroup.children);
-  if (hits.length) {
-    const d = hits[0].object.userData;
+  const hits = raycaster.intersectObjects(itemGroup.children, true);
+  const d = hits.length ? rootDataOf(hits[0].object) : null;
+  if (d) {
     tip.style.display = 'block';
     tip.style.left = (e.clientX - stage.getBoundingClientRect().left + 14) + 'px';
     tip.style.top = (e.clientY - stage.getBoundingClientRect().top + 10) + 'px';
-    tip.innerHTML = `<strong>${d.name}</strong><br>${d.category}${d.measured ? ' · measured footprint' : ' · placeholder footprint'}<br><small>click to open</small>`;
+    const status = d.measured ? (d.loaded ? ' · real 3D model' : ' · loading real model…') : ' · placeholder footprint (no model yet)';
+    tip.innerHTML = `<strong>${d.name}</strong><br>${d.category}${status}<br><small>click to open</small>`;
     renderer.domElement.style.cursor = 'pointer';
   } else {
     tip.style.display = 'none';
@@ -399,9 +510,10 @@ renderer.domElement.addEventListener('click', (e) => {
   pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
   pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
   raycaster.setFromCamera(pointer, camera);
-  const hits = raycaster.intersectObjects(itemGroup.children);
-  if (hits.length) {
-    location.href = hits[0].object.userData.link;
+  const hits = raycaster.intersectObjects(itemGroup.children, true);
+  const d = hits.length ? rootDataOf(hits[0].object) : null;
+  if (d) {
+    location.href = d.link;
   }
 });
 
@@ -426,7 +538,7 @@ function runSolve(seed) {
   const measuredCount = [...sol.interior, ...sol.rides, ...sol.back].filter((p) => p.fp.measured).length;
   const total = sol.interior.length + sol.rides.length + sol.back.length;
   body.innerHTML = `
-    Seed <code>${seed}</code> · ${total} items placed (${sol.rides.length} rides ring, ${sol.interior.length} interior, ${sol.back.length} backstage) · ${measuredCount} with measured GLB footprints, ${total - measuredCount} placeholder.<br>
+    Seed <code>${seed}</code> · ${total} items placed (${sol.rides.length} rides ring, ${sol.interior.length} interior, ${sol.back.length} backstage) · ${measuredCount} render as real loaded 3D models, ${total - measuredCount} are wireframe placeholders (no landed GLB yet).<br>
     Zone checks: <span class="${report.fail ? 'fail' : 'pass'}">${report.pass} pass / ${report.fail} fail</span>
     · Overlap pairs found: <span class="${report.overlaps ? 'fail' : 'pass'}">${report.overlaps}</span>
     · Interior radius R<sub>in</sub>=${sol.Rin.toFixed(1)}m, ride ring ${sol.ringInner.toFixed(1)}–${sol.ringOuter.toFixed(1)}m, backstage band ${sol.backInner.toFixed(1)}–${sol.backOuter.toFixed(1)}m.
