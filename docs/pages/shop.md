@@ -2,7 +2,7 @@
 
 ![mobile workshop](../art/shop.webp)
 
-**mobile workshop** · Grounds · [Scene data](../data/shop.json)
+**mobile workshop** · Grounds · [Scene data](../data/shop.json) · [3D model](../viewer.html?model=shop)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

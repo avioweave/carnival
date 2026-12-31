@@ -2,6 +2,8 @@
 
 ## Grounds
 
+16 of the 18 Grounds entries now have a real baked 3D model ([3D model] link on each page, `docs/viewer.html?model=<id>`) and a reference still rendered from that model — the Carnival Grounds drop added real GLBs for tickets, arch, rails, diesel, crossing, distro, lights, water-tank, toilets, aid, dining, trash, bunk, shop, stock and operator. [Long Spool](pages/haul.md) and [Chain Cradle](pages/chain-cart.md) remain spec-only pages (deliberately excluded from this drop per its README; no real model yet).
+
 | | | |
 |---|---|---|
 | [![Ticket Loom](art/tickets.webp)](pages/tickets.md)<br>**[Ticket Loom](pages/tickets.md)**<br>ticket wagon | [![Welcome Warp](art/arch.webp)](pages/arch.md)<br>**[Welcome Warp](pages/arch.md)**<br>entry arch | [![Queue Quilt](art/rails.webp)](pages/rails.md)<br>**[Queue Quilt](pages/rails.md)**<br>switchbacks and gates |

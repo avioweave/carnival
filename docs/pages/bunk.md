@@ -2,7 +2,7 @@
 
 ![crew bunkhouse](../art/bunk.webp)
 
-**crew bunkhouse** · Grounds · [Scene data](../data/bunk.json)
+**crew bunkhouse** · Grounds · [Scene data](../data/bunk.json) · [3D model](../viewer.html?model=bunk)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

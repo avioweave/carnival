@@ -2,7 +2,7 @@
 
 ![picnic canopy](../art/dining.webp)
 
-**picnic canopy** · Grounds · [Scene data](../data/dining.json)
+**picnic canopy** · Grounds · [Scene data](../data/dining.json) · [3D model](../viewer.html?model=dining)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

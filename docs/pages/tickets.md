@@ -2,7 +2,7 @@
 
 ![ticket wagon](../art/tickets.webp)
 
-**ticket wagon** · Grounds · [Scene data](../data/tickets.json)
+**ticket wagon** · Grounds · [Scene data](../data/tickets.json) · [3D model](../viewer.html?model=tickets)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

@@ -2,7 +2,7 @@
 
 ![diesel generator trailer](../art/diesel.webp)
 
-**diesel generator trailer** · Grounds · [Scene data](../data/diesel.json)
+**diesel generator trailer** · Grounds · [Scene data](../data/diesel.json) · [3D model](../viewer.html?model=diesel)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

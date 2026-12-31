@@ -2,7 +2,7 @@
 
 ![portable light tower](../art/lights.webp)
 
-**portable light tower** · Grounds · [Scene data](../data/lights.json)
+**portable light tower** · Grounds · [Scene data](../data/lights.json) · [3D model](../viewer.html?model=lights)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

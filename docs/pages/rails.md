@@ -2,7 +2,7 @@
 
 ![switchbacks and gates](../art/rails.webp)
 
-**switchbacks and gates** · Grounds · [Scene data](../data/rails.json)
+**switchbacks and gates** · Grounds · [Scene data](../data/rails.json) · [3D model](../viewer.html?model=rails)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

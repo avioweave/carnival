@@ -2,7 +2,7 @@
 
 ![first aid and reunion tent](../art/aid.webp)
 
-**first aid and reunion tent** · Grounds · [Scene data](../data/aid.json)
+**first aid and reunion tent** · Grounds · [Scene data](../data/aid.json) · [3D model](../viewer.html?model=aid)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

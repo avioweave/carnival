@@ -22,5 +22,21 @@
   "nuts": "cart-roasted-nuts",
   "peanuts": "cart-boiled-peanuts",
   "barrel": "cart-pickle-barrel",
-  "dill": "cart-pickle-stand"
+  "dill": "cart-pickle-stand",
+  "aid": "aid",
+  "arch": "arch",
+  "bunk": "bunk",
+  "crossing": "crossing",
+  "diesel": "diesel",
+  "dining": "dining",
+  "distro": "distro",
+  "lights": "lights",
+  "operator": "operator",
+  "rails": "rails",
+  "shop": "shop",
+  "stock": "stock",
+  "tickets": "tickets",
+  "toilets": "toilets",
+  "trash": "trash",
+  "water-tank": "water-tank"
 }

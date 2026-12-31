@@ -2,7 +2,7 @@
 
 ![prize stock trailer](../art/stock.webp)
 
-**prize stock trailer** · Grounds · [Scene data](../data/stock.json)
+**prize stock trailer** · Grounds · [Scene data](../data/stock.json) · [3D model](../viewer.html?model=stock)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

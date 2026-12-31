@@ -2,7 +2,7 @@
 
 ![refuse and recycling stations](../art/trash.webp)
 
-**refuse and recycling stations** · Grounds · [Scene data](../data/trash.json)
+**refuse and recycling stations** · Grounds · [Scene data](../data/trash.json) · [3D model](../viewer.html?model=trash)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

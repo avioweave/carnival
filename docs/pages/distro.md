@@ -2,7 +2,7 @@
 
 ![power distribution enclosure](../art/distro.webp)
 
-**power distribution enclosure** · Grounds · [Scene data](../data/distro.json)
+**power distribution enclosure** · Grounds · [Scene data](../data/distro.json) · [3D model](../viewer.html?model=distro)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

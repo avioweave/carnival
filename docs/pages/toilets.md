@@ -2,7 +2,7 @@
 
 ![portable toilets and wash point](../art/toilets.webp)
 
-**portable toilets and wash point** · Grounds · [Scene data](../data/toilets.json)
+**portable toilets and wash point** · Grounds · [Scene data](../data/toilets.json) · [3D model](../viewer.html?model=toilets)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

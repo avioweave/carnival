@@ -2,7 +2,7 @@
 
 ![entry arch](../art/arch.webp)
 
-**entry arch** · Grounds · [Scene data](../data/arch.json)
+**entry arch** · Grounds · [Scene data](../data/arch.json) · [3D model](../viewer.html?model=arch)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 
