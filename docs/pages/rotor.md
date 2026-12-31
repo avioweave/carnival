@@ -2,7 +2,7 @@
 
 ![open rotor, Round-Up, standing Casino variant](../art/rotor.webp)
 
-**open rotor, Round-Up, standing Casino variant** · Rides · [Scene data](../data/rotor.json)
+**open rotor, Round-Up, standing Casino variant** · Rides · [Scene data](../data/rotor.json) · [3D model](../viewer.html?model=rotor)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

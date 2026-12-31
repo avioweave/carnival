@@ -2,7 +2,7 @@
 
 ![bumper cars, dodgems](../art/dodgems.webp)
 
-**bumper cars, dodgems** · Rides · [Scene data](../data/dodgems.json)
+**bumper cars, dodgems** · Rides · [Scene data](../data/dodgems.json) · [3D model](../viewer.html?model=dodgems)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

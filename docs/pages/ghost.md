@@ -2,7 +2,7 @@
 
 ![ghost train, haunted dark ride](../art/ghost.webp)
 
-**ghost train, haunted dark ride** · Rides · [Scene data](../data/ghost.json)
+**ghost train, haunted dark ride** · Rides · [Scene data](../data/ghost.json) · [3D model](../viewer.html?model=ghost)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

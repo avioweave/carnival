@@ -2,7 +2,7 @@
 
 ![kiddie coaster, dragon wagon](../art/dragon.webp)
 
-**kiddie coaster, dragon wagon** · Rides · [Scene data](../data/dragon.json)
+**kiddie coaster, dragon wagon** · Rides · [Scene data](../data/dragon.json) · [3D model](../viewer.html?model=dragon)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

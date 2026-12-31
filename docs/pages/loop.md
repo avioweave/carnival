@@ -2,13 +2,23 @@
 
 ![Zipper, traveling cage boom](../art/loop.webp)
 
-**Zipper, traveling cage boom** · Rides · [Scene data](../data/loop.json)
+**Zipper, traveling cage boom** · Rides · [Scene data](../data/loop.json) · [3D model](../viewer.html?model=loop)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 
 Each cage rolls independently. The fast sweep around an end pulley produces a very different stomach drop from the long straightaway.
 
 **5 tickets** · Thrill 5/5 · Queasiness 5/5 · 3 on shift · 62 kW show allowance including lights · electric, no local engine plume
+
+### Tumble: cage-spin option on the same ride
+
+![Loop Stitch · Tumble, cage-spin option](../art/loop-roll.webp)
+
+**[3D model — Tumble option](../viewer.html?model=loop-roll)**
+
+The delivered drop ships a second GLB, `loop-roll` ("Loop Stitch • Tumble"), alongside this ride's `loop` model. It is **not a separate attraction** — same 12 × 2 cars, same 24 places, same entry/exit/operator-panel coordinates (`-3.54, 0, 6.4` / `3.54, 0, 6.4` / `-5.76, 0, 4.89`) and the same real-world reference (the Chance portable Zipper). The only difference is a selectable "Pick a cage and adjust Pitch" launch-spin feature: after dispatch, chosen cages get a simulated push-spin and turn at their own pace (independently of other groups' exchanges) before settling, rather than riding level like the base `loop` model. The source README frames this explicitly as an added *option* on Loop Stitch, not a new ride.
+
+Documented here as an alternate mode of this catalog entry rather than a duplicate card — see `loop-roll` in the viewer's model picker for the spinning-cage variant, loaded from `docs/models/loop-roll.glb`.
 
 ## Dispatch and passenger movement
 

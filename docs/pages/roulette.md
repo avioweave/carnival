@@ -2,7 +2,7 @@
 
 ![Casino variant, Trabant, satellite wheel](../art/roulette.webp)
 
-**Casino variant, Trabant, satellite wheel** · Rides · [Scene data](../data/roulette.json)
+**Casino variant, Trabant, satellite wheel** · Rides · [Scene data](../data/roulette.json) · [3D model](../viewer.html?model=roulette)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

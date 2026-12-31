@@ -2,7 +2,7 @@
 
 ![wild mouse, switchback coaster](../art/mouse.webp)
 
-**wild mouse, switchback coaster** · Rides · [Scene data](../data/mouse.json)
+**wild mouse, switchback coaster** · Rides · [Scene data](../data/mouse.json) · [3D model](../viewer.html?model=mouse)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

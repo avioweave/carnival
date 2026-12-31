@@ -2,7 +2,7 @@
 
 ![music express, Himalaya, flying bobs](../art/music.webp)
 
-**music express, Himalaya, flying bobs** · Rides · [Scene data](../data/music.json)
+**music express, Himalaya, flying bobs** · Rides · [Scene data](../data/music.json) · [3D model](../viewer.html?model=music)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

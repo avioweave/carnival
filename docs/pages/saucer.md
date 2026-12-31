@@ -2,7 +2,7 @@
 
 ![enclosed rotor, spinning spaceship](../art/saucer.webp)
 
-**enclosed rotor, spinning spaceship** · Rides · [Scene data](../data/saucer.json)
+**enclosed rotor, spinning spaceship** · Rides · [Scene data](../data/saucer.json) · [3D model](../viewer.html?model=saucer)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

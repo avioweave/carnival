@@ -2,7 +2,7 @@
 
 ![tower swings, flying chairs](../art/tower.webp)
 
-**tower swings, flying chairs** · Rides · [Scene data](../data/tower.json)
+**tower swings, flying chairs** · Rides · [Scene data](../data/tower.json) · [3D model](../viewer.html?model=tower)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

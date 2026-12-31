@@ -2,7 +2,7 @@
 
 ![double wheel, sky wheel](../art/double.webp)
 
-**double wheel, sky wheel** · Rides · [Scene data](../data/double.json)
+**double wheel, sky wheel** · Rides · [Scene data](../data/double.json) · [3D model](../viewer.html?model=double)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

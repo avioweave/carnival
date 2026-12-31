@@ -2,7 +2,7 @@
 
 ![twin hammers, looping pendulums](../art/hammers.webp)
 
-**twin hammers, looping pendulums** · Rides · [Scene data](../data/hammers.json)
+**twin hammers, looping pendulums** · Rides · [Scene data](../data/hammers.json) · [3D model](../viewer.html?model=hammers)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

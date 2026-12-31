@@ -2,7 +2,7 @@
 
 ![paratrooper, umbrella ride](../art/chutes.webp)
 
-**paratrooper, umbrella ride** · Rides · [Scene data](../data/chutes.json)
+**paratrooper, umbrella ride** · Rides · [Scene data](../data/chutes.json) · [3D model](../viewer.html?model=chutes)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

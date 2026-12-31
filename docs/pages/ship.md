@@ -2,7 +2,7 @@
 
 ![pirate ship, swinging galleon](../art/ship.webp)
 
-**pirate ship, swinging galleon** · Rides · [Scene data](../data/ship.json)
+**pirate ship, swinging galleon** · Rides · [Scene data](../data/ship.json) · [3D model](../viewer.html?model=ship)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

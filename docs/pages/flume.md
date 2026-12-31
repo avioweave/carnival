@@ -2,7 +2,7 @@
 
 ![portable flume, log ride](../art/flume.webp)
 
-**portable flume, log ride** · Rides · [Scene data](../data/flume.json)
+**portable flume, log ride** · Rides · [Scene data](../data/flume.json) · [3D model](../viewer.html?model=flume)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

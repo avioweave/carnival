@@ -2,6 +2,8 @@
 
 ## Rides
 
+All 37 ride entries below now have a real baked 3D model ([3D model] link on each page, `docs/viewer.html?model=<id>`) and a reference still rendered from that model — the Midway Rides drop added real GLBs for 33 of these entries plus Loop Stitch's "Tumble" cage-spin option (see [Loop Stitch](pages/loop.md), documented as an alternate mode of that same entry rather than a separate card).
+
 | | | |
 |---|---|---|
 | [![Sky Stitch](art/sky-stitch.webp)](pages/sky-stitch.md)<br>**[Sky Stitch](pages/sky-stitch.md)**<br>chain swings | [![Roulette Rosette](art/roulette.webp)](pages/roulette.md)<br>**[Roulette Rosette](pages/roulette.md)**<br>Casino variant | [![Coil Twist](art/coil.webp)](pages/coil.md)<br>**[Coil Twist](pages/coil.md)**<br>Cobra family |

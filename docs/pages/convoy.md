@@ -2,7 +2,7 @@
 
 ![kiddie convoy, jeep ride](../art/convoy.webp)
 
-**kiddie convoy, jeep ride** · Rides · [Scene data](../data/convoy.json)
+**kiddie convoy, jeep ride** · Rides · [Scene data](../data/convoy.json) · [3D model](../viewer.html?model=convoy)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

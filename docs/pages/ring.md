@@ -2,7 +2,7 @@
 
 ![ring coaster, looping train](../art/ring.webp)
 
-**ring coaster, looping train** · Rides · [Scene data](../data/ring.json)
+**ring coaster, looping train** · Rides · [Scene data](../data/ring.json) · [3D model](../viewer.html?model=ring)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

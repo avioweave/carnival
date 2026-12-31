@@ -2,7 +2,7 @@
 
 ![miniature railway, kiddie train](../art/train.webp)
 
-**miniature railway, kiddie train** · Rides · [Scene data](../data/train.json)
+**miniature railway, kiddie train** · Rides · [Scene data](../data/train.json) · [3D model](../viewer.html?model=train)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

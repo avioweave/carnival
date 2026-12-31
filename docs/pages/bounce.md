@@ -2,7 +2,7 @@
 
 ![bounce house, moonwalk](../art/bounce.webp)
 
-**bounce house, moonwalk** · Rides · [Scene data](../data/bounce.json)
+**bounce house, moonwalk** · Rides · [Scene data](../data/bounce.json) · [3D model](../viewer.html?model=bounce)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

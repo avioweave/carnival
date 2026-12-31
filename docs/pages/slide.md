@@ -2,7 +2,7 @@
 
 ![super slide, sack slide](../art/slide.webp)
 
-**super slide, sack slide** · Rides · [Scene data](../data/slide.json)
+**super slide, sack slide** · Rides · [Scene data](../data/slide.json) · [3D model](../viewer.html?model=slide)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

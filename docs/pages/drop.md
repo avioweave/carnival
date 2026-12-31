@@ -2,7 +2,7 @@
 
 ![drop tower, free fall](../art/drop.webp)
 
-**drop tower, free fall** · Rides · [Scene data](../data/drop.json)
+**drop tower, free fall** · Rides · [Scene data](../data/drop.json) · [3D model](../viewer.html?model=drop)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

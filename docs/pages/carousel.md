@@ -2,7 +2,7 @@
 
 ![merry-go-round, galloper](../art/carousel.webp)
 
-**merry-go-round, galloper** · Rides · [Scene data](../data/carousel.json)
+**merry-go-round, galloper** · Rides · [Scene data](../data/carousel.json) · [3D model](../viewer.html?model=carousel)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

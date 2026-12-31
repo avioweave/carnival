@@ -2,7 +2,7 @@
 
 ![tea cups, spinning cups](../art/cups.webp)
 
-**tea cups, spinning cups** · Rides · [Scene data](../data/cups.json)
+**tea cups, spinning cups** · Rides · [Scene data](../data/cups.json) · [3D model](../viewer.html?model=cups)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

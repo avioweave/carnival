@@ -2,7 +2,7 @@
 
 ![flying planes, kiddie jets](../art/planes.webp)
 
-**flying planes, kiddie jets** · Rides · [Scene data](../data/planes.json)
+**flying planes, kiddie jets** · Rides · [Scene data](../data/planes.json) · [3D model](../viewer.html?model=planes)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

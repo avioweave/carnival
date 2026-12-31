@@ -2,7 +2,7 @@
 
 ![Cobra family, cluster spinner](../art/coil.webp)
 
-**Cobra family, cluster spinner** · Rides · [Scene data](../data/coil.json)
+**Cobra family, cluster spinner** · Rides · [Scene data](../data/coil.json) · [3D model](../viewer.html?model=coil)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

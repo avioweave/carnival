@@ -2,7 +2,7 @@
 
 ![fun house, crazy house](../art/funhouse.webp)
 
-**fun house, crazy house** · Rides · [Scene data](../data/funhouse.json)
+**fun house, crazy house** · Rides · [Scene data](../data/funhouse.json) · [3D model](../viewer.html?model=funhouse)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

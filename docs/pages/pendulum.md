@@ -2,7 +2,7 @@
 
 ![spinning pendulum, frisbee ride](../art/pendulum.webp)
 
-**spinning pendulum, frisbee ride** · Rides · [Scene data](../data/pendulum.json)
+**spinning pendulum, frisbee ride** · Rides · [Scene data](../data/pendulum.json) · [3D model](../viewer.html?model=pendulum)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

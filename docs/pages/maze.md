@@ -2,7 +2,7 @@
 
 ![glass house, mirror maze](../art/maze.webp)
 
-**glass house, mirror maze** · Rides · [Scene data](../data/maze.json)
+**glass house, mirror maze** · Rides · [Scene data](../data/maze.json) · [3D model](../viewer.html?model=maze)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

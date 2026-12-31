@@ -2,7 +2,7 @@
 
 ![dry boats, boat merry-go-round](../art/boats.webp)
 
-**dry boats, boat merry-go-round** · Rides · [Scene data](../data/boats.json)
+**dry boats, boat merry-go-round** · Rides · [Scene data](../data/boats.json) · [3D model](../viewer.html?model=boats)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

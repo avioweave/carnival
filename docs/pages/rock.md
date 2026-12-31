@@ -2,7 +2,7 @@
 
 ![rocking cage wheel, looping tubs](../art/rock.webp)
 
-**rocking cage wheel, looping tubs** · Rides · [Scene data](../data/rock.json)
+**rocking cage wheel, looping tubs** · Rides · [Scene data](../data/rock.json) · [3D model](../viewer.html?model=rock)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

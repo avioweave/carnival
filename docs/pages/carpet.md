@@ -2,7 +2,7 @@
 
 ![magic carpet, orbital bench](../art/carpet.webp)
 
-**magic carpet, orbital bench** · Rides · [Scene data](../data/carpet.json)
+**magic carpet, orbital bench** · Rides · [Scene data](../data/carpet.json) · [3D model](../viewer.html?model=carpet)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

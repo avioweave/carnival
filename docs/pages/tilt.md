@@ -2,7 +2,7 @@
 
 ![tilting tubs, whirl ride](../art/tilt.webp)
 
-**tilting tubs, whirl ride** · Rides · [Scene data](../data/tilt.json)
+**tilting tubs, whirl ride** · Rides · [Scene data](../data/tilt.json) · [3D model](../viewer.html?model=tilt)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 
