@@ -36,7 +36,7 @@ small{color:#9fc3dd}
 <header><a href="index.html#home">Avio<span style="color:#34cffc">Weave</span> / Carnival</a><a href="index.html#home">Midway</a><a href="layout.html">Grounds layout</a><a href="grounds-view.html">Grounds view</a><a href="viewer.html">3D viewer</a></header>
 <main>
  <h1>Carnival grounds view: size &amp; time of day</h1>
- <p><small>The same zoned placement engine as <a href="layout.html">Grounds layout</a> (shared code, <code>layout-core.js</code>, same seed reproduces the same layout on either page), with two added controls: a <strong>carnival-size</strong> preset that changes how many of the catalog's 121 real attractions actually get placed, and a <strong>time of day</strong> slider that dims daylight, lights every Grounds model's trim/task/signal lamps, and plays real 10-second Activity clips (flags, gates, cabin doors, bin lids, generator meter, tank level, workshop awning, prize shutters) plus other models' baked motion clips (rides spin, carts bounce, games animate) via each GLB's own <code>AnimationMixer</code>. Fictional layout generator — not a real site plan.</small></p>
+ <p><small>The same real-midway-lane placement engine as <a href="layout.html">Grounds layout</a> (shared code, <code>layout-core.js</code>, same seed reproduces the same layout on either page), with two added controls: a <strong>carnival-size</strong> preset that changes how many of the catalog's 121 real attractions actually get placed, and a <strong>time of day</strong> slider that dims daylight, lights every Grounds model's trim/task/signal lamps, and plays real 10-second Activity clips (flags, gates, cabin doors, bin lids, generator meter, tank level, workshop awning, prize shutters) plus other models' baked motion clips (rides spin, carts bounce, games animate) via each GLB's own <code>AnimationMixer</code>. Fictional layout generator — not a real site plan.</small></p>
  <div class=bar>
   <label>Seed <input id=seed type=number step=1 value=1></label>
   <label>Carnival size <select id=size>
@@ -56,10 +56,10 @@ small{color:#9fc3dd}
  </div>
  <div id=stage><div id=tip></div><div id=loading>Loading 3D models… <span id=loadingCount></span></div><div id=sunlabel>Day</div></div>
  <div class=legend>
-  <span><i class=sw style="background:#6ce4d8"></i>Rides (outer ring)</span>
-  <span><i class=sw style="background:#f8c66e"></i>Games (interior)</span>
-  <span><i class=sw style="background:#ff9f68"></i>Food (interior)</span>
-  <span><i class=sw style="background:#9fe36c"></i>Grounds · public (interior)</span>
+  <span><i class=sw style="background:#6ce4d8"></i>Rides (ride lane)</span>
+  <span><i class=sw style="background:#f8c66e"></i>Games (game booth lane)</span>
+  <span><i class=sw style="background:#ff9f68"></i>Food (food/rest zone)</span>
+  <span><i class=sw style="background:#9fe36c"></i>Grounds · public (entrance/rest)</span>
   <span><i class=sw style="background:#8a6bff"></i>Grounds · utility (backstage, screened)</span>
   <span><i class=sw style="background:#cfe3f5;border:1px dashed #cfe3f5"></i>Wireframe = no real model yet (placeholder)</span>
  </div>
@@ -73,6 +73,10 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { MEASURED, GROUNDS_BACKSTAGE, modelUrlFor, footprintOf, linkFor, makeRng, solve, verify } from './layout-core.js';
+// Topology note: layout-core.js's solve() now returns a real midway lane
+// (entrance/rides/games/food/back + a zones block describing the paved
+// midway surface and lane boundaries), not the old ring-of-scattered-dots.
+// See layout-core.js's header comment for sourcing.
 
 // ---------------------------------------------------------------------
 // Carnival-size presets: a REAL subset of the 121-id catalog, not a
@@ -232,26 +236,73 @@ function resize() {
 }
 window.addEventListener('resize', resize);
 
-function ringGeometry(rInner, segments = 96) {
-  const pts = [];
-  for (let i = 0; i <= segments; i++) {
-    const a = (i / segments) * Math.PI * 2;
-    pts.push(new THREE.Vector3(Math.cos(a) * rInner, 0.05, Math.sin(a) * rInner));
-  }
-  return new THREE.BufferGeometry().setFromPoints(pts);
+// Contact-shadow / AO blob texture (shared, built once): a soft radial
+// gradient so grounded models read as sitting ON the surface instead of
+// floating above it even without full shadow mapping.
+const shadowTex = (() => {
+  const c = document.createElement('canvas');
+  c.width = c.height = 128;
+  const ctx = c.getContext('2d');
+  const g = ctx.createRadialGradient(64, 64, 0, 64, 64, 64);
+  g.addColorStop(0, 'rgba(0,0,0,0.45)');
+  g.addColorStop(0.7, 'rgba(0,0,0,0.22)');
+  g.addColorStop(1, 'rgba(0,0,0,0)');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, 128, 128);
+  const tex = new THREE.CanvasTexture(c);
+  return tex;
+})();
+function makeContactShadow(p) {
+  const s = Math.max(p.fp.x, p.fp.z) * 0.95;
+  const mesh = new THREE.Mesh(
+    new THREE.PlaneGeometry(s, s),
+    new THREE.MeshBasicMaterial({ map: shadowTex, transparent: true, depthWrite: false })
+  );
+  mesh.rotation.x = -Math.PI / 2;
+  mesh.position.y = 0.015;
+  return mesh;
 }
 
 function addZoneRings(sol) {
   zoneGroup.clear();
-  const defs = [[sol.Rin, 0x9fe36c], [sol.ringInner, 0x6ce4d8], [sol.ringOuter, 0x6ce4d8], [sol.backInner, 0x8a6bff], [sol.backOuter, 0x8a6bff]];
-  for (const [r, color] of defs) {
-    zoneGroup.add(new THREE.LineLoop(ringGeometry(r), new THREE.LineBasicMaterial({ color, transparent: true, opacity: 0.55 })));
+  const b = sol.zones.bounds;
+  // Grass ground plane at y=0 — the SAME baseline every placed model is
+  // snapped to in groundModel() below, so nothing floats above it.
+  const grass = new THREE.Mesh(
+    new THREE.PlaneGeometry(b.xMax - b.xMin, b.zMax - b.zMin),
+    new THREE.MeshStandardMaterial({ color: 0x27402b, roughness: 1 })
+  );
+  grass.rotation.x = -Math.PI / 2;
+  grass.position.set((b.xMax + b.xMin) / 2, 0, (b.zMax + b.zMin) / 2);
+  zoneGroup.add(grass);
+
+  // Paved/gravel midway surface — lighter colour + lower roughness than
+  // the grass, running the length of the ride+game+food lane only (the
+  // backstage utility yard behind it stays ungraded grass/dirt).
+  const ms = sol.zones.midwaySurface;
+  const pave = new THREE.Mesh(
+    new THREE.PlaneGeometry(ms.xMax - ms.xMin, ms.zMax - ms.zMin),
+    new THREE.MeshStandardMaterial({ color: 0x9a9284, roughness: 0.78 })
+  );
+  pave.rotation.x = -Math.PI / 2;
+  pave.position.set((ms.xMax + ms.xMin) / 2, 0.01, (ms.zMax + ms.zMin) / 2);
+  zoneGroup.add(pave);
+
+  // Zone-boundary + walkway-edge lines, replacing the old concentric
+  // rings: vertical lines at each lane-segment boundary, plus the
+  // walkway's own two edges running the length of the midway.
+  const line = (a, bPt, color) => zoneGroup.add(new THREE.Line(
+    new THREE.BufferGeometry().setFromPoints([a, bPt]),
+    new THREE.LineBasicMaterial({ color, transparent: true, opacity: 0.55 })
+  ));
+  for (const x of [sol.zones.midwayXStart, sol.zones.rideZone.xEnd, sol.zones.gameZone.xEnd, sol.zones.foodZone.xEnd]) {
+    line(new THREE.Vector3(x, 0.05, ms.zMin), new THREE.Vector3(x, 0.05, ms.zMax), 0x6ce4d8);
   }
-  const ground = new THREE.Mesh(new THREE.CircleGeometry(sol.backOuter + 30, 64), new THREE.MeshStandardMaterial({ color: 0x0a2038, roughness: 1 }));
-  ground.rotation.x = -Math.PI / 2;
-  ground.position.y = -0.1;
-  ground.receiveShadow = false;
-  zoneGroup.add(ground);
+  const w = sol.zones.walkWidth;
+  line(new THREE.Vector3(sol.zones.midwayXStart, 0.05, -w / 2), new THREE.Vector3(sol.zones.midwayXEnd, 0.05, -w / 2), 0xf8c66e);
+  line(new THREE.Vector3(sol.zones.midwayXStart, 0.05, w / 2), new THREE.Vector3(sol.zones.midwayXEnd, 0.05, w / 2), 0xf8c66e);
+  const bz = sol.zones.backZone;
+  line(new THREE.Vector3(bz.xStart, 0.05, bz.zNear), new THREE.Vector3(bz.xEnd, 0.05, bz.zNear), 0x8a6bff);
 }
 
 function colorFor(p) {
@@ -295,13 +346,15 @@ function renderSolution(sol) {
   itemGroup.clear();
   animatedBindings = [];
   window.__animatedBindings = animatedBindings;
-  const everything = [...sol.interior, ...sol.rides, ...sol.back];
+  const everything = [...sol.entrance, ...sol.rides, ...sol.games, ...sol.food, ...sol.back];
   for (const p of everything) {
     const group = new THREE.Group();
     group.position.set(p.x, 0, p.z);
+    group.rotation.y = p.rotY || 0;
     group.userData = { id: p.id, name: p.name, category: p.category, measured: p.fp.measured, loaded: false, link: linkFor(p) };
     itemGroup.add(group);
 
+    group.add(makeContactShadow(p));
     const ghost = makeGhostBox(p);
     group.add(ghost);
 
@@ -350,26 +403,31 @@ function runSolve(seed, sizeKey) {
   window.__layoutReport = report;
   window.__sizeCounts = counts;
 
-  const total = sol.interior.length + sol.rides.length + sol.back.length;
-  const measuredCount = [...sol.interior, ...sol.rides, ...sol.back].filter((p) => p.fp.measured).length;
+  const total = sol.entrance.length + sol.rides.length + sol.games.length + sol.food.length + sol.back.length;
+  const measuredCount = [...sol.entrance, ...sol.rides, ...sol.games, ...sol.food, ...sol.back].filter((p) => p.fp.measured).length;
   const rows = Object.entries(counts).map(([cat, c]) => `<tr><td>${cat}</td><td>${c.picked}</td><td>${c.total}</td></tr>`).join('');
   const grandPicked = Object.values(counts).reduce((s, c) => s + c.picked, 0);
   const grandTotal = Object.values(counts).reduce((s, c) => s + c.total, 0);
   document.getElementById('reportBody').innerHTML = `
     Seed <code>${seed}</code> · size <strong>${preset.label}</strong> (${Math.round(preset.frac * 100)}% of each category)${builtOnly ? ' · <strong>built-only</strong>: sampled from the ' + pool.length + ' catalog ids that already have a real landed 3D model' : ''}<br>
     <table><tr><th>Category</th><th>placed</th><th>in full catalog</th></tr>${rows}<tr><td><strong>Total</strong></td><td><strong>${grandPicked}</strong></td><td><strong>${grandTotal}</strong></td></tr></table>
-    ${total} items placed in this layout (${sol.rides.length} rides ring, ${sol.interior.length} interior, ${sol.back.length} backstage) · ${measuredCount} render as real loaded 3D models, ${total - measuredCount} are wireframe placeholders (no landed GLB yet).<br>
+    ${total} items placed on this midway (${sol.rides.length} rides on the ride lane, ${sol.games.length} game booths, ${sol.food.length} food/rest, ${sol.back.length} backstage, ${sol.entrance.length} entrance) · ${measuredCount} render as real loaded 3D models, ${total - measuredCount} are wireframe placeholders (no landed GLB yet).<br>
     Zone checks: <span class="${report.fail ? 'fail' : 'pass'}">${report.pass} pass / ${report.fail} fail</span>
     · Overlap pairs found: <span class="${report.overlaps ? 'fail' : 'pass'}">${report.overlaps}</span>
-    · Interior radius R<sub>in</sub>=${sol.Rin.toFixed(1)}m, ride ring ${sol.ringInner.toFixed(1)}\u2013${sol.ringOuter.toFixed(1)}m, backstage band ${sol.backInner.toFixed(1)}\u2013${sol.backOuter.toFixed(1)}m.
+    · Midway runs x=${sol.zones.midwayXStart.toFixed(0)}\u2013${sol.zones.midwayXEnd.toFixed(0)}m, walkway width ${sol.zones.walkWidth}m, ride lane ends at x=${sol.zones.rideZone.xEnd.toFixed(0)}m, game lane ends at x=${sol.zones.gameZone.xEnd.toFixed(0)}m.
     ${report.lines.length ? '<br>' + report.lines.join('<br>') : ''}`;
 
-  // Frame the camera on the whole grounds from an elevated 3/4 angle.
-  const R = sol.backOuter;
-  camera.position.set(R * 0.62, R * 0.52, R * 0.62);
-  controls.target.set(0, 0, 0);
+  // Frame the camera on the whole elongated midway from an elevated 3/4
+  // angle (the layout is a long lane now, not a radially-symmetric
+  // circle, so framing uses its bounding box instead of one radius).
+  const b = sol.zones.bounds;
+  const cx = (b.xMax + b.xMin) / 2, cz = (b.zMax + b.zMin) / 2;
+  const spanX = b.xMax - b.xMin, spanZ = b.zMax - b.zMin;
+  const R = Math.hypot(spanX, spanZ) / 2;
+  camera.position.set(cx + R * 0.78, R * 0.62, cz + R * 0.78);
+  controls.target.set(cx, 0, cz);
   controls.minDistance = 10;
-  controls.maxDistance = R * 3;
+  controls.maxDistance = R * 3.5;
   controls.update();
 }
 
