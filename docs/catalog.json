@@ -2084,6 +2084,23 @@
     "strikeCrew": 3
   },
   {
+    "id": "fishtoss",
+    "name": "Fish Bowl",
+    "alias": "ping-pong fishbowl toss",
+    "category": "Games",
+    "tickets": 3,
+    "attempts": 3,
+    "playSeconds": 45,
+    "staff": 1,
+    "showKW": 0.4,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "plum gold",
+    "setupMin": 40,
+    "strikeMin": 25,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
     "id": "fish",
     "name": "Hook and Line",
     "alias": "magnetic fishing",
