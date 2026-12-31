@@ -3608,5 +3608,35 @@
     "strikeMin": 20,
     "setupCrew": 1,
     "strikeCrew": 1
+  },
+  {
+    "id": "organ",
+    "name": "Selvage Serenade",
+    "alias": "Selvage Serenade",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 2,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "honey wood gilt enamel",
+    "setupMin": 70,
+    "strikeMin": 50,
+    "setupCrew": 2,
+    "strikeCrew": 2
+  },
+  {
+    "id": "busker",
+    "name": "Pocket Pleat",
+    "alias": "Pocket Pleat",
+    "category": "Grounds",
+    "tickets": null,
+    "staff": 1,
+    "showKW": 1,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "honey wood gilt enamel",
+    "setupMin": 25,
+    "strikeMin": 20,
+    "setupCrew": 1,
+    "strikeCrew": 1
   }
 ]

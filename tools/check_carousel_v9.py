@@ -8,9 +8,9 @@ Verifies:
  - the new far-tier shared paint/UV atlas (docs/textures/*-far.webp +
    atlas-layout.json) exists, is meaningfully smaller than the full-res
    source art, and is documented.
- - the carousel's own page explains the v9 upgrade and the near/far choice.
- - the organ/busker exclusion from Midway Expansion v9 still holds (this
-   upgrade must not un-exclude anything organ-specific).
+ - the carousel's page documents the v9 upgrade and the near/far choice.
+ - (organ/busker landing is checked separately by tools/check_organs_v13.py,
+   landed after this carousel upgrade by the Midway Organs v13 drop.)
 """
 import hashlib, json, pathlib, sys
 
@@ -63,17 +63,13 @@ check("drum plinth" in page.lower() or "collar" in page.lower(),
 check("near" in page.lower() and "far" in page.lower(),
       "carousel.md doesn't document the near/far atlas tiers")
 
-# 5. This upgrade must not un-exclude the still-excluded organ pieces.
-for bad in ["docs/models/organ.glb", "docs/models/busker.glb",
-            "docs/audio/selvage-serenade.mp3", "docs/organ-player.js"]:
-    check(not P(bad).exists(), f"excluded organ asset leaked into repo: {bad}")
-cat_text = P("docs/catalog.json").read_text().lower()
-check('"organ"' not in cat_text, "catalog.json mentions organ id")
-check("busker" not in cat_text, "catalog.json mentions busker")
+# 5. This upgrade predates the organ landing; Midway Organs v13 (landed
+# afterward) is expected to have added organ/busker -- that's verified by
+# tools/check_organs_v13.py, not re-checked here.
 
 if fails:
     print("FAILED", len(fails), "checks:")
     for f in fails:
         print(" -", f)
     sys.exit(1)
-print("Satin Carousel v9 upgrade OK: model/footprint/atlas-LOD/docs verified, organ exclusion intact")
+print("Satin Carousel v9 upgrade OK: model/footprint/atlas-LOD/docs verified (organ/busker landed separately, see check_organs_v13.py)")

@@ -1,0 +1,49 @@
+{
+ "id": "busker",
+ "name": "Pocket Pleat",
+ "alias": "Pocket Pleat",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 1,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "honey wood gilt enamel",
+ "light": "none scripted; show lighting is external",
+ "procedural": {
+  "generator": "createGround('busker', {seed, drive})",
+  "seed": "any integer; also selects the painted enamel design (seed modulo four) when scheme is omitted",
+  "drive": ["Hand"],
+  "standardBuild": "17-pipe front rank, wings open, cover fitted, red rose paint"
+ },
+ "frontRank": {
+  "pipes": 17,
+  "widthRangeMm": [18, 42],
+  "depthRangeMm": [21.2, 50],
+  "speakingFaceFromCenterlineMm": 212,
+  "casePostHeightMm": 259,
+  "feederHingeHeightMm": 726
+ },
+ "paintedDesigns": [
+  {"index": 0, "name": "Roses"},
+  {"index": 1, "name": "Lyre"},
+  {"index": 2, "name": "Swallows"},
+  {"index": 3, "name": "Windmill"}
+ ],
+ "animationClips": ["Activity", "ServiceRoll", "OpenWingLeft", "OpenWingRight", "StowCover"],
+ "stopperExtras": {"home": "number", "travel": "number", "amount": "-1..1 drives local position.y = home + travel * amount"},
+ "trackerBar": {"ports": 20, "chambers": 20, "rows": 2, "largerBoresFirst": 3},
+ "setup": [
+  {"start": 0, "end": 8, "action": "Show the packed cart load at the reserved pitch."},
+  {"start": 8, "end": 18, "action": "Run OpenWingLeft and OpenWingRight to swing both painted wings out toward the audience."},
+  {"start": 18, "end": 25, "action": "Set the open facade and expose the front pipe rank."}
+ ],
+ "strike": [
+  {"start": 0, "end": 7, "action": "Stop the crank drive and pause admissions."},
+  {"start": 7, "end": 15, "action": "Run StowCover and close both painted wings."},
+  {"start": 15, "end": 20, "action": "Show the closed cart load at the pitch."}
+ ],
+ "setupMin": 25,
+ "strikeMin": 20,
+ "setupCrew": 1,
+ "strikeCrew": 1
+}

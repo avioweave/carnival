@@ -32,16 +32,12 @@ Ladder and Bell Pull), replacing their placeholder illustrations with real rende
   gate/notice signage, connecting game trailer and restock trolley — 21 new Grounds cards in all.
 
 **Excluded from this drop, by Lewis's explicit request — both are portable band-organ attractions
-still in progress (wedge feeders, flywheel, bellows/reservoir mechanism):**
+still in progress (wedge feeders, flywheel, bellows/reservoir mechanism). See the Midway Organs v13
+section below: both are now landed and live.**
 
-- **Selvage Serenade** (buggy/trailer-mounted mechanical fairground organ) — model, viewer option,
-  catalog entry and `audio/selvage-serenade.mp3` all intentionally left out.
-- **Pocket Pleat** (the second organ mechanism in this same drop, a hand-cranked roll organ built
-  into a cart/trailer — see `Organs.md`'s own description) — model, viewer option and catalog entry
-  intentionally left out.
-
-A dedicated check (`tools/check_midway9.py`) verifies both stay fully absent from the repo on every
-run, alongside the existing `tools/check.py` card/path/SVG validator.
+A dedicated check (`tools/check_midway9.py`) verified both stayed fully absent from the repo while
+work was still in progress; it now verifies the opposite — that both are present and wired in,
+alongside the existing `tools/check.py` card/path/SVG validator.
 
 ### Satin Carousel v9 upgrade
 
@@ -63,9 +59,36 @@ own "Satin Carousel" section), so it was landed by hand instead of through the i
   `MEASURED` table (it previously had none, so it rendered as a ghost-box placeholder in the
   sitewide grounds layout despite already having a v5 model).
 - See [docs/pages/carousel.md](docs/pages/carousel.md) for the geometry changes, and
-  [docs/textures/README.md](docs/textures/README.md) for the new near/far texture-resolution split
-  added for the shared paint/UV atlas — it's sized for the organ pieces' eventual reuse, not just
-  this ride, even though the organs themselves stay excluded for now.
+  [docs/textures/README.md](docs/textures/README.md) for the near/far texture-resolution split
+  added for the shared paint/UV atlas — it was sized anticipating organ-piece reuse, though the
+  Midway Organs v13 drop below turned out to ship its own separate `wings.png`/`frieze.png` family
+  instead, so this near/far split stays scoped to the carousel's own artwork.
+
+### Midway Organs v13 (latest drop) — Selvage Serenade and Pocket Pleat land
+
+The Midway Organs v13 drop is the finished, tested two-organ system Lewis held back from v9: both
+attractions are now un-excluded, catalogued, wired into the viewer and live.
+
+- **[Selvage Serenade](docs/pages/organ.md)** — the trailer-mounted band organ. Procedural
+  2/3/4/5-bay display builder (seed/drive/bays/ranks/bassWood params), six independent trailer
+  `Open` clips (hatches, crew door, apron, skirts), `Activity`/`ServiceRoll` animation and an
+  extras-based `Stopper_N` system.
+- **[Pocket Pleat](docs/pages/busker.md)** — the cart-mounted roll organ. 17-pipe front rank,
+  `OpenWingLeft`/`OpenWingRight`/`StowCover` clips, the same extras-based stopper system, and a
+  20-port tracker bar.
+- Both share a four-design painted enamel set (Roses/Lyre/Swallows/Windmill) across `wings.png` and
+  `frieze.png` base color/normal/ORM maps — **a texture family separate from the Satin Carousel's
+  `paintings.png`/`scenes.png`/`brocade.png` atlas**, confirmed by direct pixel comparison (see
+  [docs/textures/README.md](docs/textures/README.md)). The carousel's near/far LOD tier is not
+  reused here; these two ship their own `deploy/models/` Meshopt+WebP compressed copies in
+  `docs/models/organ.glb` and `docs/models/busker.glb`, matching every other ride's convention.
+- `docs/audio/selvage-serenade.mp3` is landed alongside the trailer model.
+- The drop's own self-checks (`case-check.js`, `tracker-check.js`, `verify.js`) all pass against
+  the landed models — see [docs/pages/organ.md](docs/pages/organ.md) and
+  [docs/pages/busker.md](docs/pages/busker.md) for the measured results.
+- `tools/check_midway9.py`'s organ/busker assertion is flipped from "must be absent" to "must be
+  present and wired in"; a new `tools/check_organs_v13.py` verifies the landed models, catalog
+  entries, viewer options, `layout-core.js` footprints and page documentation.
 
 ## Rides
 
@@ -123,3 +146,4 @@ own "Satin Carousel" section), so it was landed by hand instead of through the i
 | [![Employees only](docs/art/staff.webp)](docs/pages/staff.md)<br>**[Employees only](docs/pages/staff.md)**<br>Employees only | [![Midway runabout](docs/art/golf-cart.webp)](docs/pages/golf-cart.md)<br>**[Midway runabout](docs/pages/golf-cart.md)**<br>Midway runabout | [![Utility trailer](docs/art/utility-trailer.webp)](docs/pages/utility-trailer.md)<br>**[Utility trailer](docs/pages/utility-trailer.md)**<br>Utility trailer |
 | [![Connecting game trailer](docs/art/game-trailer.webp)](docs/pages/game-trailer.md)<br>**[Connecting game trailer](docs/pages/game-trailer.md)**<br>Connecting game trailer | [![Town Crier](docs/art/pa-pole.webp)](docs/pages/pa-pole.md)<br>**[Town Crier](docs/pages/pa-pole.md)**<br>pole-mounted public address array | [![Measure Up](docs/art/height-check.webp)](docs/pages/height-check.md)<br>**[Measure Up](docs/pages/height-check.md)**<br>minimum height sign |
 | [![Finishing Touches](docs/art/condiments.webp)](docs/pages/condiments.md)<br>**[Finishing Touches](docs/pages/condiments.md)**<br>condiment station | [![Balloon Bouquet](docs/art/balloon-cart.webp)](docs/pages/balloon-cart.md)<br>**[Balloon Bouquet](docs/pages/balloon-cart.md)**<br>balloon vendor | [![Twist & Tie](docs/art/twist.webp)](docs/pages/twist.md)<br>**[Twist & Tie](docs/pages/twist.md)**<br>balloon artist tent |
+| [![Selvage Serenade](docs/art/organ.webp)](docs/pages/organ.md)<br>**[Selvage Serenade](docs/pages/organ.md)**<br>trailer-mounted band organ | [![Pocket Pleat](docs/art/busker.webp)](docs/pages/busker.md)<br>**[Pocket Pleat](docs/pages/busker.md)**<br>cart-mounted roll organ | |

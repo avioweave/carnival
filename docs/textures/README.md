@@ -47,3 +47,34 @@ resolution choice (256×256, ~25x reduction from the 1254×1254 near tier)
 was sized for midway-scenery viewing distance already by this task. The
 carousel itself should keep using the full-resolution near tier baked into
 `docs/models/carousel.glb`; don't swap it to the far tier.
+
+## Measured result: Midway Organs v13 ships a SEPARATE texture family
+
+The Midway Organs v13 drop landed Selvage Serenade and Pocket Pleat. Its own
+`textures/` folder does contain `paintings.png` and `scenes.png` at the same
+1254×1254 resolution as this file's near tier — and a direct pixel
+comparison (downsample to 256×256, Lanczos, compare against this repo's
+`paintings-far.webp`/`scenes-far.webp`) confirms they are **the literal same
+artwork** (mean per-channel difference ~7–8/255, consistent with WebP lossy
+compression, not a different image). So the prior note above was correct
+about those two specific files being shared.
+
+However, the drop's own README documents that the organs' actual VISIBLE
+paint — the trailer wings and frieze panels guests would see — uses a
+**different, separate pair of files: `wings.png` and `frieze.png`** (also
+1254×1254, with their own `-normal.png`/`-orm.png` maps), with four designs
+(Roses/Lyre/Swallows/Windmill) that do not correspond to this atlas's tile
+labels (Trumpet/Harp/Castle/Carousel, Swan/Peacock/Valley/..., Roses/
+Diamonds/Stars/Wings). A pixel comparison of `wings.png` against this file's
+`brocade-far.webp` shows a mean per-channel difference of ~66/255 — a
+clearly different painted pattern, not the same art at a different crop.
+
+**Conclusion:** `paintings.png`/`scenes.png` exist as shared, identical
+assets in both drops (apparently carried along in the organ drop's texture
+folder but not actually wired into the organ/busker materials), while the
+actual organ wing/frieze paint is its own separate `wings.png`/`frieze.png`
+family. Selvage Serenade and Pocket Pleat use their own textures directly
+(as shipped in `deploy/models/organ.glb` and `deploy/models/busker.glb`) —
+this repo's near/far LOD split stays scoped to the carousel's own artwork
+and is not applied to the organ pieces, since there's no real reuse to
+anchor it to.

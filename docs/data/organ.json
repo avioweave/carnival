@@ -1,0 +1,49 @@
+{
+ "id": "organ",
+ "name": "Selvage Serenade",
+ "alias": "Selvage Serenade",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 2,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "honey wood gilt enamel",
+ "light": "none scripted; show lighting is external",
+ "procedural": {
+  "generator": "createGround('organ', {seed, drive, bays, ranks, bassWood})",
+  "seed": "any integer; also selects the painted enamel design (seed modulo four) when scheme is omitted",
+  "drive": ["Flywheel", "Hand"],
+  "bays": [2, 3, 4, 5],
+  "ranks": ["Single", "Layered"],
+  "bassWood": "stains the larger pipes darker when enabled",
+  "defaultExport": "5-bay, Flywheel drive, Single ranks"
+ },
+ "displayConfigurations": [
+  {"bays": 2, "layout": "Pipes, pipes", "bedLengthM": 3.94},
+  {"bays": 3, "layout": "Pipes, conductor, pipes", "bedLengthM": 4.80},
+  {"bays": 4, "layout": "Drum, pipes, pipes, drum", "bedLengthM": 5.50},
+  {"bays": 5, "layout": "Drum, pipes, conductor, pipes, drum", "bedLengthM": 6.36}
+ ],
+ "paintedDesigns": [
+  {"index": 0, "name": "Roses"},
+  {"index": 1, "name": "Lyre"},
+  {"index": 2, "name": "Swallows"},
+  {"index": 3, "name": "Windmill"}
+ ],
+ "animationClips": ["Activity", "ServiceRoll", "Open (x6 trailer hatch/apron/skirt clips)"],
+ "stopperExtras": {"home": "number", "travel": "number", "amount": "-1..1 drives local position.y = home + travel * amount"},
+ "setup": [
+  {"start": 0, "end": 20, "action": "Show the packed trailer load at the reserved pitch."},
+  {"start": 20, "end": 55, "action": "Open the hatches, crew door, apron and skirts (the six trailer Open clips)."},
+  {"start": 55, "end": 70, "action": "Set the open facade and reveal the painted wing panels."}
+ ],
+ "strike": [
+  {"start": 0, "end": 10, "action": "Stop the drive and pause admissions."},
+  {"start": 10, "end": 40, "action": "Close the painted wing panels and reverse the hatch/apron/skirt reveal."},
+  {"start": 40, "end": 50, "action": "Show the closed trailer load at the pitch."}
+ ],
+ "setupMin": 70,
+ "strikeMin": 50,
+ "setupCrew": 2,
+ "strikeCrew": 2
+}
