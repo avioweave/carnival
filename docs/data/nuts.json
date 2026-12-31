@@ -1,0 +1,62 @@
+{
+ "id": "nuts",
+ "name": "Copper Spool",
+ "alias": "roasted nuts pushcart",
+ "category": "Food",
+ "tickets": null,
+ "LPGkgPerHour": 0.9,
+ "orderSeconds": 30.0,
+ "staff": 1,
+ "showKW": 1.0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "brown gold",
+ "light": "a warm counter strip and slow alternating perimeter bulbs",
+ "setup": [
+  {
+   "start": 0,
+   "end": 7,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 7,
+   "end": 26,
+   "action": "Raise the umbrella and expose twin copper pans, stirrers, paper cone display."
+  },
+  {
+   "start": 26,
+   "end": 38,
+   "action": "Reveal the dressed counter, crew and waiting marks."
+  },
+  {
+   "start": 38,
+   "end": 45,
+   "action": "Set the open state and reveal a warm counter strip and slow alternating perimeter bulbs."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 5,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 5,
+   "end": 18,
+   "action": "Close the service window, clear displayed food and roll away supply bins."
+  },
+  {
+   "start": 18,
+   "end": 30,
+   "action": "Transition to packed inventory for twin copper pans, stirrers, paper cone display."
+  },
+  {
+   "start": 30,
+   "end": 35,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 45,
+ "strikeMin": 35,
+ "setupCrew": 2,
+ "strikeCrew": 2
+}
