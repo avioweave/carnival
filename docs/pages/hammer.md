@@ -2,7 +2,7 @@
 
 ![high striker](../art/hammer.webp)
 
-**high striker** · Games · [Scene data](../data/hammer.json)
+**high striker** · Games · [Scene data](../data/hammer.json) · [3D model](../viewer.html?model=game-hammer-far)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

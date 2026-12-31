@@ -2,7 +2,7 @@
 
 ![rope ladder climb](../art/ladder.webp)
 
-**rope ladder climb** · Games · [Scene data](../data/ladder.json)
+**rope ladder climb** · Games · [Scene data](../data/ladder.json) · [3D model](../viewer.html?model=game-ladder-far)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

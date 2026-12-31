@@ -2,7 +2,7 @@
 
 ![magnetic fishing](../art/fish.webp)
 
-**magnetic fishing** · Games · [Scene data](../data/fish.json)
+**magnetic fishing** · Games · [Scene data](../data/fish.json) · [3D model](../viewer.html?model=game-magnet-far)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

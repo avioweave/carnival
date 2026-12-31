@@ -2,7 +2,7 @@
 
 ![pizza truck](../art/pizza.webp)
 
-**pizza truck** · Food · [Scene data](../data/pizza.json)
+**pizza truck** · Food · [Scene data](../data/pizza.json) · [3D model](../viewer.html?model=food-pizza)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

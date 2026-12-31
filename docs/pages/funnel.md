@@ -2,7 +2,7 @@
 
 ![funnel cake trailer](../art/funnel.webp)
 
-**funnel cake trailer** · Food · [Scene data](../data/funnel.json)
+**funnel cake trailer** · Food · [Scene data](../data/funnel.json) · [3D model](../viewer.html?model=food-funnel)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

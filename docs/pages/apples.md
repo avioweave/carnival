@@ -2,7 +2,7 @@
 
 ![candy apple display](../art/apples.webp)
 
-**candy apple display** · Food · [Scene data](../data/apples.json)
+**candy apple display** · Food · [Scene data](../data/apples.json) · [3D model](../viewer.html?model=food-apples)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

@@ -2,7 +2,7 @@
 
 ![corn dog stand](../art/dogs.webp)
 
-**corn dog stand** · Food · [Scene data](../data/dogs.json)
+**corn dog stand** · Food · [Scene data](../data/dogs.json) · [3D model](../viewer.html?model=food-dogs)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

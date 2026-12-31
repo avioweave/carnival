@@ -2,7 +2,7 @@
 
 ![sausage and peppers grill](../art/grill.webp)
 
-**sausage and peppers grill** · Food · [Scene data](../data/grill.json)
+**sausage and peppers grill** · Food · [Scene data](../data/grill.json) · [3D model](../viewer.html?model=food-grill)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

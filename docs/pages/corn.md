@@ -2,7 +2,7 @@
 
 ![roasted corn booth](../art/corn.webp)
 
-**roasted corn booth** · Food · [Scene data](../data/corn.json)
+**roasted corn booth** · Food · [Scene data](../data/corn.json) · [3D model](../viewer.html?model=food-corn)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

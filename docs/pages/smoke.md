@@ -2,7 +2,7 @@
 
 ![barbecue pit trailer](../art/smoke.webp)
 
-**barbecue pit trailer** · Food · [Scene data](../data/smoke.json)
+**barbecue pit trailer** · Food · [Scene data](../data/smoke.json) · [3D model](../viewer.html?model=food-smoke)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

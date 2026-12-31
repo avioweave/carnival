@@ -2,7 +2,7 @@
 
 ![knock down cats](../art/cats.webp)
 
-**knock down cats** · Games · [Scene data](../data/cats.json)
+**knock down cats** · Games · [Scene data](../data/cats.json) · [3D model](../viewer.html?model=game-cats-far)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

@@ -2,7 +2,7 @@
 
 ![claw crane](../art/claw.webp)
 
-**claw crane** · Games · [Scene data](../data/claw.json)
+**claw crane** · Games · [Scene data](../data/claw.json) · [3D model](../viewer.html?model=game-claw-far)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

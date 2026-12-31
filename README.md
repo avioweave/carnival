@@ -2,13 +2,46 @@
 
 ![AvioWeave Carnival](docs/cover.jpg)
 
-A traveling show from road arrival to the last trailer out. Open **docs/index.html** (or the live GitHub Pages site) to search all 91 entries, select a place on a ride and play or scrub its boarding and exit paths. Choose an illustration to open its field card. All names are provisional nicknames, not final or trademark-cleared. Tickets express relative game value only.
+A traveling show from road arrival to the last trailer out. Open **docs/index.html** (or the live GitHub Pages site) to search all 142 entries, select a place on a ride and play or scrub its boarding and exit paths. Choose an illustration to open its field card. All names are provisional nicknames, not final or trademark-cleared. Tickets express relative game value only.
 
 [Ride index](docs/Rides.md) · [Games](docs/Games.md) · [Food](docs/Food.md) · [Grounds](docs/Grounds.md)
 
 [Chain swing storyboard](docs/SWINGS.md) · [Midway plan and power](docs/SITE.md) · [Scene conventions](docs/SIM.md) · [Reference notes](docs/SOURCES.md) · [Catalog data](docs/catalog.json)
 
 This is a visual design library for a simulator. Real machines vary. Numbers are authored game settings unless explicitly cited. No equipment instructions or certification are implied.
+
+
+## Midway Expansion v9 (latest drop)
+
+Lands the ticket/pass/raffle print system, the face-paint and balloon-twist contact-sheet
+binders, new equipment (a runabout vehicle with matching utility trailer, a token-spool payment
+collector, height-measurement signage, ATMs, PA system, ticket kiosk and placard, gate/notice
+signage, a connecting game trailer and a restock trolley), and real 3D models for 18 previously
+data-only Food and Games cards (Candy Bolt, Kettle Knot, pizza/fries/funnel-cake/apple/corn/
+skewers/smoke carts, Painted Patch, Plush Picker, Hook and Line, Splash Stitch, Patch Cats, Loose
+Ladder and Bell Pull), replacing their placeholder illustrations with real renders.
+
+- **[Ticket press](docs/admissions/index.html)** — tint paper and ink independently, export
+  transparent ink, choose Illustrated/Stars/Block print styles across paper-strip, paper-book,
+  paper-roll, paper-pass and paper-raffle. See them in the [3D viewer](docs/viewer.html).
+- **[Face paint & balloon-twist binders](docs/designs/index.html)** — 48 face-paint samples and 32
+  balloon-sculpture samples as contact sheets (original generated art).
+- **Equipment** — [Midway runabout](docs/pages/golf-cart.md),
+  [utility trailer](docs/pages/utility-trailer.md), [Token Spool](docs/pages/token.md),
+  [Measure Up height signage](docs/pages/height-check.md), plus ATMs, PA, ticket kiosk/placard,
+  gate/notice signage, connecting game trailer and restock trolley — 21 new Grounds cards in all.
+
+**Excluded from this drop, by Lewis's explicit request — both are portable band-organ attractions
+still in progress (wedge feeders, flywheel, bellows/reservoir mechanism):**
+
+- **Selvage Serenade** (buggy/trailer-mounted mechanical fairground organ) — model, viewer option,
+  catalog entry and `audio/selvage-serenade.mp3` all intentionally left out.
+- **Pocket Pleat** (the second organ mechanism in this same drop, a hand-cranked roll organ built
+  into a cart/trailer — see `Organs.md`'s own description) — model, viewer option and catalog entry
+  intentionally left out.
+
+A dedicated check (`tools/check_midway9.py`) verifies both stay fully absent from the repo on every
+run, alongside the existing `tools/check.py` card/path/SVG validator.
 
 ## Rides
 
@@ -59,3 +92,10 @@ This is a visual design library for a simulator. Real machines vary. Numbers are
 | [![Care Patch](docs/art/aid.webp)](docs/pages/aid.md)<br>**[Care Patch](docs/pages/aid.md)**<br>first aid and reunion tent | [![Table Weave](docs/art/dining.webp)](docs/pages/dining.md)<br>**[Table Weave](docs/pages/dining.md)**<br>picnic canopy | [![Tidy Thread](docs/art/trash.webp)](docs/pages/trash.md)<br>**[Tidy Thread](docs/pages/trash.md)**<br>refuse and recycling stations |
 | [![Long Spool](docs/art/haul.webp)](docs/pages/haul.md)<br>**[Long Spool](docs/pages/haul.md)**<br>road tractor and folded ride | [![Sleeper Stitch](docs/art/bunk.webp)](docs/pages/bunk.md)<br>**[Sleeper Stitch](docs/pages/bunk.md)**<br>crew bunkhouse | [![Mending Van](docs/art/shop.webp)](docs/pages/shop.md)<br>**[Mending Van](docs/pages/shop.md)**<br>mobile workshop |
 | [![Prize Pantry](docs/art/stock.webp)](docs/pages/stock.md)<br>**[Prize Pantry](docs/pages/stock.md)**<br>prize stock trailer | [![Control Thimble](docs/art/operator.webp)](docs/pages/operator.md)<br>**[Control Thimble](docs/pages/operator.md)**<br>operator kiosk | [![Chain Cradle](docs/art/chain-cart.webp)](docs/pages/chain-cart.md)<br>**[Chain Cradle](docs/pages/chain-cart.md)**<br>swing seat staging and chain racks |
+| [![Ticket Thimble](docs/art/ticket-single.webp)](docs/pages/ticket-single.md)<br>**[Ticket Thimble](docs/pages/ticket-single.md)**<br>single clerk ticket kiosk | [![Cash Stitch](docs/art/atm.webp)](docs/pages/atm.md)<br>**[Cash Stitch](docs/pages/atm.md)**<br>standalone ATM | [![Pocket Change](docs/art/atm-hood.webp)](docs/pages/atm-hood.md)<br>**[Pocket Change](docs/pages/atm-hood.md)**<br>sheltered ATM |
+| [![Double Draw](docs/art/atm-duo.webp)](docs/pages/atm-duo.md)<br>**[Double Draw](docs/pages/atm-duo.md)**<br>twin ATM trailer | [![Thread Finder](docs/art/waypost.webp)](docs/pages/waypost.md)<br>**[Thread Finder](docs/pages/waypost.md)**<br>midway directions | [![Spool Runner](docs/art/restock.webp)](docs/pages/restock.md)<br>**[Spool Runner](docs/pages/restock.md)**<br>restock trolley |
+| [![Calling Thread](docs/art/pa.webp)](docs/pages/pa.md)<br>**[Calling Thread](docs/pages/pa.md)**<br>public address horns | [![Token Spool](docs/art/token.webp)](docs/pages/token.md)<br>**[Token Spool](docs/pages/token.md)**<br>bill and card token changer | [![Ticket placard](docs/art/ticket-board.webp)](docs/pages/ticket-board.md)<br>**[Ticket placard](docs/pages/ticket-board.md)**<br>Ticket placard |
+| [![Entrance and exit](docs/art/gate-sign.webp)](docs/pages/gate-sign.md)<br>**[Entrance and exit](docs/pages/gate-sign.md)**<br>Entrance and exit | [![Ride notice](docs/art/waiver.webp)](docs/pages/waiver.md)<br>**[Ride notice](docs/pages/waiver.md)**<br>Ride notice | [![Ride warning](docs/art/warning.webp)](docs/pages/warning.md)<br>**[Ride warning](docs/pages/warning.md)**<br>Ride warning |
+| [![Employees only](docs/art/staff.webp)](docs/pages/staff.md)<br>**[Employees only](docs/pages/staff.md)**<br>Employees only | [![Midway runabout](docs/art/golf-cart.webp)](docs/pages/golf-cart.md)<br>**[Midway runabout](docs/pages/golf-cart.md)**<br>Midway runabout | [![Utility trailer](docs/art/utility-trailer.webp)](docs/pages/utility-trailer.md)<br>**[Utility trailer](docs/pages/utility-trailer.md)**<br>Utility trailer |
+| [![Connecting game trailer](docs/art/game-trailer.webp)](docs/pages/game-trailer.md)<br>**[Connecting game trailer](docs/pages/game-trailer.md)**<br>Connecting game trailer | [![Town Crier](docs/art/pa-pole.webp)](docs/pages/pa-pole.md)<br>**[Town Crier](docs/pages/pa-pole.md)**<br>pole-mounted public address array | [![Measure Up](docs/art/height-check.webp)](docs/pages/height-check.md)<br>**[Measure Up](docs/pages/height-check.md)**<br>minimum height sign |
+| [![Finishing Touches](docs/art/condiments.webp)](docs/pages/condiments.md)<br>**[Finishing Touches](docs/pages/condiments.md)**<br>condiment station | [![Balloon Bouquet](docs/art/balloon-cart.webp)](docs/pages/balloon-cart.md)<br>**[Balloon Bouquet](docs/pages/balloon-cart.md)**<br>balloon vendor | [![Twist & Tie](docs/art/twist.webp)](docs/pages/twist.md)<br>**[Twist & Tie](docs/pages/twist.md)**<br>balloon artist tent |

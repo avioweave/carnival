@@ -2,7 +2,7 @@
 
 ![kettle corn tent](../art/kettle.webp)
 
-**kettle corn tent** · Food · [Scene data](../data/kettle.json)
+**kettle corn tent** · Food · [Scene data](../data/kettle.json) · [3D model](../viewer.html?model=food-kettle)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

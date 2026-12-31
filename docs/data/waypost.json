@@ -1,0 +1,50 @@
+{
+ "id": "waypost",
+ "name": "Thread Finder",
+ "alias": "midway directions",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 0,
+ "showKW": 0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "white navy",
+ "light": "a single post-top lamp",
+ "setup": [
+  {
+   "start": 0,
+   "end": 10,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 10,
+   "end": 25,
+   "action": "Unload and reveal signpost, five rotating pointer arms."
+  },
+  {
+   "start": 25,
+   "end": 30,
+   "action": "Set the open state and reveal a single post-top lamp."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 5,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 5,
+   "end": 18,
+   "action": "Pack away signpost, five rotating pointer arms."
+  },
+  {
+   "start": 18,
+   "end": 20,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 30,
+ "strikeMin": 20,
+ "setupCrew": 1,
+ "strikeCrew": 1
+}

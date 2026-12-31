@@ -2,7 +2,7 @@
 
 ![fudge and caramel corn counter](../art/fudge.webp)
 
-**fudge and caramel corn counter** · Food · [Scene data](../data/fudge.json)
+**fudge and caramel corn counter** · Food · [Scene data](../data/fudge.json) · [3D model](../viewer.html?model=food-fudge)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

@@ -2,7 +2,7 @@
 
 ![dunk tank](../art/dunk.webp)
 
-**dunk tank** · Games · [Scene data](../data/dunk.json)
+**dunk tank** · Games · [Scene data](../data/dunk.json) · [3D model](../viewer.html?model=game-dunk-far)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

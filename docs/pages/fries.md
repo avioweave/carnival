@@ -2,7 +2,7 @@
 
 ![fries truck](../art/fries.webp)
 
-**fries truck** · Food · [Scene data](../data/fries.json)
+**fries truck** · Food · [Scene data](../data/fries.json) · [3D model](../viewer.html?model=food-fries)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

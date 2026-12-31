@@ -1,7 +1,7 @@
 import pathlib,json,re,xml.etree.ElementTree as ET
 P=pathlib.Path
 cat=json.loads(P('docs/catalog.json').read_text())
-assert len(set(x['id'] for x in cat))==121
+assert len(set(x['id'] for x in cat))==142
 paths=0
 for f in P('.').rglob('*.md'):
  for ref in re.findall(r'\]\(([^)]+)\)',f.read_text()):
