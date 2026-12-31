@@ -47,8 +47,9 @@ for (const [catalogId, modelId] of Object.entries(mapping)) {
   }
   const file = `${outdir}/${catalogId}.png`;
   await page.locator('#stage canvas').screenshot({ path: file });
-  console.log('saved', catalogId, modelId, '->', file);
-  results.push({ catalogId, modelId, status, ok: true, file });
+  const metrics = await page.evaluate(() => window.__metrics);
+  console.log('saved', catalogId, modelId, '->', file, JSON.stringify(metrics));
+  results.push({ catalogId, modelId, status, ok: true, file, metrics });
 }
 await browser.close();
 writeFileSync(`${outdir}/_results.json`, JSON.stringify(results, null, 2));

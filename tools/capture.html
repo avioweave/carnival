@@ -10,14 +10,31 @@ import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 
 const W = 800, H = 400;
+const FINAL_BG = 0x07172a;
+// A saturated, carnival-unlikely chroma key used only during the pixel-fit
+// measurement passes, so real-content pixels (even on very dark models) can
+// be told apart from background reliably. Swapped back to FINAL_BG before
+// the screenshot render.
+const CHROMA = { r: 255, g: 0, b: 255 };
+const CHROMA_BAND = 42; // per-channel tolerance for classifying a pixel as background
+const EDGE_MARGIN_PX = 3; // pixels from the frame edge that count as "touching"
+const TARGET_FILL = 0.775; // midpoint of the desired 70-85% fill band
+const FILL_TOL = 0.075;
+const MAX_ITERS = 8;
+
 const stage = document.getElementById('stage');
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x07172a);
+scene.background = new THREE.Color(FINAL_BG);
 const camera = new THREE.PerspectiveCamera(42, W / H, 0.05, 4000);
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1);
 renderer.setSize(W, H, false);
 stage.appendChild(renderer.domElement);
+
+// offscreen 2D canvas used to read back rendered pixels for the auto-fit analysis
+const sampleCanvas = document.createElement('canvas');
+sampleCanvas.width = W; sampleCanvas.height = H;
+const sampleCtx = sampleCanvas.getContext('2d', { willReadFrequently: true });
 
 scene.add(new THREE.HemisphereLight(0xffffff, 0x223344, 2.3));
 const dl = new THREE.DirectionalLight(0xffffff, 2.6);
@@ -34,8 +51,90 @@ loader.setDRACOLoader(dracoLoader);
 loader.setMeshoptDecoder(MeshoptDecoder);
 
 window.__status = 'loading';
+window.__metrics = null;
 const params = new URLSearchParams(location.search);
 const id = params.get('model');
+
+// Reads back the last rendered frame and returns the pixel-space bounding box
+// of everything that is NOT the chroma background, plus fill-ratio stats.
+function measureSubjectPixelBox() {
+  sampleCtx.drawImage(renderer.domElement, 0, 0, W, H);
+  const data = sampleCtx.getImageData(0, 0, W, H).data;
+  let minX = W, minY = H, maxX = -1, maxY = -1, count = 0;
+  for (let y = 0; y < H; y++) {
+    for (let x = 0; x < W; x++) {
+      const i = (y * W + x) * 4;
+      const r = data[i], g = data[i + 1], b = data[i + 2];
+      const isBg = Math.abs(r - CHROMA.r) <= CHROMA_BAND && Math.abs(g - CHROMA.g) <= CHROMA_BAND && Math.abs(b - CHROMA.b) <= CHROMA_BAND;
+      if (!isBg) {
+        count++;
+        if (x < minX) minX = x;
+        if (x > maxX) maxX = x;
+        if (y < minY) minY = y;
+        if (y > maxY) maxY = y;
+      }
+    }
+  }
+  if (count === 0) return { empty: true, fill: 0, touchingEdge: false, minX: 0, minY: 0, maxX: 0, maxY: 0 };
+  const touchingEdge = minX <= EDGE_MARGIN_PX || minY <= EDGE_MARGIN_PX || maxX >= W - 1 - EDGE_MARGIN_PX || maxY >= H - 1 - EDGE_MARGIN_PX;
+  const fillX = (maxX - minX + 1) / W;
+  const fillY = (maxY - minY + 1) / H;
+  return { empty: false, fill: Math.max(fillX, fillY), fillX, fillY, touchingEdge, minX, minY, maxX, maxY };
+}
+
+// Generic "find the main ride/subject and drop far-away decorative outliers"
+// box. Works for every model (not just egg-whisk): descend through any chain
+// of single-child wrapper nodes to the first real branch point, treat each
+// branch child as a candidate "part", pick the part with the most triangles
+// as the main subject, then only union in sibling parts whose box falls
+// within a generous radius of the main part's own box. Far background/prop
+// dressing sharing the same glTF scene (e.g. guy-wire riggers set far out
+// from a ride body) gets excluded without naming any model by id.
+function computeFrameBox(root) {
+  const fullBox = new THREE.Box3().setFromObject(root);
+  let node = root;
+  while (node.children && node.children.length === 1) node = node.children[0];
+  const candidates = (node.children && node.children.length > 1) ? node.children : [node];
+
+  const parts = [];
+  for (const g of candidates) {
+    const box = new THREE.Box3().setFromObject(g);
+    if (!isFinite(box.min.x)) continue;
+    let tris = 0;
+    g.traverse((o) => {
+      if (o.isMesh && o.geometry) {
+        const geo = o.geometry;
+        tris += geo.index ? geo.index.count / 3 : (geo.attributes.position ? geo.attributes.position.count / 3 : 0);
+      }
+    });
+    parts.push({ node: g, box, center: box.getCenter(new THREE.Vector3()), radius: box.getSize(new THREE.Vector3()).length() / 2, tris });
+  }
+  if (parts.length <= 1) return { frameBox: fullBox, excluded: [] };
+
+  let main = parts[0];
+  for (const p of parts) if (p.tris > main.tris) main = p;
+  const mainRadius = Math.max(main.radius, 0.01);
+  const expanded = main.box.clone().expandByScalar(mainRadius * 1.5);
+
+  const frameBox = new THREE.Box3();
+  frameBox.union(main.box);
+  const excluded = [];
+  for (const p of parts) {
+    if (p === main) continue;
+    if (p.box.intersectsBox(expanded)) frameBox.union(p.box);
+    else excluded.push(p.node);
+  }
+  if (!isFinite(frameBox.min.x)) return { frameBox: fullBox, excluded: [] };
+  return { frameBox, excluded };
+}
+
+function positionCameraAt(center, dir, distance) {
+  camera.position.copy(center).addScaledVector(dir, distance);
+  camera.near = Math.max(distance / 200, 0.01);
+  camera.far = distance * 25 + 50;
+  camera.lookAt(center);
+  camera.updateProjectionMatrix();
+}
 
 loader.load(`./models/${id}.glb`, (gltf) => {
   const root = gltf.scene;
@@ -63,37 +162,89 @@ loader.load(`./models/${id}.glb`, (gltf) => {
     console.log('MESHINFO ' + JSON.stringify(info));
   }
 
-  // Default: frame the whole model, same as the shared viewer. One model in this batch
-  // (egg-whisk) bakes extra wide-set background dressing far from the ride itself, which would
-  // otherwise shrink the ride to a speck; for that one id only, drop meshes whose center sits
-  // beyond a radius that was checked by hand against the ride's own real extent (so one model's
-  // override never silently changes how any other model gets framed).
-  const FRAME_MAX_RADIUS = { 'egg-whisk': 15 };
-  const maxRadius = FRAME_MAX_RADIUS[id];
-  const box = new THREE.Box3();
-  if (maxRadius) {
-    root.traverse((o) => {
-      if (!o.isMesh) return;
-      const b = new THREE.Box3().setFromObject(o);
-      if (!isFinite(b.min.x)) return;
-      if (b.getCenter(new THREE.Vector3()).length() <= maxRadius) box.union(b);
-    });
-    if (!isFinite(box.min.x)) box.setFromObject(root);
-  } else {
-    box.setFromObject(root);
-  }
-  const size = box.getSize(new THREE.Vector3());
-  const center = box.getCenter(new THREE.Vector3());
-  const len = size.length() || 10;
+  const fullBox = new THREE.Box3().setFromObject(root);
+  const { frameBox, excluded } = computeFrameBox(root);
   // 3/4 front-left-above view, same framing style as the shared viewer
   const dir = new THREE.Vector3(0.62, 0.42, 0.66).normalize();
-  camera.position.copy(center).addScaledVector(dir, len * 0.95);
-  camera.near = Math.max(len / 200, 0.01);
-  camera.far = len * 25;
-  camera.lookAt(center);
-  camera.updateProjectionMatrix();
 
+  // --- BEFORE metric: measure what the old bounding-box-only approach would
+  // have produced (all parts still visible), using the same chroma pixel-fit
+  // methodology, purely for reporting. Does not affect the final camera.
+  scene.background = new THREE.Color(CHROMA.r / 255, CHROMA.g / 255, CHROMA.b / 255);
+  const oldCenter = fullBox.getCenter(new THREE.Vector3());
+  const oldLen = fullBox.getSize(new THREE.Vector3()).length() || 10;
+  positionCameraAt(oldCenter, dir, oldLen * 0.95);
   renderer.render(scene, camera);
+  const before = measureSubjectPixelBox();
+
+  // Hide far-outlier decorative/background parts that share this glTF scene
+  // but sit well away from the main subject (e.g. scattered guy-wire riggers,
+  // a parked tow tractor) — fixes the framing in actual 3D, not by cropping
+  // the rendered 2D image after the fact.
+  for (const n of excluded) n.visible = false;
+
+  // --- AFTER: iterative pixel-space auto-fit starting from the outlier-
+  // filtered frame box. Each iteration both re-centers (pan) and re-scales
+  // (zoom) the camera from the measured pixel bounding box of the actual
+  // rendered content, so an off-center-but-correctly-sized subject gets
+  // panned into the middle instead of being treated as a zoom problem.
+  const center = frameBox.getCenter(new THREE.Vector3());
+  let len = frameBox.getSize(new THREE.Vector3()).length() || 10;
+  let distance = len * 0.95;
+  let last = null;
+  let iterations = 0;
+  const CENTER_TOL_PX = { x: W * 0.04, y: H * 0.04 };
+  for (let i = 0; i < MAX_ITERS; i++) {
+    iterations = i + 1;
+    positionCameraAt(center, dir, distance);
+    renderer.render(scene, camera);
+    last = measureSubjectPixelBox();
+    if (last.empty) { distance *= 0.7; continue; }
+
+    // Re-center: translate the camera rig (position + look-at target move
+    // together, so orientation is unchanged) to pull the subject's pixel
+    // bbox center toward the frame center.
+    camera.updateMatrixWorld();
+    const camRight = new THREE.Vector3().setFromMatrixColumn(camera.matrixWorld, 0);
+    const camUp = new THREE.Vector3().setFromMatrixColumn(camera.matrixWorld, 1);
+    const visibleHeight = 2 * distance * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2);
+    const worldPerPixel = visibleHeight / H;
+    const subjCx = (last.minX + last.maxX) / 2, subjCy = (last.minY + last.maxY) / 2;
+    const dxPix = subjCx - W / 2, dyPix = subjCy - H / 2;
+    const damp = 0.85;
+    center.addScaledVector(camRight, dxPix * worldPerPixel * damp);
+    center.addScaledVector(camUp, -dyPix * worldPerPixel * damp);
+    const centered = Math.abs(dxPix) < CENTER_TOL_PX.x && Math.abs(dyPix) < CENTER_TOL_PX.y;
+
+    let adjustedZoom = true;
+    if (last.touchingEdge) {
+      distance *= 1.18;
+    } else if (last.fill < TARGET_FILL - FILL_TOL) {
+      distance *= Math.max(last.fill / TARGET_FILL, 0.4);
+    } else if (last.fill > TARGET_FILL + FILL_TOL) {
+      distance *= Math.min(last.fill / TARGET_FILL, 1.8);
+    } else {
+      adjustedZoom = false;
+    }
+    if (!adjustedZoom && centered) break; // converged
+  }
+
+  // Final chroma measurement pass at the converged center/distance (reflects
+  // the true final framing, not a stale mid-loop measurement).
+  positionCameraAt(center, dir, distance);
+  renderer.render(scene, camera);
+  last = measureSubjectPixelBox();
+
+  // Final production render on the real background color.
+  scene.background = new THREE.Color(FINAL_BG);
+  positionCameraAt(center, dir, distance);
+  renderer.render(scene, camera);
+
+  window.__metrics = {
+    id,
+    before: before && !before.empty ? { fill: before.fill, fillX: before.fillX, fillY: before.fillY, touchingEdge: before.touchingEdge } : before,
+    after: last && !last.empty ? { fill: last.fill, fillX: last.fillX, fillY: last.fillY, touchingEdge: last.touchingEdge, iterations } : { ...last, iterations },
+  };
   window.__status = 'rendered';
 }, undefined, (err) => {
   window.__status = 'error: ' + (err && err.message ? err.message : String(err));
