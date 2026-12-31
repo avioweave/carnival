@@ -56,4 +56,8 @@ Queue at left, claim a free position and start the turn at the play line. At tim
 
 Reserve a serviced pitch with a firm frontage and a separate backstage access strip. On approved grass, draw broad support pads, local ground impressions and a level floor independent of the terrain mesh. On hardstand, add rubber shadows and scuff decals. Ground approval is an external scene flag. If absent, show the transport state. No assumed soil capacity or slope tolerance.
 
+A full 3D model of this game now exists as part of the [Midway Games](midway-games.md) drop (there as Clown Splash — a clown-mouth-target water-gun race: "Hold the stream on a clown mouth. First light column to the top wins," same core mechanic as this profile's water-gun race) — see the [3D viewer](../viewer.html?model=game-clown).
+
+**Variant** · The clown-mouth targets are a reskin, not a different game: a common real-world carnival variant of this exact water-gun-race mechanic swaps the clown-mouth target for a floating duck target instead, racing a colored marker the same way. No duck-targeted 3D model exists yet — this is a documented reskin pattern, not a claim that one has been built.
+
 [Site and power](../SITE.md) · [Evidence and assumptions](../SOURCES.md) · [Back to midway](../../README.md)

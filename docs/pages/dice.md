@@ -1,18 +1,18 @@
-# Fish Bowl
+# Lucky Dice
 
-![ping-pong fishbowl toss](../art/fishtoss.webp)
+![felt tray dice roll](../art/dice.webp)
 
-**ping-pong fishbowl toss** · Games · [Scene data](../data/fishtoss.json)
+**felt tray dice roll** · Games · [Scene data](../data/dice.json) · [3D model](../viewer.html?model=game-dice)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 
-Bounce three ping-pong balls toward a tray of little water bowls. Land one inside for a plush fish.
+Pick a total. Roll two large dice in the felt tray and compare the sum.
 
-**3 tickets** · 3 attempt(s) in a 45 s turn · 1 host(s). Allow another 15 s for turnover. Scores and tickets are relative game values.
+**2 tickets** · 1 attempt(s) in a 30 s turn · 1 host(s). Allow another 15 s for turnover. Scores and tickets are relative game values.
 
 ### What makes it tricky
 
-A hard bounce skips clean over the rim of a bowl and lands dry on the tray between them. The host uses a soft one-bounce lob off the near edge of the tray. The demonstration uses the same equipment and rules as a guest. Show the winning condition before collecting tickets.
+The two 96 mm dice roll in a divided felt table. Seven can occur six ways, while two or twelve each occur only one way with fair six-sided dice. The demonstration uses the same equipment and rules as a guest. Show the winning condition before collecting tickets.
 
 ### Interaction
 
@@ -20,14 +20,15 @@ Queue at left, claim a free position and start the turn at the play line. At tim
 
 ## Art and service notes
 
-- **Inventory** · nested water bowls and a rack of ping-pong balls.
-- **Palette** · plum gold. Show a two-step border chase, steady play light and a three-second result pulse.
-- **Surface story** · water spots and scuffed bowl rims. Atmosphere cue — no combustion plume.
+- **Inventory** · a felt-lined dice tray and payout card.
+- **Palette** · emerald ivory. Show a two-step border chase, steady play light and a three-second result pulse.
+- **Surface story** · worn pips on the dice corners. Atmosphere cue — no combustion plume.
 - **Sim demand** · 0.4 kW electric · 1 assigned during use. Controls below describe the simulation overlay even on unpowered props.
 
-![Guest and crew layout](../svg/fishtoss-map.svg)
+![Guest and crew layout](../svg/dice-map.svg)
 
-![Fictional interface](../svg/fishtoss-panel.svg)
+![Fictional interface](../svg/dice-panel.svg)
+
 
 ## From truck to midway
 
@@ -38,7 +39,7 @@ Queue at left, claim a free position and start the turn at the play line. At tim
 | min | Scene cue |
 |---|---|
 | 0–6 | Show the packed load at the reserved pitch. |
-| 6–23 | Open the frontage and show nested water bowls and a rack of ping-pong balls. |
+| 6–23 | Open the frontage and show a felt-lined dice tray and payout card. |
 | 23–34 | Reveal the dressed counter, crew and waiting marks. |
 | 34–40 | Set the open state and reveal a two-step border chase, steady play light and a three-second result pulse. |
 
@@ -48,13 +49,13 @@ Queue at left, claim a free position and start the turn at the play line. At tim
 |---|---|
 | 0–4 | Stop arrivals and clear the frontage. |
 | 4–12 | Clear the last round and return loose props and stock to bins. |
-| 12–21 | Transition to packed inventory for nested water bowls and a rack of ping-pong balls. |
+| 12–21 | Transition to packed inventory for a felt-lined dice tray and payout card. |
 | 21–25 | Show an empty pitch with only surface marks. |
 
 ### Placement
 
 Reserve a serviced pitch with a firm frontage and a separate backstage access strip. On approved grass, draw broad support pads, local ground impressions and a level floor independent of the terrain mesh. On hardstand, add rubber shadows and scuff decals. Ground approval is an external scene flag. If absent, show the transport state. No assumed soil capacity or slope tolerance.
 
-A full 3D model of this game exists as part of the [Midway Games](midway-games.md) drop — see the [3D viewer](../viewer.html?model=game-fish).
+A full 3D model of this game is part of the [Midway Games](midway-games.md) drop — see the [3D viewer](../viewer.html?model=game-dice).
 
 [Site and power](../SITE.md) · [Evidence and assumptions](../SOURCES.md) · [Back to midway](../../README.md)

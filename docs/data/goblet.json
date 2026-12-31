@@ -1,0 +1,62 @@
+{
+ "id": "goblet",
+ "name": "Goblet Pitch",
+ "category": "Games",
+ "alias": "ball into goblets",
+ "tickets": 3,
+ "attempts": 3,
+ "playSeconds": 45,
+ "staff": 1,
+ "showKW": 0.4,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "plum gold",
+ "light": "a two-step border chase, steady play light and a three-second result pulse",
+ "setup": [
+  {
+   "start": 0,
+   "end": 6,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 6,
+   "end": 23,
+   "action": "Open the frontage and show a tiered rack of colored goblets."
+  },
+  {
+   "start": 23,
+   "end": 34,
+   "action": "Reveal the dressed counter, crew and waiting marks."
+  },
+  {
+   "start": 34,
+   "end": 40,
+   "action": "Set the open state and reveal a two-step border chase, steady play light and a three-second result pulse."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 4,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 4,
+   "end": 12,
+   "action": "Clear the last round and return loose props and stock to bins."
+  },
+  {
+   "start": 12,
+   "end": 21,
+   "action": "Transition to packed inventory for a tiered rack of colored goblets."
+  },
+  {
+   "start": 21,
+   "end": 25,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 40,
+ "strikeMin": 25,
+ "setupCrew": 2,
+ "strikeCrew": 2
+}

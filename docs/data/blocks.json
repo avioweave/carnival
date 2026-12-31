@@ -1,15 +1,15 @@
 {
- "id": "fishtoss",
- "name": "Fish Bowl",
- "alias": "ping-pong fishbowl toss",
+ "id": "blocks",
+ "name": "Blockbuster",
  "category": "Games",
+ "alias": "pedestal block clear",
  "tickets": 3,
- "attempts": 3,
- "playSeconds": 45,
+ "attempts": 2,
+ "playSeconds": 35,
  "staff": 1,
  "showKW": 0.4,
  "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
- "palette": "plum gold",
+ "palette": "oak scarlet",
  "light": "a two-step border chase, steady play light and a three-second result pulse",
  "setup": [
   {
@@ -20,7 +20,7 @@
   {
    "start": 6,
    "end": 23,
-   "action": "Open the frontage and show nested water bowls and a rack of ping-pong balls."
+   "action": "Open the frontage and show a pedestal wall of stacked wooden blocks."
   },
   {
    "start": 23,
@@ -47,7 +47,7 @@
   {
    "start": 12,
    "end": 21,
-   "action": "Transition to packed inventory for nested water bowls and a rack of ping-pong balls."
+   "action": "Transition to packed inventory for a pedestal wall of stacked wooden blocks."
   },
   {
    "start": 21,
