@@ -1,0 +1,439 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>AvioWeave Carnival · grounds view</title>
+<style>
+*{box-sizing:border-box}
+body{background:#051424;color:#f0f6ff;font:16px/1.58 system-ui;margin:0}
+header,main{max-width:1280px;margin:auto;padding:0 18px}
+header{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding-block:15px}
+header a:first-child{font-weight:800;color:white;text-decoration:none;font-size:20px;margin-right:auto}
+a{color:#61e0ed}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 0 16px}
+select,button,input{font:inherit;background:#11314b;border:1px solid #34516b;color:white;border-radius:7px;padding:6px 12px}
+button{cursor:pointer}
+button:hover{background:#17436a}
+button.on{background:#6ce4d8;color:#051424}
+input[type=number]{width:110px}
+input[type=range]{min-width:170px;padding:0}
+.bar label{display:flex;align-items:center;gap:7px}
+#stage{position:relative;width:100%;aspect-ratio:16/9;background:#07172a;border-radius:12px;overflow:hidden;border:1px solid #1d3b57}
+#stage canvas{display:block;width:100%;height:100%}
+#tip{position:absolute;pointer-events:none;background:#0d263eee;border:1px solid #34516b;border-radius:8px;padding:6px 10px;font-size:13px;display:none;max-width:260px}
+#loading{position:absolute;top:10px;left:10px;background:#0d263eee;border:1px solid #34516b;border-radius:8px;padding:6px 12px;font-size:13px;color:#f8c66e;display:none}
+#sunlabel{position:absolute;top:10px;right:10px;background:#0d263eee;border:1px solid #34516b;border-radius:8px;padding:6px 12px;font-size:13px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;padding:12px 0;font-size:13px;color:#abc4db}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block}
+#report{font-size:13.5px;color:#cfe3f5;background:#0d263e;border-radius:10px;padding:14px 16px;margin:14px 0 50px}
+#report h3{margin:0 0 8px;color:#f8c66e;font-size:15px}
+#report .fail{color:#ff8a8a;font-weight:700}
+#report .pass{color:#6ce4d8}
+#report table{border-collapse:collapse;margin:8px 0}
+#report td,#report th{padding:3px 10px;text-align:right;border-bottom:1px solid #1d3b57}
+#report th{text-align:right;color:#f8c66e;font-weight:600}
+#report td:first-child,#report th:first-child{text-align:left}
+code{background:#06182b;padding:1px 5px;border-radius:4px}
+small{color:#9fc3dd}
+</style>
+<header><a href="index.html#home">Avio<span style="color:#34cffc">Weave</span> / Carnival</a><a href="index.html#home">Midway</a><a href="layout.html">Grounds layout</a><a href="grounds-view.html">Grounds view</a><a href="viewer.html">3D viewer</a></header>
+<main>
+ <h1>Carnival grounds view: size &amp; time of day</h1>
+ <p><small>The same zoned placement engine as <a href="layout.html">Grounds layout</a> (shared code, <code>layout-core.js</code>, same seed reproduces the same layout on either page), with two added controls: a <strong>carnival-size</strong> preset that changes how many of the catalog's 121 real attractions actually get placed, and a <strong>time of day</strong> slider that dims daylight, lights every Grounds model's trim/task/signal lamps, and plays real 10-second Activity clips (flags, gates, cabin doors, bin lids, generator meter, tank level, workshop awning, prize shutters) plus other models' baked motion clips (rides spin, carts bounce, games animate) via each GLB's own <code>AnimationMixer</code>. Fictional layout generator — not a real site plan.</small></p>
+ <div class=bar>
+  <label>Seed <input id=seed type=number step=1 value=1></label>
+  <label>Carnival size <select id=size>
+   <option value=small>Small (roadside carnival)</option>
+   <option value=medium selected>Medium (county fair)</option>
+   <option value=large>Large (state fair, full catalog)</option>
+  </select></label>
+  <button id=reroll>🎲 Reroll (new seed)</button>
+  <button id=same>↻ Re-solve (same seed)</button>
+  <label><input id=showZones type=checkbox checked> Zone rings</label>
+ </div>
+ <div class=bar>
+  <label>☀️ Day <input id=night type=range min=0 max=100 value=15> 🌙 Night</label>
+  <label><input id=steady type=checkbox> Steady lamps (no flicker chase)</label>
+  <button id=playAnim class=on>⏸ Pause clips</button>
+ </div>
+ <div id=stage><div id=tip></div><div id=loading>Loading 3D models… <span id=loadingCount></span></div><div id=sunlabel>Day</div></div>
+ <div class=legend>
+  <span><i class=sw style="background:#6ce4d8"></i>Rides (outer ring)</span>
+  <span><i class=sw style="background:#f8c66e"></i>Games (interior)</span>
+  <span><i class=sw style="background:#ff9f68"></i>Food (interior)</span>
+  <span><i class=sw style="background:#9fe36c"></i>Grounds · public (interior)</span>
+  <span><i class=sw style="background:#8a6bff"></i>Grounds · utility (backstage, screened)</span>
+  <span><i class=sw style="background:#cfe3f5;border:1px dashed #cfe3f5"></i>Wireframe = no real model yet (placeholder)</span>
+ </div>
+ <div id=report><h3>Placement &amp; lighting report</h3><div id=reportBody>Solving…</div></div>
+</main>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { MEASURED, GROUNDS_BACKSTAGE, modelUrlFor, footprintOf, linkFor, makeRng, solve, verify } from './layout-core.js';
+
+// ---------------------------------------------------------------------
+// Carnival-size presets: a REAL subset of the 121-id catalog, not a
+// visual scale trick. Each preset keeps a fraction of each category
+// (Rides/Games/Food/Grounds independently), chosen by a seeded sample
+// so the same seed+size always keeps the same ids, and "large" keeps
+// every id in its original catalog order (so size=large reproduces the
+// exact same layout as layout.html for the same seed).
+// ---------------------------------------------------------------------
+const SIZE_PRESETS = {
+  small:  { label: 'Small (roadside carnival)', frac: 0.25 },
+  medium: { label: 'Medium (county fair)',       frac: 0.55 },
+  large:  { label: 'Large (state fair, full catalog)', frac: 1.0 },
+};
+
+function selectSubset(catalog, frac, selSeed) {
+  const rng = makeRng(selSeed);
+  const byCat = {};
+  catalog.forEach((c, i) => { (byCat[c.category] = byCat[c.category] || []).push(i); });
+  const keep = new Set();
+  const counts = {};
+  for (const [cat, idxs] of Object.entries(byCat)) {
+    const n = Math.max(1, Math.min(idxs.length, Math.round(idxs.length * frac)));
+    if (n >= idxs.length) {
+      idxs.forEach((i) => keep.add(i));
+    } else {
+      const pool = [...idxs];
+      for (let k = 0; k < n; k++) {
+        const j = Math.floor(rng() * pool.length);
+        keep.add(pool[j]);
+        pool.splice(j, 1);
+      }
+    }
+    counts[cat] = { picked: n, total: idxs.length };
+  }
+  return { subset: catalog.filter((_, i) => keep.has(i)), counts };
+}
+
+// ---------------------------------------------------------------------
+// Grounds lamp-lighting + Activity-clip binding, reimplemented from the
+// landed GLBs' own documented API (assets-incoming/carnival-grounds/
+// extracted/grounds.js's bindGround/illuminate): find materials named
+// task/signal/trim0-7 and drive emissiveIntensity from a night factor
+// (steady = fixed intensity, else an 0.8Hz chase like the generator's),
+// and play whatever AnimationMixer clips the GLB ships (the Grounds
+// models' 10s "Activity" clip, or any other model's own baked motion
+// clip) scrubbed by real elapsed seconds — not a fake lighting hack.
+// ---------------------------------------------------------------------
+const LAMP_RE = /^(task|signal|trim[0-7])$/;
+function bindAnimatedModel(root, animations) {
+  const lights = [];
+  root.traverse((o) => { if (o.isMesh && o.material && LAMP_RE.test(o.material.name)) lights.push(o.material); });
+  let mixer = null;
+  if (animations && animations.length) {
+    mixer = new THREE.AnimationMixer(root);
+    for (const clip of animations) mixer.clipAction(clip).play();
+  }
+  function seek(t, night, steady) {
+    if (mixer) mixer.setTime(((t % 10) + 10) % 10);
+    for (const m of lights) {
+      const base = 0.32 + 2.14 * night;
+      const chase = m.name.startsWith('trim') && !steady
+        ? Math.pow(0.185 + 0.815 * (0.5 + 0.5 * Math.cos(t * Math.PI * 2 * 0.8 - Number(m.name.slice(4)) * Math.PI / 4)), 3)
+        : 1;
+      m.emissiveIntensity = base * chase;
+    }
+  }
+  return { mixer, lights, seek, hasClip: !!mixer, hasLamp: lights.length > 0 };
+}
+
+// ---------------------------------------------------------------------
+// Rendering
+// ---------------------------------------------------------------------
+const stage = document.getElementById('stage');
+const tip = document.getElementById('tip');
+const sunlabel = document.getElementById('sunlabel');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+stage.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(48, 16 / 9, 0.5, 4000);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.maxPolarAngle = Math.PI * 0.49;
+window.__camera = camera; window.__controls = controls; window.__scene = scene;
+
+const hemi = new THREE.HemisphereLight(0xffffff, 0x1a2638, 1.0);
+const ambient = new THREE.AmbientLight(0xffffff, 1.1);
+const sun = new THREE.DirectionalLight(0xffffff, 1.0);
+sun.position.set(120, 200, 80);
+scene.add(hemi, ambient, sun);
+
+// Day <-> night interpolated scene look: sky/fog color, background, and
+// both lights' intensity/color. night is 0 (noon) .. 1 (midnight).
+const DAY_SKY = new THREE.Color(0x7fb8e6), NIGHT_SKY = new THREE.Color(0x030a16);
+const DAY_SUN = new THREE.Color(0xfff4de), NIGHT_SUN = new THREE.Color(0x5f7dd6);
+function applyNight(night) {
+  const sky = DAY_SKY.clone().lerp(NIGHT_SKY, night);
+  scene.background = sky;
+  scene.fog = new THREE.Fog(sky.getHex(), 90 + 260 * (1 - night), 900 - 420 * night);
+  ambient.intensity = 1.15 - 0.95 * night;
+  hemi.intensity = 1.0 - 0.72 * night;
+  sun.intensity = 1.05 - 0.92 * night;
+  sun.color.copy(DAY_SUN.clone().lerp(NIGHT_SUN, night));
+  sunlabel.textContent = night < 0.15 ? 'Day' : night > 0.85 ? 'Night' : night < 0.5 ? 'Dusk (day \u2192 night)' : 'Dusk (day \u2192 night)';
+  if (night < 0.15) sunlabel.textContent = 'Day';
+  else if (night > 0.85) sunlabel.textContent = 'Night';
+  else sunlabel.textContent = 'Dusk/Dawn (' + Math.round(night * 100) + '% night)';
+}
+
+// GLTF loading pipeline reused verbatim from viewer.html/layout.html.
+const dracoLoader = new DRACOLoader();
+dracoLoader.setDecoderPath('./vendor/jsm/libs/draco/gltf/');
+const gltfLoader = new GLTFLoader();
+gltfLoader.setDRACOLoader(dracoLoader);
+gltfLoader.setMeshoptDecoder(MeshoptDecoder);
+
+// Cache the loaded gltf (scene template + animation clips) by URL.
+const modelCache = new Map();
+function loadGltf(url) {
+  if (!modelCache.has(url)) {
+    modelCache.set(url, new Promise((resolve, reject) => {
+      gltfLoader.load(url, resolve, undefined, reject);
+    }));
+  }
+  return modelCache.get(url);
+}
+
+const loadingEl = document.getElementById('loading');
+const loadingCountEl = document.getElementById('loadingCount');
+let pendingLoads = 0;
+window.__pendingModelLoads = 0;
+function bumpLoading(delta) {
+  pendingLoads += delta;
+  window.__pendingModelLoads = pendingLoads;
+  loadingEl.style.display = pendingLoads > 0 ? 'block' : 'none';
+  loadingCountEl.textContent = `(${pendingLoads} left)`;
+}
+
+const COLORS = { Rides: 0x6ce4d8, Games: 0xf8c66e, Food: 0xff9f68, GroundsPublic: 0x9fe36c, GroundsBack: 0x8a6bff };
+
+let itemGroup = new THREE.Group();
+let zoneGroup = new THREE.Group();
+scene.add(itemGroup, zoneGroup);
+window.__itemGroup = itemGroup;
+window.__animatedBindings = [];
+const raycaster = new THREE.Raycaster();
+const pointer = new THREE.Vector2();
+
+function resize() {
+  const w = stage.clientWidth, h = stage.clientHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+window.addEventListener('resize', resize);
+
+function ringGeometry(rInner, segments = 96) {
+  const pts = [];
+  for (let i = 0; i <= segments; i++) {
+    const a = (i / segments) * Math.PI * 2;
+    pts.push(new THREE.Vector3(Math.cos(a) * rInner, 0.05, Math.sin(a) * rInner));
+  }
+  return new THREE.BufferGeometry().setFromPoints(pts);
+}
+
+function addZoneRings(sol) {
+  zoneGroup.clear();
+  const defs = [[sol.Rin, 0x9fe36c], [sol.ringInner, 0x6ce4d8], [sol.ringOuter, 0x6ce4d8], [sol.backInner, 0x8a6bff], [sol.backOuter, 0x8a6bff]];
+  for (const [r, color] of defs) {
+    zoneGroup.add(new THREE.LineLoop(ringGeometry(r), new THREE.LineBasicMaterial({ color, transparent: true, opacity: 0.55 })));
+  }
+  const ground = new THREE.Mesh(new THREE.CircleGeometry(sol.backOuter + 30, 64), new THREE.MeshStandardMaterial({ color: 0x0a2038, roughness: 1 }));
+  ground.rotation.x = -Math.PI / 2;
+  ground.position.y = -0.1;
+  ground.receiveShadow = false;
+  zoneGroup.add(ground);
+}
+
+function colorFor(p) {
+  if (p.category === 'Rides') return COLORS.Rides;
+  if (p.category === 'Games') return COLORS.Games;
+  if (p.category === 'Food') return COLORS.Food;
+  if (p.category === 'Grounds') return GROUNDS_BACKSTAGE.has(p.id) ? COLORS.GroundsBack : COLORS.GroundsPublic;
+  return 0xffffff;
+}
+
+function makeGhostBox(p) {
+  const h = 2.2;
+  const geo = new THREE.BoxGeometry(p.fp.x, h, p.fp.z);
+  const wire = new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({ color: colorFor(p), transparent: true, opacity: 0.85 }));
+  const fill = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: colorFor(p), transparent: true, opacity: 0.1, depthWrite: false }));
+  const g = new THREE.Group();
+  g.add(fill, wire);
+  g.position.y = h / 2;
+  return g;
+}
+
+function groundModel(inst) {
+  const box = new THREE.Box3().setFromObject(inst);
+  const center = box.getCenter(new THREE.Vector3());
+  inst.position.x -= center.x;
+  inst.position.z -= center.z;
+  inst.position.y -= box.min.y;
+  return inst;
+}
+
+function rootDataOf(object) {
+  let o = object;
+  while (o && o.parent !== itemGroup) o = o.parent;
+  return o ? o.userData : null;
+}
+
+let renderGen = 0;
+let animatedBindings = [];
+function renderSolution(sol) {
+  const myGen = ++renderGen;
+  itemGroup.clear();
+  animatedBindings = [];
+  window.__animatedBindings = animatedBindings;
+  const everything = [...sol.interior, ...sol.rides, ...sol.back];
+  for (const p of everything) {
+    const group = new THREE.Group();
+    group.position.set(p.x, 0, p.z);
+    group.userData = { id: p.id, name: p.name, category: p.category, measured: p.fp.measured, loaded: false, link: linkFor(p) };
+    itemGroup.add(group);
+
+    const ghost = makeGhostBox(p);
+    group.add(ghost);
+
+    if (p.fp.measured) {
+      const m = MEASURED[p.id];
+      const url = modelUrlFor(p, m);
+      bumpLoading(1);
+      loadGltf(url).then((gltf) => {
+        if (myGen !== renderGen) return;
+        const inst = groundModel(gltf.scene.clone(true));
+        group.remove(ghost);
+        group.add(inst);
+        group.userData.loaded = true;
+        const binding = bindAnimatedModel(inst, gltf.animations);
+        group.userData.hasClip = binding.hasClip;
+        group.userData.hasLamp = binding.hasLamp;
+        animatedBindings.push(binding);
+      }).catch((err) => {
+        console.error('model load failed for', p.id, url, err);
+      }).finally(() => bumpLoading(-1));
+    }
+  }
+}
+
+// ---------------------------------------------------------------------
+// Wiring: load catalog, size-subset, solve, render, verify, controls.
+// ---------------------------------------------------------------------
+let catalog = null;
+let currentSolution = null;
+let animClock = new THREE.Clock();
+let animPlaying = true;
+let animTime = 0;
+
+function runSolve(seed, sizeKey) {
+  const preset = SIZE_PRESETS[sizeKey];
+  const { subset, counts } = selectSubset(catalog, preset.frac, (seed ^ 0x9e3779b9) >>> 0);
+  const sol = solve(seed >>> 0, subset);
+  currentSolution = sol;
+  addZoneRings(sol);
+  zoneGroup.visible = document.getElementById('showZones').checked;
+  renderSolution(sol);
+  const report = verify(sol);
+  window.__layoutSolution = sol;
+  window.__layoutReport = report;
+  window.__sizeCounts = counts;
+
+  const total = sol.interior.length + sol.rides.length + sol.back.length;
+  const measuredCount = [...sol.interior, ...sol.rides, ...sol.back].filter((p) => p.fp.measured).length;
+  const rows = Object.entries(counts).map(([cat, c]) => `<tr><td>${cat}</td><td>${c.picked}</td><td>${c.total}</td></tr>`).join('');
+  const grandPicked = Object.values(counts).reduce((s, c) => s + c.picked, 0);
+  const grandTotal = Object.values(counts).reduce((s, c) => s + c.total, 0);
+  document.getElementById('reportBody').innerHTML = `
+    Seed <code>${seed}</code> · size <strong>${preset.label}</strong> (${Math.round(preset.frac * 100)}% of each category)<br>
+    <table><tr><th>Category</th><th>placed</th><th>in full catalog</th></tr>${rows}<tr><td><strong>Total</strong></td><td><strong>${grandPicked}</strong></td><td><strong>${grandTotal}</strong></td></tr></table>
+    ${total} items placed in this layout (${sol.rides.length} rides ring, ${sol.interior.length} interior, ${sol.back.length} backstage) · ${measuredCount} render as real loaded 3D models, ${total - measuredCount} are wireframe placeholders (no landed GLB yet).<br>
+    Zone checks: <span class="${report.fail ? 'fail' : 'pass'}">${report.pass} pass / ${report.fail} fail</span>
+    · Overlap pairs found: <span class="${report.overlaps ? 'fail' : 'pass'}">${report.overlaps}</span>
+    · Interior radius R<sub>in</sub>=${sol.Rin.toFixed(1)}m, ride ring ${sol.ringInner.toFixed(1)}\u2013${sol.ringOuter.toFixed(1)}m, backstage band ${sol.backInner.toFixed(1)}\u2013${sol.backOuter.toFixed(1)}m.
+    ${report.lines.length ? '<br>' + report.lines.join('<br>') : ''}`;
+
+  // Frame the camera on the whole grounds from an elevated 3/4 angle.
+  const R = sol.backOuter;
+  camera.position.set(R * 0.62, R * 0.52, R * 0.62);
+  controls.target.set(0, 0, 0);
+  controls.minDistance = 10;
+  controls.maxDistance = R * 3;
+  controls.update();
+}
+
+renderer.domElement.addEventListener('pointermove', (e) => {
+  const rect = renderer.domElement.getBoundingClientRect();
+  pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+  pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+  raycaster.setFromCamera(pointer, camera);
+  const hits = raycaster.intersectObjects(itemGroup.children, true);
+  const d = hits.length ? rootDataOf(hits[0].object) : null;
+  if (d) {
+    tip.style.display = 'block';
+    tip.style.left = (e.clientX - stage.getBoundingClientRect().left + 14) + 'px';
+    tip.style.top = (e.clientY - stage.getBoundingClientRect().top + 10) + 'px';
+    const status = d.measured ? (d.loaded ? ' · real 3D model' + (d.hasClip ? ' · animated' : '') + (d.hasLamp ? ' · lit at night' : '') : ' · loading real model…') : ' · placeholder footprint (no model yet)';
+    tip.innerHTML = `<strong>${d.name}</strong><br>${d.category}${status}<br><small>click to open</small>`;
+    renderer.domElement.style.cursor = 'pointer';
+  } else {
+    tip.style.display = 'none';
+    renderer.domElement.style.cursor = 'grab';
+  }
+});
+renderer.domElement.addEventListener('click', (e) => {
+  const rect = renderer.domElement.getBoundingClientRect();
+  pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+  pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+  raycaster.setFromCamera(pointer, camera);
+  const hits = raycaster.intersectObjects(itemGroup.children, true);
+  const d = hits.length ? rootDataOf(hits[0].object) : null;
+  if (d) location.href = d.link;
+});
+
+function animate() {
+  requestAnimationFrame(animate);
+  controls.update();
+  const dt = animClock.getDelta();
+  if (animPlaying) animTime += dt;
+  const night = document.getElementById('night').value / 100;
+  const steady = document.getElementById('steady').checked;
+  for (const b of animatedBindings) b.seek(animTime, night, steady);
+  window.__animTime = animTime;
+  window.__nightFactor = night;
+  renderer.render(scene, camera);
+}
+animate();
+
+fetch('catalog.json').then((r) => r.json()).then((data) => {
+  catalog = data;
+  resize();
+  applyNight(document.getElementById('night').value / 100);
+  const seedInput = document.getElementById('seed');
+  const sizeSelect = document.getElementById('size');
+  runSolve(parseInt(seedInput.value, 10), sizeSelect.value);
+
+  document.getElementById('reroll').onclick = () => {
+    seedInput.value = Math.floor(Math.random() * 1e9);
+    runSolve(parseInt(seedInput.value, 10), sizeSelect.value);
+  };
+  document.getElementById('same').onclick = () => runSolve(parseInt(seedInput.value, 10) || 1, sizeSelect.value);
+  sizeSelect.onchange = () => runSolve(parseInt(seedInput.value, 10) || 1, sizeSelect.value);
+  document.getElementById('showZones').onchange = (e) => { zoneGroup.visible = e.target.checked; };
+  document.getElementById('night').oninput = (e) => applyNight(e.target.value / 100);
+  document.getElementById('playAnim').onclick = (e) => {
+    animPlaying = !animPlaying;
+    e.target.textContent = animPlaying ? '⏸ Pause clips' : '▶ Play clips';
+    e.target.classList.toggle('on', animPlaying);
+  };
+});
+</script>
+</html>
