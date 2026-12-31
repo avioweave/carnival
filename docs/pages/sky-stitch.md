@@ -2,7 +2,7 @@
 
 ![chain swings, Yo-Yo, chair swing](../art/sky-stitch.webp)
 
-**chain swings, Yo-Yo, chair swing** · Rides · [Scene data](../data/sky-stitch.json)
+**chain swings, Yo-Yo, chair swing** · Rides · [Scene data](../data/sky-stitch.json) · [3D model](../viewer.html?model=sky-stitch)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

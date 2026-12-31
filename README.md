@@ -2,7 +2,7 @@
 
 ![AvioWeave Carnival](docs/cover.jpg)
 
-A traveling show from road arrival to the last trailer out. Open **docs/index.html** (or the live GitHub Pages site) to search all 90 entries, select a place on a ride and play or scrub its boarding and exit paths. Choose an illustration to open its field card. All names are provisional nicknames, not final or trademark-cleared. Tickets express relative game value only.
+A traveling show from road arrival to the last trailer out. Open **docs/index.html** (or the live GitHub Pages site) to search all 91 entries, select a place on a ride and play or scrub its boarding and exit paths. Choose an illustration to open its field card. All names are provisional nicknames, not final or trademark-cleared. Tickets express relative game value only.
 
 [Ride index](docs/Rides.md) · [Games](docs/Games.md) · [Food](docs/Food.md) · [Grounds](docs/Grounds.md)
 

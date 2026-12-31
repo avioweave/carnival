@@ -2,7 +2,7 @@
 
 ![Ferris wheel, gondola wheel](../art/wheel.webp)
 
-**Ferris wheel, gondola wheel** · Rides · [Scene data](../data/wheel.json)
+**Ferris wheel, gondola wheel** · Rides · [Scene data](../data/wheel.json) · [3D model: gondola](../viewer.html?model=bobbin-gondola) · [bench alternate](../viewer.html?model=bobbin-bench)
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 

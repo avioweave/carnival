@@ -2707,5 +2707,81 @@
     "strikeMin": 35,
     "setupCrew": 3,
     "strikeCrew": 3
+  },
+  {
+    "id": "grand-bobbin",
+    "name": "Grand Bobbin",
+    "category": "Rides",
+    "alias": "Grand wheel, covered gondola wheel",
+    "mode": "station",
+    "units": 20,
+    "placesPerUnit": 4,
+    "capacity": 80,
+    "tickets": 5,
+    "thrill": 3,
+    "queasiness": 2,
+    "booth": true,
+    "staff": 4,
+    "showKW": 40,
+    "seconds": {
+      "board": 230,
+      "show": 175,
+      "clear": 165
+    },
+    "batchUnits": 2,
+    "groups": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ]
+    ],
+    "restrictionProfile": null,
+    "restraint": "covered cabin door and seated rail",
+    "operatorXZ": [
+      678,
+      329
+    ],
+    "palette": "garnet brass ivory",
+    "site": "Give the structure a full prepared pad with a dedicated carrier route and space for separate loads.",
+    "setupMin": 480,
+    "strikeMin": 300,
+    "setupCrew": 8,
+    "strikeCrew": 7
   }
 ]

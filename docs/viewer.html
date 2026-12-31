@@ -1,0 +1,172 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>AvioWeave Carnival · 3D viewer</title>
+<style>
+*{box-sizing:border-box}
+body{background:#051424;color:#f0f6ff;font:16px/1.58 system-ui;margin:0}
+header,main{max-width:1120px;margin:auto;padding:0 18px}
+header{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding-block:15px}
+header a:first-child{font-weight:800;color:white;text-decoration:none;font-size:20px;margin-right:auto}
+a{color:#61e0ed}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 0}
+select,button,input[type=range]{font:inherit;background:#11314b;border:1px solid #34516b;color:white;border-radius:7px;padding:6px 12px}
+button{cursor:pointer}
+button.on{background:#6ce4d8;color:#051424}
+input[type=range]{flex:1;min-width:160px;padding:0}
+#stage{position:relative;width:100%;aspect-ratio:16/9;background:#07172a;border-radius:12px;overflow:hidden;border:1px solid #1d3b57}
+#stage canvas{display:block;width:100%;height:100%}
+#msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#9fc3dd;pointer-events:none}
+small{color:#9fc3dd}
+.credit{color:#7d99b1;font-size:13px;margin-top:10px}
+</style>
+<header><a href="index.html#home">Avio<span style="color:#34cffc">Weave</span> / Carnival</a><a href="index.html#home">Midway</a></header>
+<main>
+ <h1>3D model viewer</h1>
+ <p><small>These are the baked, compressed glTF exports of the Sky Stitch and Bobbin Wheels rides — the same models used to render the catalog's reference stills. Fictional design assets, not real equipment.</small></p>
+ <div class=bar>
+  <label>Model <select id=model>
+   <option value="sky-stitch">Sky Stitch (chain swing)</option>
+   <option value="bobbin-bench">Bobbin Wheel · bench (24 places)</option>
+   <option value="bobbin-gondola" selected>Bobbin Wheel · gondola (48 places)</option>
+   <option value="grand-bobbin">Grand Bobbin (80 places)</option>
+  </select></label>
+  <button id=playBtn>Pause</button>
+  <input id=scrub type=range min=0 max=1000 value=0>
+  <small id=time>0.0s / 0.0s</small>
+ </div>
+ <div id=stage><div id=msg>Loading…</div></div>
+ <p class=credit>Drag to orbit, scroll to zoom. Models use meshopt-compressed glTF; textures are WebP. <a href="https://threejs.org">three.js</a> renders them locally — nothing is sent to a server.</p>
+</main>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const stage = document.getElementById('stage');
+const msg = document.getElementById('msg');
+const modelSelect = document.getElementById('model');
+const playBtn = document.getElementById('playBtn');
+const scrub = document.getElementById('scrub');
+const timeLabel = document.getElementById('time');
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x07172a);
+const camera = new THREE.PerspectiveCamera(50, 16/9, 0.05, 2000);
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+stage.insertBefore(renderer.domElement, msg);
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x223344, 2.2));
+const dl = new THREE.DirectionalLight(0xffffff, 2.4);
+dl.position.set(6, 12, 6);
+scene.add(dl);
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+
+const dracoLoader = new DRACOLoader();
+dracoLoader.setDecoderPath('./vendor/jsm/libs/draco/gltf/');
+const loader = new GLTFLoader();
+loader.setDRACOLoader(dracoLoader);
+loader.setMeshoptDecoder(MeshoptDecoder);
+
+let current = null; // { root, mixer, action, clip }
+let playing = true;
+let scrubbing = false;
+
+function resize() {
+  const w = stage.clientWidth, h = stage.clientHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+new ResizeObserver(resize).observe(stage);
+resize();
+
+function frameCamera(object) {
+  const box = new THREE.Box3().setFromObject(object);
+  const size = box.getSize(new THREE.Vector3());
+  const center = box.getCenter(new THREE.Vector3());
+  const len = size.length() || 10;
+  camera.position.copy(center).add(new THREE.Vector3(len * 0.6, len * 0.4, len * 0.6));
+  camera.near = len / 100;
+  camera.far = len * 20;
+  camera.updateProjectionMatrix();
+  controls.target.copy(center);
+  controls.update();
+}
+
+function clearScene() {
+  if (current && current.root) scene.remove(current.root);
+  current = null;
+}
+
+function loadModel(id) {
+  clearScene();
+  msg.textContent = 'Loading…';
+  msg.style.display = 'flex';
+  loader.load(`./models/${id}.glb`, (gltf) => {
+    scene.add(gltf.scene);
+    frameCamera(gltf.scene);
+    let mixer = null, action = null, clip = null;
+    if (gltf.animations && gltf.animations.length) {
+      clip = gltf.animations[0];
+      mixer = new THREE.AnimationMixer(gltf.scene);
+      action = mixer.clipAction(clip);
+      action.play();
+      scrub.max = Math.round(clip.duration * 1000);
+    } else {
+      scrub.max = 0;
+    }
+    current = { root: gltf.scene, mixer, action, clip };
+    msg.style.display = 'none';
+  }, undefined, (err) => {
+    msg.textContent = 'Failed to load model: ' + (err && err.message ? err.message : err);
+  });
+}
+
+playBtn.onclick = () => {
+  playing = !playing;
+  playBtn.textContent = playing ? 'Pause' : 'Play';
+};
+
+scrub.addEventListener('pointerdown', () => scrubbing = true);
+scrub.addEventListener('pointerup', () => scrubbing = false);
+scrub.addEventListener('input', () => {
+  if (current && current.mixer) {
+    current.mixer.setTime(scrub.value / 1000);
+  }
+});
+
+modelSelect.onchange = () => {
+  const id = modelSelect.value;
+  history.replaceState(null, '', '?model=' + id);
+  loadModel(id);
+};
+
+const params = new URLSearchParams(location.search);
+const initial = params.get('model');
+if (initial && [...modelSelect.options].some(o => o.value === initial)) {
+  modelSelect.value = initial;
+}
+loadModel(modelSelect.value);
+
+const clock = new THREE.Clock();
+function tick() {
+  requestAnimationFrame(tick);
+  const dt = clock.getDelta();
+  controls.update();
+  if (current && current.mixer) {
+    if (playing && !scrubbing) {
+      current.mixer.update(dt);
+      const t = current.mixer.time % current.clip.duration;
+      scrub.value = Math.round(t * 1000);
+    }
+    const t = (scrub.value / 1000).toFixed(1);
+    timeLabel.textContent = `${t}s / ${current.clip.duration.toFixed(1)}s`;
+  }
+  renderer.render(scene, camera);
+}
+tick();
+</script>
