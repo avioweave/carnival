@@ -56,4 +56,6 @@ Queue at left, claim a free position and start the turn at the play line. At tim
 
 Reserve a serviced pitch with a firm frontage and a separate backstage access strip. On approved grass, draw broad support pads, local ground impressions and a level floor independent of the terrain mesh. On hardstand, add rubber shadows and scuff decals. Ground approval is an external scene flag. If absent, show the transport state. No assumed soil capacity or slope tolerance.
 
+A full 3D model of this game now exists as part of the [Midway Games](midway-games.md) drop — see the [3D viewer](../viewer.html?model=game-hoops).
+
 [Site and power](../SITE.md) · [Evidence and assumptions](../SOURCES.md) · [Back to midway](../../README.md)

@@ -1,0 +1,768 @@
+{
+ "id": "midway-games",
+ "name": "Midway Games",
+ "category": "Games",
+ "alias": "36 carnival game booths, 4 equipment props, 11 prizes",
+ "tickets": null,
+ "staff": 1,
+ "showKW": 1.0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "game-specific (set per booth)",
+ "light": "chasing marquee bulbs, warm perimeter strings and score/segment emissives",
+ "cycleSeconds": 28,
+ "clip": "Midway_round",
+ "mountTypes": [
+  "trailer",
+  "front tent",
+  "four-sided stand",
+  "lift-up"
+ ],
+ "surfaceFamilies": [
+  "oak",
+  "stainless",
+  "canvas",
+  "rubber",
+  "polymer",
+  "enamel",
+  "asphalt (scenery)",
+  "tread plate",
+  "skirt vinyl",
+  "pile (plush)"
+ ],
+ "triangleBudget": {
+  "nearCloseUpTris": 80000,
+  "farAmbientTris": 24000,
+  "note": "No triangle budget existed yet in this repo's docs/tools for the highest-detail tier; established here. Rides/Midway Booth hero props already ship 150k-620k tris uncompressed-count (full detail, single instance). Midway Carts (scattered background props) already ship 21k-58k tris. These 36 games are close-up gameplay focus during actual play (full-view), so the primary 'near' asset keeps full raw detail (98k-276k tris, meshopt+webp compressed for size only). Any near-tier game exceeding the 80k close-up budget also ships a decimated 'far' LOD (gltf-transform simplify) for background/distant placement, targeting ~24k tris to match the existing Midway Carts ambient range."
+ },
+ "games": [
+  {
+   "id": "clown",
+   "title": "Clown Splash",
+   "mount": "trailer",
+   "tickets": 4,
+   "bundle": {
+    "plays": 3,
+    "tickets": 10,
+    "saved": 2
+   },
+   "rule": "Hold the stream on a clown mouth. First light column to the top wins.",
+   "reset": "Drain the catch tray and reset the race lights.",
+   "model": "game-clown",
+   "nearTriangles": 120144,
+   "farModel": "game-clown-far",
+   "farTriangles": 26568
+  },
+  {
+   "id": "rails",
+   "title": "Roll the Ridge",
+   "mount": "front tent",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Push one bowling ball over the hump. It must settle between the two rises.",
+   "reset": "Return the ball to the foot of its lane.",
+   "model": "game-rails",
+   "nearTriangles": 131972,
+   "farModel": "game-rails-far",
+   "farTriangles": 27920
+  },
+  {
+   "id": "horse",
+   "title": "Pick a Pony",
+   "mount": "trailer",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Choose one of six colors before the start. Watch the ponies cross the board.",
+   "reset": "Return the carriages to the starting line.",
+   "model": "game-horse",
+   "nearTriangles": 109526,
+   "farModel": "game-horse-far",
+   "farTriangles": 25510
+  },
+  {
+   "id": "darts",
+   "title": "Balloon Darts",
+   "mount": "trailer",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Three throws at a field of colored balloons. Count pops.",
+   "reset": "Replace burst balloons on the peg board.",
+   "model": "game-darts",
+   "nearTriangles": 203238,
+   "farModel": "game-darts-far",
+   "farTriangles": 27709
+  },
+  {
+   "id": "ducks",
+   "title": "Lucky Ducks",
+   "mount": "C",
+   "tickets": 2,
+   "bundle": {
+    "plays": 3,
+    "tickets": 5,
+    "saved": 1
+   },
+   "rule": "Pick one floating duck. The number underneath selects a prize tier.",
+   "reset": "Mix the ducks back into the current.",
+   "model": "game-ducks",
+   "nearTriangles": 264402,
+   "farModel": "game-ducks-far",
+   "farTriangles": 38917
+  },
+  {
+   "id": "rings",
+   "title": "Bottle Rings",
+   "mount": "C",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Toss five rings. A ring must settle around a bottle neck.",
+   "reset": "Collect loose rings in baskets.",
+   "model": "game-rings",
+   "nearTriangles": 275840,
+   "farModel": "game-rings-far",
+   "farTriangles": 31622
+  },
+  {
+   "id": "hoops",
+   "title": "Hoop Rush",
+   "mount": "trailer",
+   "tickets": 5,
+   "bundle": {
+    "plays": 3,
+    "tickets": 12,
+    "saved": 3
+   },
+   "rule": "Shoot continuously for a timed round. Count baskets at your lane.",
+   "reset": "Return balls down the sloped floor and zero the counters.",
+   "model": "game-hoops",
+   "nearTriangles": 115128,
+   "farModel": "game-hoops-far",
+   "farTriangles": 25730
+  },
+  {
+   "id": "star",
+   "title": "Red Star",
+   "mount": "trailer",
+   "tickets": 5,
+   "bundle": {
+    "plays": 3,
+    "tickets": 12,
+    "saved": 3
+   },
+   "rule": "Clear the printed red star from the target card in one round.",
+   "reset": "Change the paper cards. The model uses display props only.",
+   "model": "game-star",
+   "nearTriangles": 120896,
+   "farModel": "game-star-far",
+   "farTriangles": 26217
+  },
+  {
+   "id": "milk",
+   "title": "Milk Can Toss",
+   "mount": "front tent",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Three softballs. Drop one through a can neck.",
+   "reset": "Retrieve balls from the cans.",
+   "model": "game-milk",
+   "nearTriangles": 178406,
+   "farModel": "game-milk-far",
+   "farTriangles": 26275
+  },
+  {
+   "id": "fish",
+   "title": "Fish Bowl",
+   "mount": "C",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Bounce three ping-pong balls toward little water bowls. Land one inside.",
+   "reset": "Scoop out balls. The prize is a plush fish.",
+   "model": "game-fish",
+   "nearTriangles": 210068,
+   "farModel": "game-fish-far",
+   "farTriangles": 26795
+  },
+  {
+   "id": "dice",
+   "title": "Lucky Dice",
+   "mount": "C",
+   "tickets": 2,
+   "bundle": {
+    "plays": 3,
+    "tickets": 5,
+    "saved": 1
+   },
+   "rule": "Pick a total. Roll two large dice in the felt tray and compare the sum.",
+   "reset": "Return both dice to the player edge.",
+   "model": "game-dice",
+   "nearTriangles": 247040,
+   "farModel": "game-dice-far",
+   "farTriangles": 31691
+  },
+  {
+   "id": "derby",
+   "title": "Rolling Derby",
+   "mount": "trailer",
+   "tickets": 4,
+   "bundle": {
+    "plays": 3,
+    "tickets": 10,
+    "saved": 2
+   },
+   "rule": "Roll balls into scoring holes. Better holes advance your horse farther.",
+   "reset": "Reset the horses and collect the balls.",
+   "model": "game-derby",
+   "nearTriangles": 108614,
+   "farModel": "game-derby-far",
+   "farTriangles": 26320
+  },
+  {
+   "id": "cans",
+   "title": "Tin Can Alley",
+   "mount": "front tent",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Throw three beanbags to clear a pyramid of tins from its shelf.",
+   "reset": "Restack six cans in each lane.",
+   "model": "game-cans",
+   "nearTriangles": 104236,
+   "farModel": "game-cans-far",
+   "farTriangles": 26144
+  },
+  {
+   "id": "bottles",
+   "title": "Bottle Bash",
+   "mount": "front tent",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Use two balls to knock all three milk bottles off their stand.",
+   "reset": "Stand two bottles below one.",
+   "model": "game-bottles",
+   "nearTriangles": 98304,
+   "farModel": "game-bottles-far",
+   "farTriangles": 26790
+  },
+  {
+   "id": "bucket",
+   "title": "Stay In",
+   "mount": "front tent",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Toss two balls into an angled bucket. A ball must stay in.",
+   "reset": "Empty buckets into the return bins.",
+   "model": "game-bucket",
+   "nearTriangles": 122836,
+   "farModel": "game-bucket-far",
+   "farTriangles": 26559
+  },
+  {
+   "id": "wheel",
+   "title": "Prize Wheel",
+   "mount": "front tent",
+   "tickets": 2,
+   "bundle": {
+    "plays": 3,
+    "tickets": 5,
+    "saved": 1
+   },
+   "rule": "Choose a color and spin. Match the sector under the pointer.",
+   "reset": "Read the top pointer before the next spin.",
+   "model": "game-wheel",
+   "nearTriangles": 137108,
+   "farModel": "game-wheel-far",
+   "farTriangles": 27714
+  },
+  {
+   "id": "lobster",
+   "title": "Lobster Launch",
+   "mount": "C",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Tap a paddle to flip a toy lobster into a cooking pot.",
+   "reset": "Retrieve toys and lower paddles.",
+   "model": "game-lobster",
+   "nearTriangles": 246272,
+   "farModel": "game-lobster-far",
+   "farTriangles": 33075
+  },
+  {
+   "id": "bowling",
+   "title": "Five Pin Roll",
+   "mount": "front tent",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Roll two balls down a short lane. Clear the five pins.",
+   "reset": "Stand pins back on their spots.",
+   "model": "game-bowling",
+   "nearTriangles": 115520,
+   "farModel": "game-bowling-far",
+   "farTriangles": 32088
+  },
+  {
+   "id": "gold",
+   "title": "Gold Pan",
+   "mount": "C",
+   "tickets": 2,
+   "bundle": {
+    "plays": 3,
+    "tickets": 5,
+    "saved": 1
+   },
+   "rule": "Choose one colored scoop from the gravel tray. A gold nugget wins.",
+   "reset": "Return the stones to the pans and mix.",
+   "model": "game-gold",
+   "nearTriangles": 235956,
+   "farModel": "game-gold-far",
+   "farTriangles": 36313
+  },
+  {
+   "id": "frog",
+   "title": "Flying Frogs",
+   "mount": "C",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Flip a rubber frog from a paddle onto a floating lily pad.",
+   "reset": "Return frogs to their launching pads.",
+   "model": "game-frog",
+   "nearTriangles": 251596,
+   "farModel": "game-frog-far",
+   "farTriangles": 33592
+  },
+  {
+   "id": "tubes",
+   "title": "Tube Toss",
+   "mount": "C",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Pitch three balls into a honeycomb of upright tubes. Gold pays the top tier.",
+   "reset": "Lift balls from the scoring tubes.",
+   "model": "game-tubes",
+   "nearTriangles": 252976,
+   "farModel": "game-tubes-far",
+   "farTriangles": 32005
+  },
+  {
+   "id": "goblet",
+   "title": "Goblet Pitch",
+   "mount": "C",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Toss three light balls into colored goblets. Color determines the prize.",
+   "reset": "Clear the cups and refill the ball baskets.",
+   "model": "game-goblet",
+   "nearTriangles": 269760,
+   "farModel": "game-goblet-far",
+   "farTriangles": 32474
+  },
+  {
+   "id": "pegs",
+   "title": "Peg Drop",
+   "mount": "trailer",
+   "tickets": 2,
+   "bundle": {
+    "plays": 3,
+    "tickets": 5,
+    "saved": 1
+   },
+   "rule": "Drop a puck down a staggered peg board. Read the bottom slot.",
+   "reset": "Return the pucks to the top.",
+   "model": "game-pegs",
+   "nearTriangles": 115248,
+   "farModel": "game-pegs-far",
+   "farTriangles": 25917
+  },
+  {
+   "id": "mallard",
+   "title": "Duck Gallery",
+   "mount": "trailer",
+   "tickets": 4,
+   "bundle": {
+    "plays": 3,
+    "tickets": 10,
+    "saved": 2
+   },
+   "rule": "Track the moving duck silhouettes and score a knockdown.",
+   "reset": "Raise hinged ducks at the turnaround.",
+   "model": "game-mallard",
+   "nearTriangles": 123068,
+   "farModel": "game-mallard-far",
+   "farTriangles": 31176
+  },
+  {
+   "id": "football",
+   "title": "Touchdown",
+   "mount": "front tent",
+   "tickets": 4,
+   "bundle": {
+    "plays": 3,
+    "tickets": 10,
+    "saved": 2
+   },
+   "rule": "Throw three footballs through suspended target hoops.",
+   "reset": "Collect passes from the backstop.",
+   "model": "game-football",
+   "nearTriangles": 104476,
+   "farModel": "game-football-far",
+   "farTriangles": 25559
+  },
+  {
+   "id": "soccer",
+   "title": "Goal Kick",
+   "mount": "front tent",
+   "tickets": 4,
+   "bundle": {
+    "plays": 3,
+    "tickets": 10,
+    "saved": 2
+   },
+   "rule": "Kick twice from the chalk mark into a corner opening.",
+   "reset": "Return the balls from the goal net.",
+   "model": "game-soccer",
+   "nearTriangles": 116312,
+   "farModel": "game-soccer-far",
+   "farTriangles": 25946
+  },
+  {
+   "id": "baseball",
+   "title": "Strike Zone",
+   "mount": "front tent",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Throw three baseballs into the catchers strike zone.",
+   "reset": "Empty the catcher pockets.",
+   "model": "game-baseball",
+   "nearTriangles": 165090,
+   "farModel": "game-baseball-far",
+   "farTriangles": 25926
+  },
+  {
+   "id": "bank",
+   "title": "Bank Shot",
+   "mount": "front tent",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Bounce one ball off the slanted board and into the waiting basket.",
+   "reset": "Collect rebounds and empty the baskets.",
+   "model": "game-bank",
+   "nearTriangles": 114236,
+   "farModel": "game-bank-far",
+   "farTriangles": 27019
+  },
+  {
+   "id": "blocks",
+   "title": "Blockbuster",
+   "mount": "front tent",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Clear all wooden blocks from the pedestal with two bags.",
+   "reset": "Restack the block wall.",
+   "model": "game-blocks",
+   "nearTriangles": 100932,
+   "farModel": "game-blocks-far",
+   "farTriangles": 25987
+  },
+  {
+   "id": "moles",
+   "title": "Pop Up Patch",
+   "mount": "trailer",
+   "tickets": 4,
+   "bundle": {
+    "plays": 3,
+    "tickets": 10,
+    "saved": 2
+   },
+   "rule": "Tap the rising critters during a timed round. Highest score wins.",
+   "reset": "Lower the targets and replace the soft mallets.",
+   "model": "game-moles",
+   "nearTriangles": 149088,
+   "farModel": "game-moles-far",
+   "farTriangles": 29213
+  },
+  {
+   "id": "roll",
+   "title": "Alley Roll",
+   "mount": "trailer",
+   "tickets": 4,
+   "bundle": {
+    "plays": 3,
+    "tickets": 10,
+    "saved": 2
+   },
+   "rule": "Roll balls up the runway toward nested scoring rings.",
+   "reset": "Read scores and release the returns.",
+   "model": "game-roll",
+   "nearTriangles": 112036,
+   "farModel": "game-roll-far",
+   "farTriangles": 27873
+  },
+  {
+   "id": "pitch",
+   "title": "Plate Pitch",
+   "mount": "C",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Land a token flat on a raised dish without sliding off.",
+   "reset": "Sweep tokens into the change tray.",
+   "model": "game-pitch",
+   "nearTriangles": 257276,
+   "farModel": "game-pitch-far",
+   "farTriangles": 31847
+  },
+  {
+   "id": "poles",
+   "title": "Hoop the Post",
+   "mount": "C",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Toss rope hoops over striped posts. Tall center posts score highest.",
+   "reset": "Return hoops to the pegs.",
+   "model": "game-poles",
+   "nearTriangles": 254912,
+   "farModel": "game-poles-far",
+   "farTriangles": 31780
+  },
+  {
+   "id": "bingo",
+   "title": "Ball Bingo",
+   "mount": "C",
+   "tickets": 3,
+   "bundle": {
+    "plays": 3,
+    "tickets": 8,
+    "saved": 1
+   },
+   "rule": "Roll five balls across a grid of pockets. Complete a line.",
+   "reset": "Empty the grid and return balls.",
+   "model": "game-bingo",
+   "nearTriangles": 253172,
+   "farModel": "game-bingo-far",
+   "farTriangles": 30945
+  },
+  {
+   "id": "pick",
+   "title": "String Pull",
+   "mount": "front tent",
+   "tickets": 2,
+   "bundle": {
+    "plays": 3,
+    "tickets": 5,
+    "saved": 1
+   },
+   "rule": "Select a trailing cord and pull to reveal the attached surprise.",
+   "reset": "Replace the toy and mix the loose ends.",
+   "model": "game-pick",
+   "nearTriangles": 143780,
+   "farModel": "game-pick-far",
+   "farTriangles": 31066
+  },
+  {
+   "id": "ballrace",
+   "title": "Balloon Blast",
+   "mount": "trailer",
+   "tickets": 4,
+   "bundle": {
+    "plays": 3,
+    "tickets": 10,
+    "saved": 2
+   },
+   "rule": "Hold the stream on target to raise a colored balloon. Highest at the bell wins.",
+   "reset": "Reset the lift arms and drain the trough.",
+   "model": "game-ballrace",
+   "nearTriangles": 133572,
+   "farModel": "game-ballrace-far",
+   "farTriangles": 28265
+  }
+ ],
+ "equipment": [
+  {
+   "id": "baseball",
+   "model": "equip-baseball",
+   "triangles": 5610
+  },
+  {
+   "id": "basketball",
+   "model": "equip-basketball",
+   "triangles": 2252
+  },
+  {
+   "id": "football",
+   "model": "equip-football",
+   "triangles": 3940
+  },
+  {
+   "id": "soccer",
+   "model": "equip-soccer",
+   "triangles": 8300
+  }
+ ],
+ "prizes": [
+  {
+   "id": "beach-ball",
+   "model": "prize-beach-ball",
+   "triangles": 1328
+  },
+  {
+   "id": "bear",
+   "model": "prize-bear",
+   "triangles": 2276
+  },
+  {
+   "id": "cat",
+   "model": "prize-cat",
+   "triangles": 2244
+  },
+  {
+   "id": "chain",
+   "model": "prize-chain",
+   "triangles": 852
+  },
+  {
+   "id": "fish",
+   "model": "prize-fish",
+   "triangles": 1832
+  },
+  {
+   "id": "frog",
+   "model": "prize-frog",
+   "triangles": 1652
+  },
+  {
+   "id": "panda",
+   "model": "prize-panda",
+   "triangles": 2692
+  },
+  {
+   "id": "rabbit",
+   "model": "prize-rabbit",
+   "triangles": 2068
+  },
+  {
+   "id": "rack",
+   "model": "prize-rack",
+   "triangles": 5916
+  },
+  {
+   "id": "snake",
+   "model": "prize-snake",
+   "triangles": 2240
+  },
+  {
+   "id": "star",
+   "model": "prize-star",
+   "triangles": 828
+  }
+ ],
+ "setup": [
+  {
+   "start": 0,
+   "end": 6,
+   "action": "Trailer side opens, awning deploys."
+  },
+  {
+   "start": 4,
+   "end": 7,
+   "action": "Marquee sign rises."
+  },
+  {
+   "start": 8,
+   "end": 19,
+   "action": "Main demonstration round."
+  },
+  {
+   "start": 19,
+   "end": 24,
+   "action": "Equipment and pieces return to rest."
+  },
+  {
+   "start": 24,
+   "end": 28,
+   "action": "Trailer closes."
+  }
+ ],
+ "setupMin": 19,
+ "strikeMin": 9,
+ "setupCrew": 2,
+ "strikeCrew": 2,
+ "sources": [
+  "https://www.goodmagic.com/carny/car_a-c.htm",
+  "https://acpentertainment.com/games/midway-game-trailers/",
+  "https://funservicesbayarea.com/carnival-game-instructions/",
+  "https://acpentertainment.com/wp-content/uploads/2023/03/Carnival-Game-Instructions.pdf",
+  "https://www.bobsspaceracers.com/Top-Glo--2-Water-Race-Trailer-Games--10-348855.html"
+ ]
+}
