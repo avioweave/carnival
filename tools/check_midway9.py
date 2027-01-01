@@ -58,9 +58,10 @@ check(P('docs/designs/index.html').exists(), 'designs/index.html missing')
 check(len(list(P('docs/designs').glob('*.webp'))) >= 80, 'designs/ binder missing atlas webps')
 
 # 5. catalog.json grew by exactly the 21 new Grounds ids (121 existing + 21 = 142),
-# plus organ/busker landed later by Midway Organs v13 (142 + 2 = 144).
+# plus organ/busker landed later by Midway Organs v13 (142 + 2 = 144),
+# plus register/bunting components landed by the Lewis-feedback pass (144 + 2 = 146).
 cat = json.loads(P('docs/catalog.json').read_text())
-check(len(cat) == 144, f'expected 144 catalog entries, found {len(cat)}')
+check(len(cat) == 146, f'expected 146 catalog entries, found {len(cat)}')
 cat_ids = {c['id'] for c in cat}
 for cid in new_grounds + ['organ', 'busker']:
     check(cid in cat_ids, f'{cid} missing from catalog.json')
