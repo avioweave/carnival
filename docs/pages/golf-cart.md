@@ -6,7 +6,7 @@
 
 > Fictional game profile. Timings, staffing, loads and controls are authored presets unless a source is explicitly named. Never use these scenes to operate, erect or approve equipment.
 
-The runabout supports Bench, Cargo gate or Rope and independent canopy and trailer settings. The golf cart points toward local -X. Enable tow for a coupled trailer. The wheels on the cart are named groups. Driving, steering and towing dynamics are up to the host application.
+The runabout supports Bench, Cargo gate or Rope and an independent canopy setting. The golf cart points toward local -X. The model carries only the cart itself — couple it to the separate [Utility trailer](utility-trailer.md) at the cart's `Anchor_Tow` point for a towed load; the trailer is its own catalog card and marker, not bundled geometry on this model. The wheels on the cart are named groups. Driving, steering and towing dynamics are up to the host application.
 
 ## Art and service notes
 

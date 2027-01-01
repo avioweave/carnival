@@ -147,3 +147,25 @@ attractions are now un-excluded, catalogued, wired into the viewer and live.
 | [![Connecting game trailer](docs/art/game-trailer.webp)](docs/pages/game-trailer.md)<br>**[Connecting game trailer](docs/pages/game-trailer.md)**<br>Connecting game trailer | [![Town Crier](docs/art/pa-pole.webp)](docs/pages/pa-pole.md)<br>**[Town Crier](docs/pages/pa-pole.md)**<br>pole-mounted public address array | [![Measure Up](docs/art/height-check.webp)](docs/pages/height-check.md)<br>**[Measure Up](docs/pages/height-check.md)**<br>minimum height sign |
 | [![Finishing Touches](docs/art/condiments.webp)](docs/pages/condiments.md)<br>**[Finishing Touches](docs/pages/condiments.md)**<br>condiment station | [![Balloon Bouquet](docs/art/balloon-cart.webp)](docs/pages/balloon-cart.md)<br>**[Balloon Bouquet](docs/pages/balloon-cart.md)**<br>balloon vendor | [![Twist & Tie](docs/art/twist.webp)](docs/pages/twist.md)<br>**[Twist & Tie](docs/pages/twist.md)**<br>balloon artist tent |
 | [![Selvage Serenade](docs/art/organ.webp)](docs/pages/organ.md)<br>**[Selvage Serenade](docs/pages/organ.md)**<br>trailer-mounted band organ | [![Pocket Pleat](docs/art/busker.webp)](docs/pages/busker.md)<br>**[Pocket Pleat](docs/pages/busker.md)**<br>cart-mounted roll organ | |
+
+## Known gaps / follow-ups (from Lewis's review of the Midway v9/v13 drops)
+
+- **Game booths don't yet share a common trailer base.** The 7 game-booth models landed in
+  Midway v9 (Patch Cats, Plush Picker, Splash Stitch, Painted Patch, Hook and Line, Loose Ladder,
+  Bell Pull) are each their own free-standing structure with no chassis at all — no steps, no
+  doors, no wheels, no tow hitch. The separate **[Connecting game trailer](docs/pages/game-trailer.md)**
+  Grounds item (`docs/models/game-trailer.glb`) is the only piece in the repo with that kind of
+  trailer base, and it's a standalone equipment card, not something the game booths build on.
+  Checked both `docs/models/` and the original `/tmp/midway-check/v9-complete/{models,deploy/models}`
+  drop folders for a `game-trailer-base`-style shared-chassis file before concluding this — it
+  doesn't exist anywhere. Making the booths "share the connecting game trailer base that can have
+  steps on either side, adjoining doors, and removable tow hitch" needs a new shared base
+  model/texture authored once and then re-exported per booth (or a rig that mounts each booth's
+  existing game art onto that shared chassis) — this is real new 3D asset work, not a data/material
+  fix, and isn't something to fake without the source art.
+- **Control Thimble (`docs/pages/operator.md`) has no door node.** Its sibling kiosk
+  `docs/models/ticket-single.glb` (Ticket Thimble) has an explicit `ClerkDoor` node for rear staff
+  access; `docs/models/operator.glb` has no door geometry anywhere in its node list — the walls are
+  solid panels with no door cutout. Confirms Lewis's "may be missing a door" read was correct. Fixing
+  this properly needs the booth re-exported with an actual door cutout (matching the `ClerkDoor`
+  convention), not a borrowed door mesh glued onto a solid wall with no opening behind it.

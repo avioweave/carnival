@@ -86,10 +86,19 @@ function measureSubjectPixelBox() {
 // box. Works for every model (not just egg-whisk): descend through any chain
 // of single-child wrapper nodes to the first real branch point, treat each
 // branch child as a candidate "part", pick the part with the most triangles
-// as the main subject, then only union in sibling parts whose box falls
-// within a generous radius of the main part's own box. Far background/prop
-// dressing sharing the same glTF scene (e.g. guy-wire riggers set far out
-// from a ride body) gets excluded without naming any model by id.
+// as the main subject, then grow a connected cluster from it: repeatedly fold
+// in any remaining part whose box intersects the cluster's CURRENT (already-
+// grown) union box, expanded by a margin proportional to the main part's own
+// size, until nothing new merges in. This is a single-linkage / flood-fill
+// merge rather than a single fixed-radius pass from main alone — a part can
+// be far from main's own small box yet still legitimately belong to the
+// subject if it chains in through an intermediate part (e.g. a signpost's
+// pole connects a small squat base to sign arms mounted high up the post;
+// neither the base nor any one arm is close to another arm, but the pole
+// spans the gap). Far background/prop dressing sharing the same glTF scene
+// but never touching the growing cluster (e.g. a parked tow-tractor sitting
+// well clear of a ride body) still gets excluded without naming any model by
+// id — it never has a path of overlapping boxes back to main.
 function computeFrameBox(root) {
   const fullBox = new THREE.Box3().setFromObject(root);
   let node = root;
@@ -114,16 +123,23 @@ function computeFrameBox(root) {
   let main = parts[0];
   for (const p of parts) if (p.tris > main.tris) main = p;
   const mainRadius = Math.max(main.radius, 0.01);
-  const expanded = main.box.clone().expandByScalar(mainRadius * 1.5);
+  const margin = mainRadius * 1.5;
 
-  const frameBox = new THREE.Box3();
-  frameBox.union(main.box);
-  const excluded = [];
-  for (const p of parts) {
-    if (p === main) continue;
-    if (p.box.intersectsBox(expanded)) frameBox.union(p.box);
-    else excluded.push(p.node);
+  const frameBox = main.box.clone();
+  const remaining = parts.filter((p) => p !== main);
+  let changed = true;
+  while (changed) {
+    changed = false;
+    const expanded = frameBox.clone().expandByScalar(margin);
+    for (let i = remaining.length - 1; i >= 0; i--) {
+      if (remaining[i].box.intersectsBox(expanded)) {
+        frameBox.union(remaining[i].box);
+        remaining.splice(i, 1);
+        changed = true;
+      }
+    }
   }
+  const excluded = remaining.map((p) => p.node);
   if (!isFinite(frameBox.min.x)) return { frameBox: fullBox, excluded: [] };
   return { frameBox, excluded };
 }
