@@ -3638,5 +3638,35 @@
     "strikeMin": 20,
     "setupCrew": 1,
     "strikeCrew": 1
+  },
+  {
+    "id": "register",
+    "name": "Order Till",
+    "category": "Grounds",
+    "alias": "point-of-sale till, cash register",
+    "tickets": null,
+    "staff": 0,
+    "showKW": 0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "black ivory",
+    "setupMin": 15,
+    "strikeMin": 10,
+    "setupCrew": 1,
+    "strikeCrew": 1
+  },
+  {
+    "id": "bunting",
+    "name": "Canopy Flag Trim",
+    "category": "Grounds",
+    "alias": "scalloped pennant valance, tent-edge bunting",
+    "tickets": null,
+    "staff": 0,
+    "showKW": 0,
+    "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+    "palette": "teal ivory",
+    "setupMin": 10,
+    "strikeMin": 8,
+    "setupCrew": 1,
+    "strikeCrew": 1
   }
 ]

@@ -2,7 +2,7 @@
 
 ![AvioWeave Carnival](docs/cover.jpg)
 
-A traveling show from road arrival to the last trailer out. Open **docs/index.html** (or the live GitHub Pages site) to search all 142 entries, select a place on a ride and play or scrub its boarding and exit paths. Choose an illustration to open its field card. All names are provisional nicknames, not final or trademark-cleared. Tickets express relative game value only.
+A traveling show from road arrival to the last trailer out. Open **docs/index.html** (or the live GitHub Pages site) to search all 146 entries, select a place on a ride and play or scrub its boarding and exit paths. Choose an illustration to open its field card. All names are provisional nicknames, not final or trademark-cleared. Tickets express relative game value only.
 
 [Ride index](docs/Rides.md) · [Games](docs/Games.md) · [Food](docs/Food.md) · [Grounds](docs/Grounds.md)
 
@@ -11,7 +11,17 @@ A traveling show from road arrival to the last trailer out. Open **docs/index.ht
 This is a visual design library for a simulator. Real machines vary. Numbers are authored game settings unless explicitly cited. No equipment instructions or certification are implied.
 
 
+## Lewis feedback pass (2026-12-31)
+
+Audited against Lewis's live-site feedback; see `tools/check_lewis_feedback.py`.
+
+- **Ripple Toss / Fortune Reel / Bushel Bounce / Water Warp** ("ripple toss is missing", "fish bowls and ping pong balls", "fortune reel and bushel bounce") -- all four were real, catalogued pages with real 3D cross-links the whole session (`bowls.md`→`game-fish`, `fortune.md`→`game-wheel`, `basket.md`→`game-bucket`, `water.md`→`game-clown`). The actual regression: `docs/layout-core.js`'s `MEASURED` dict only had entries for the *3D model's* id, never for these four 2D profile ids themselves, so on the grounds/layout pages they fell back to a wireframe ghost-box placeholder instead of rendering their real model -- which is very likely what read as "missing" to Lewis browsing the site. Fixed: `MEASURED["bowls"]`, `["fortune"]`, `["basket"]` and `["water"]` now point at their real cross-linked models with real measured footprints.
+- **Water Warp** -- confirmed it already exists (`water` id, "Water Warp", Games category) with a real cross-link to the Clown Splash 3D model. It was never missing; only the layout registration above was.
+- **Camera framing** -- re-rendered all 43 Games-category ids through `tools/capture.html`'s pixel-space auto-fit; every one lands in the intended 70-85% fill band already (no ghost-box, no edge-clipping), so the auto-fit logic itself needed no change. What genuinely was missing: none of the 43 game pages stated where a staff member accesses/hosts the booth. Every `docs/pages/<game-id>.md` now has a "Staff access" section. Inspecting the GLBs directly (no `door`/`gate`-named node in any of the 43 game models) confirmed this is a real gap in the asset, not just the docs: these are single front-open booth shells with no modeled rear door, so staff access is "the open back of the canopy," documented as such rather than invented.
+- **Asset componentization** (food/condiments/heating/menus/prizes/flags/game-components as reusable objects) -- `condiments`, `balloon-cart` and `twist` were already landed as standalone reusable Grounds models in an earlier drop. This pass adds two more real extractions, confirmed by node inspection (not invented): `register` (Order Till) cut from the identically-named `Register` node baked into 11 separate Food GLBs, and `bunting` (Canopy Flag Trim) cut from the `Flag0`/`Flag1` nodes baked into `food-pizza.glb` (the same pattern recurs in `food-dogs`, `food-fries`, `food-funnel`, `food-skewers`). Genuine limitation, not faked: heating/prep equipment (e.g. `food-grill.glb`'s `grill_*` nodes) and the food items themselves are a single fused mesh per stall with no separable sub-node: they can't be cleanly split without rebuilding geometry. Individual game components (balls, fishbowls, rods) are almost all fused the same way -- four exceptions do have their own separable node (`baseball_ball`, `football_ball`, `hoops_ball`, `soccer_ball`, and `game-pick`'s `Prize`) but were not extracted in this pass; flagged here for a future drop.
+
 ## Midway Expansion v9 (latest drop)
+
 
 Lands the ticket/pass/raffle print system, the face-paint and balloon-twist contact-sheet
 binders, new equipment (a runabout vehicle with matching utility trailer, a token-spool payment

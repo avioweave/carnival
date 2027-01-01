@@ -1,0 +1,50 @@
+{
+ "id": "register",
+ "name": "Order Till",
+ "alias": "point-of-sale till, cash register",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 0,
+ "showKW": 0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "black ivory",
+ "light": "none; counter accessory",
+ "setup": [
+  {
+   "start": 0,
+   "end": 5,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 5,
+   "end": 10,
+   "action": "Unload and reveal the order till, keypad and display."
+  },
+  {
+   "start": 10,
+   "end": 15,
+   "action": "Set the open state and reveal none; counter accessory."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 2,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 2,
+   "end": 8,
+   "action": "Pack away the order till, keypad and display."
+  },
+  {
+   "start": 8,
+   "end": 10,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 15,
+ "strikeMin": 10,
+ "setupCrew": 1,
+ "strikeCrew": 1
+}

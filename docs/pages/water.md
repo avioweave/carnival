@@ -60,4 +60,8 @@ A full 3D model of this game now exists as part of the [Midway Games](midway-gam
 
 **Variant** · The clown-mouth targets are a reskin, not a different game: a common real-world carnival variant of this exact water-gun-race mechanic swaps the clown-mouth target for a floating duck target instead, racing a colored marker the same way. No duck-targeted 3D model exists yet — this is a documented reskin pattern, not a claim that one has been built.
 
+## Staff access
+
+The host's working position is the space behind the counter, opposite the guest queue line — stock, ticket box and the prize shelf stay on that side, screened from guests between rounds. The landed 3D model for this game is a single front-open booth shell with no separately modeled rear door or gate (confirmed by inspecting the GLB's node graph — there is no `door`/`gate`-named node); staff step in and out through the open back of the canopy rather than through a built feature, so siting this game needs to leave that rear approach clear of other booths, ropes or crowd flow.
+
 [Site and power](../SITE.md) · [Evidence and assumptions](../SOURCES.md) · [Back to midway](../../README.md)

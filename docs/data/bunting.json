@@ -1,0 +1,50 @@
+{
+ "id": "bunting",
+ "name": "Canopy Flag Trim",
+ "alias": "scalloped pennant valance, tent-edge bunting",
+ "category": "Grounds",
+ "tickets": null,
+ "staff": 0,
+ "showKW": 0,
+ "site": "Reserve a serviced pitch with a firm frontage and a separate backstage access strip.",
+ "palette": "teal ivory",
+ "light": "none; counter accessory",
+ "setup": [
+  {
+   "start": 0,
+   "end": 3,
+   "action": "Show the packed load at the reserved pitch."
+  },
+  {
+   "start": 3,
+   "end": 6,
+   "action": "Unload and reveal the scalloped canopy flag trim strips."
+  },
+  {
+   "start": 6,
+   "end": 10,
+   "action": "Set the open state and reveal none; counter accessory."
+  }
+ ],
+ "strike": [
+  {
+   "start": 0,
+   "end": 2,
+   "action": "Stop arrivals and clear the frontage."
+  },
+  {
+   "start": 2,
+   "end": 6,
+   "action": "Pack away the scalloped canopy flag trim strips."
+  },
+  {
+   "start": 6,
+   "end": 8,
+   "action": "Show an empty pitch with only surface marks."
+  }
+ ],
+ "setupMin": 10,
+ "strikeMin": 8,
+ "setupCrew": 1,
+ "strikeCrew": 1
+}

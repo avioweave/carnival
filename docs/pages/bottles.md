@@ -58,4 +58,8 @@ Reserve a serviced pitch with a firm frontage and a separate backstage access st
 
 A full 3D model of this game now exists as part of the [Midway Games](midway-games.md) drop — see the [3D viewer](../viewer.html?model=game-bottles).
 
+## Staff access
+
+The host's working position is the space behind the counter, opposite the guest queue line — stock, ticket box and the prize shelf stay on that side, screened from guests between rounds. The landed 3D model for this game is a single front-open booth shell with no separately modeled rear door or gate (confirmed by inspecting the GLB's node graph — there is no `door`/`gate`-named node); staff step in and out through the open back of the canopy rather than through a built feature, so siting this game needs to leave that rear approach clear of other booths, ropes or crowd flow.
+
 [Site and power](../SITE.md) · [Evidence and assumptions](../SOURCES.md) · [Back to midway](../../README.md)
