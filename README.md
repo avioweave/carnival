@@ -41,13 +41,8 @@ Ladder and Bell Pull), replacing their placeholder illustrations with real rende
   [Measure Up height signage](docs/pages/height-check.md), plus ATMs, PA, ticket kiosk/placard,
   gate/notice signage, connecting game trailer and restock trolley — 21 new Grounds cards in all.
 
-**Excluded from this drop, by Lewis's explicit request — both are portable band-organ attractions
-still in progress (wedge feeders, flywheel, bellows/reservoir mechanism). See the Midway Organs v13
-section below: both are now landed and live.**
-
-A dedicated check (`tools/check_midway9.py`) verified both stayed fully absent from the repo while
-work was still in progress; it now verifies the opposite — that both are present and wired in,
-alongside the existing `tools/check.py` card/path/SVG validator.
+The two portable band organs shipped separately in Midway Organs v13. The checks in
+`tools/check_midway9.py` now verify that both appear in the catalog and viewer.
 
 ### Satin Carousel v9 upgrade
 
@@ -116,6 +111,7 @@ attractions are now un-excluded, catalogued, wired into the viewer and live.
 | [![Parasol Stitch](docs/art/chutes.webp)](docs/pages/chutes.md)<br>**[Parasol Stitch](docs/pages/chutes.md)**<br>paratrooper | [![Eight Ply](docs/art/octopus.webp)](docs/pages/octopus.md)<br>**[Eight Ply](docs/pages/octopus.md)**<br>octopus | [![Double Bobbin](docs/art/double.webp)](docs/pages/double.md)<br>**[Double Bobbin](docs/pages/double.md)**<br>double wheel |
 | [![Sky Spindle](docs/art/tower.webp)](docs/pages/tower.md)<br>**[Sky Spindle](docs/pages/tower.md)**<br>tower swings | [![Cross Stitch](docs/art/hammers.webp)](docs/pages/hammers.md)<br>**[Cross Stitch](docs/pages/hammers.md)**<br>twin hammers | [![Rolling Eyelet](docs/art/rock.webp)](docs/pages/rock.md)<br>**[Rolling Eyelet](docs/pages/rock.md)**<br>rocking cage wheel |
 | [![Continuous Loop](docs/art/ring.webp)](docs/pages/ring.md)<br>**[Continuous Loop](docs/pages/ring.md)**<br>ring coaster | [![Mouse Tail](docs/art/mouse.webp)](docs/pages/mouse.md)<br>**[Mouse Tail](docs/pages/mouse.md)**<br>wild mouse | [![Waterfall Weft](docs/art/flume.webp)](docs/pages/flume.md)<br>**[Waterfall Weft](docs/pages/flume.md)**<br>portable flume |
+| [![Grand Bobbin](docs/art/grand-bobbin.webp)](docs/pages/grand-bobbin.md)<br>**[Grand Bobbin](docs/pages/grand-bobbin.md)**<br>Grand wheel |  |  |
 
 ## Games
 
@@ -127,6 +123,15 @@ attractions are now un-excluded, catalogued, wired into the viewer and live.
 | [![Ripple Toss](docs/art/bowls.webp)](docs/pages/bowls.md)<br>**[Ripple Toss](docs/pages/bowls.md)**<br>fishbowl toss | [![Patch Cats](docs/art/cats.webp)](docs/pages/cats.md)<br>**[Patch Cats](docs/pages/cats.md)**<br>knock down cats | [![Bushel Bounce](docs/art/basket.webp)](docs/pages/basket.md)<br>**[Bushel Bounce](docs/pages/basket.md)**<br>bushel basket toss |
 | [![Splash Stitch](docs/art/dunk.webp)](docs/pages/dunk.md)<br>**[Splash Stitch](docs/pages/dunk.md)**<br>dunk tank | [![Fortune Reel](docs/art/fortune.webp)](docs/pages/fortune.md)<br>**[Fortune Reel](docs/pages/fortune.md)**<br>prize wheel | [![Plush Picker](docs/art/claw.webp)](docs/pages/claw.md)<br>**[Plush Picker](docs/pages/claw.md)**<br>claw crane |
 | [![Mending Mallets](docs/art/moles.webp)](docs/pages/moles.md)<br>**[Mending Mallets](docs/pages/moles.md)**<br>pop-up target game | [![Hook and Line](docs/art/fish.webp)](docs/pages/fish.md)<br>**[Hook and Line](docs/pages/fish.md)**<br>magnetic fishing | [![Painted Patch](docs/art/face.webp)](docs/pages/face.md)<br>**[Painted Patch](docs/pages/face.md)**<br>face painting |
+| [![Roll the Ridge](docs/art/ridge.webp)](docs/pages/ridge.md)<br>**[Roll the Ridge](docs/pages/ridge.md)**<br>bowling hump roll | [![Pick a Pony](docs/art/horse.webp)](docs/pages/horse.md)<br>**[Pick a Pony](docs/pages/horse.md)**<br>pony color race | [![Red Star](docs/art/star.webp)](docs/pages/star.md)<br>**[Red Star](docs/pages/star.md)**<br>clear the red star |
+| [![Milk Can Toss](docs/art/milk.webp)](docs/pages/milk.md)<br>**[Milk Can Toss](docs/pages/milk.md)**<br>ball through the can | [![Lucky Dice](docs/art/dice.webp)](docs/pages/dice.md)<br>**[Lucky Dice](docs/pages/dice.md)**<br>felt tray dice roll | [![Rolling Derby](docs/art/derby.webp)](docs/pages/derby.md)<br>**[Rolling Derby](docs/pages/derby.md)**<br>ball roll horse race |
+| [![Tin Can Alley](docs/art/cans.webp)](docs/pages/cans.md)<br>**[Tin Can Alley](docs/pages/cans.md)**<br>beanbag can toss | [![Lobster Launch](docs/art/lobster.webp)](docs/pages/lobster.md)<br>**[Lobster Launch](docs/pages/lobster.md)**<br>paddle flip lobster | [![Five Pin Roll](docs/art/bowling.webp)](docs/pages/bowling.md)<br>**[Five Pin Roll](docs/pages/bowling.md)**<br>short lane pin roll |
+| [![Gold Pan](docs/art/gold.webp)](docs/pages/gold.md)<br>**[Gold Pan](docs/pages/gold.md)**<br>gravel scoop pick | [![Flying Frogs](docs/art/frog.webp)](docs/pages/frog.md)<br>**[Flying Frogs](docs/pages/frog.md)**<br>paddle flip frog | [![Tube Toss](docs/art/tubes.webp)](docs/pages/tubes.md)<br>**[Tube Toss](docs/pages/tubes.md)**<br>honeycomb ball toss |
+| [![Goblet Pitch](docs/art/goblet.webp)](docs/pages/goblet.md)<br>**[Goblet Pitch](docs/pages/goblet.md)**<br>ball into goblets | [![Peg Drop](docs/art/pegs.webp)](docs/pages/pegs.md)<br>**[Peg Drop](docs/pages/pegs.md)**<br>peg board puck drop | [![Duck Gallery](docs/art/mallard.webp)](docs/pages/mallard.md)<br>**[Duck Gallery](docs/pages/mallard.md)**<br>moving duck shooting gallery |
+| [![Touchdown](docs/art/football.webp)](docs/pages/football.md)<br>**[Touchdown](docs/pages/football.md)**<br>football hoop throw | [![Goal Kick](docs/art/soccer.webp)](docs/pages/soccer.md)<br>**[Goal Kick](docs/pages/soccer.md)**<br>corner goal kick | [![Strike Zone](docs/art/baseball.webp)](docs/pages/baseball.md)<br>**[Strike Zone](docs/pages/baseball.md)**<br>catcher strike throw |
+| [![Bank Shot](docs/art/bank.webp)](docs/pages/bank.md)<br>**[Bank Shot](docs/pages/bank.md)**<br>bank board ball toss | [![Blockbuster](docs/art/blocks.webp)](docs/pages/blocks.md)<br>**[Blockbuster](docs/pages/blocks.md)**<br>pedestal block clear | [![Plate Pitch](docs/art/pitch.webp)](docs/pages/pitch.md)<br>**[Plate Pitch](docs/pages/pitch.md)**<br>token onto raised dish |
+| [![Hoop the Post](docs/art/poles.webp)](docs/pages/poles.md)<br>**[Hoop the Post](docs/pages/poles.md)**<br>rope hoop over posts | [![Ball Bingo](docs/art/bingo.webp)](docs/pages/bingo.md)<br>**[Ball Bingo](docs/pages/bingo.md)**<br>rolling ball bingo grid | [![String Pull](docs/art/pick.webp)](docs/pages/pick.md)<br>**[String Pull](docs/pages/pick.md)**<br>mystery string pull |
+| [![Balloon Blast](docs/art/ballrace.webp)](docs/pages/ballrace.md)<br>**[Balloon Blast](docs/pages/ballrace.md)**<br>water gun balloon race |  |  |
 
 ## Food
 
@@ -138,6 +143,8 @@ attractions are now un-excluded, catalogued, wired into the viewer and live.
 | [![Golden Fringe](docs/art/fries.webp)](docs/pages/fries.md)<br>**[Golden Fringe](docs/pages/fries.md)**<br>fries truck | [![Kettle Knot](docs/art/kettle.webp)](docs/pages/kettle.md)<br>**[Kettle Knot](docs/pages/kettle.md)**<br>kettle corn tent | [![Frost Fringe](docs/art/ice.webp)](docs/pages/ice.md)<br>**[Frost Fringe](docs/pages/ice.md)**<br>shaved ice and slush |
 | [![Smoky Selvage](docs/art/smoke.webp)](docs/pages/smoke.md)<br>**[Smoky Selvage](docs/pages/smoke.md)**<br>barbecue pit trailer | [![Threaded Grill](docs/art/skewers.webp)](docs/pages/skewers.md)<br>**[Threaded Grill](docs/pages/skewers.md)**<br>kebab stand | [![Salt Knot](docs/art/pretzel.webp)](docs/pages/pretzel.md)<br>**[Salt Knot](docs/pages/pretzel.md)**<br>pretzel cart |
 | [![Silk Spool](docs/art/corn.webp)](docs/pages/corn.md)<br>**[Silk Spool](docs/pages/corn.md)**<br>roasted corn booth | [![Velvet Fold](docs/art/ear.webp)](docs/pages/ear.md)<br>**[Velvet Fold](docs/pages/ear.md)**<br>elephant ear trailer | [![Candy Bolt](docs/art/fudge.webp)](docs/pages/fudge.md)<br>**[Candy Bolt](docs/pages/fudge.md)**<br>fudge and caramel corn counter |
+| [![Griddle Seam](docs/art/griddle.webp)](docs/pages/griddle.md)<br>**[Griddle Seam](docs/pages/griddle.md)**<br>hot dog pushcart | [![Copper Spool](docs/art/nuts.webp)](docs/pages/nuts.md)<br>**[Copper Spool](docs/pages/nuts.md)**<br>roasted nuts pushcart | [![Shell Knot](docs/art/peanuts.webp)](docs/pages/peanuts.md)<br>**[Shell Knot](docs/pages/peanuts.md)**<br>boiled peanuts stand |
+| [![Brine Fold](docs/art/barrel.webp)](docs/pages/barrel.md)<br>**[Brine Fold](docs/pages/barrel.md)**<br>dill pickle barrel | [![Dill Loop](docs/art/dill.webp)](docs/pages/dill.md)<br>**[Dill Loop](docs/pages/dill.md)**<br>pickle stand |  |
 
 ## Grounds
 
@@ -156,7 +163,8 @@ attractions are now un-excluded, catalogued, wired into the viewer and live.
 | [![Employees only](docs/art/staff.webp)](docs/pages/staff.md)<br>**[Employees only](docs/pages/staff.md)**<br>Employees only | [![Midway runabout](docs/art/golf-cart.webp)](docs/pages/golf-cart.md)<br>**[Midway runabout](docs/pages/golf-cart.md)**<br>Midway runabout | [![Utility trailer](docs/art/utility-trailer.webp)](docs/pages/utility-trailer.md)<br>**[Utility trailer](docs/pages/utility-trailer.md)**<br>Utility trailer |
 | [![Connecting game trailer](docs/art/game-trailer.webp)](docs/pages/game-trailer.md)<br>**[Connecting game trailer](docs/pages/game-trailer.md)**<br>Connecting game trailer | [![Town Crier](docs/art/pa-pole.webp)](docs/pages/pa-pole.md)<br>**[Town Crier](docs/pages/pa-pole.md)**<br>pole-mounted public address array | [![Measure Up](docs/art/height-check.webp)](docs/pages/height-check.md)<br>**[Measure Up](docs/pages/height-check.md)**<br>minimum height sign |
 | [![Finishing Touches](docs/art/condiments.webp)](docs/pages/condiments.md)<br>**[Finishing Touches](docs/pages/condiments.md)**<br>condiment station | [![Balloon Bouquet](docs/art/balloon-cart.webp)](docs/pages/balloon-cart.md)<br>**[Balloon Bouquet](docs/pages/balloon-cart.md)**<br>balloon vendor | [![Twist & Tie](docs/art/twist.webp)](docs/pages/twist.md)<br>**[Twist & Tie](docs/pages/twist.md)**<br>balloon artist tent |
-| [![Selvage Serenade](docs/art/organ.webp)](docs/pages/organ.md)<br>**[Selvage Serenade](docs/pages/organ.md)**<br>trailer-mounted band organ | [![Pocket Pleat](docs/art/busker.webp)](docs/pages/busker.md)<br>**[Pocket Pleat](docs/pages/busker.md)**<br>cart-mounted roll organ | |
+| [![Selvage Serenade](docs/art/organ.webp)](docs/pages/organ.md)<br>**[Selvage Serenade](docs/pages/organ.md)**<br>trailer-mounted band organ | [![Pocket Pleat](docs/art/busker.webp)](docs/pages/busker.md)<br>**[Pocket Pleat](docs/pages/busker.md)**<br>cart-mounted roll organ | [![Order Till](docs/art/register.webp)](docs/pages/register.md)<br>**[Order Till](docs/pages/register.md)**<br>point-of-sale till |
+| [![Canopy Flag Trim](docs/art/bunting.webp)](docs/pages/bunting.md)<br>**[Canopy Flag Trim](docs/pages/bunting.md)**<br>scalloped pennant valance |  |  |
 
 ## Known gaps / follow-ups (from Lewis's review of the Midway v9/v13 drops)
 

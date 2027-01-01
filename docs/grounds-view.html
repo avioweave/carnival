@@ -36,7 +36,7 @@ small{color:#9fc3dd}
 <header><a href="index.html#home">Avio<span style="color:#34cffc">Weave</span> / Carnival</a><a href="index.html#home">Midway</a><a href="layout.html">Grounds layout</a><a href="grounds-view.html">Grounds view</a><a href="viewer.html">3D viewer</a></header>
 <main>
  <h1>Carnival grounds view: size &amp; time of day</h1>
- <p><small>The same real-midway-lane placement engine as <a href="layout.html">Grounds layout</a> (shared code, <code>layout-core.js</code>, same seed reproduces the same layout on either page), with two added controls: a <strong>carnival-size</strong> preset that changes how many of the catalog's 121 real attractions actually get placed, and a <strong>time of day</strong> slider that dims daylight, lights every Grounds model's trim/task/signal lamps, and plays real 10-second Activity clips (flags, gates, cabin doors, bin lids, generator meter, tank level, workshop awning, prize shutters) plus other models' baked motion clips (rides spin, carts bounce, games animate) via each GLB's own <code>AnimationMixer</code>. Fictional layout generator — not a real site plan.</small></p>
+ <p><small>The same real-midway-lane placement engine as <a href="layout.html">Grounds layout</a> (shared code, <code>layout-core.js</code>, same seed reproduces the same layout on either page), with two added controls: a <strong>carnival-size</strong> preset that changes how many catalog entries appear on the grounds, and a <strong>time of day</strong> slider that dims daylight, lights every Grounds model's trim/task/signal lamps, and plays real 10-second Activity clips (flags, gates, cabin doors, bin lids, generator meter, tank level, workshop awning, prize shutters) plus other models' baked motion clips (rides spin, carts bounce, games animate) via each GLB's own <code>AnimationMixer</code>. Fictional layout generator — not a real site plan.</small></p>
  <div class=bar>
   <label>Seed <input id=seed type=number step=1 value=1></label>
   <label>Carnival size <select id=size>
@@ -79,7 +79,7 @@ import { MEASURED, GROUNDS_BACKSTAGE, modelUrlFor, footprintOf, linkFor, makeRng
 // See layout-core.js's header comment for sourcing.
 
 // ---------------------------------------------------------------------
-// Carnival-size presets: a REAL subset of the 121-id catalog, not a
+// Carnival-size presets: a REAL subset of the catalog, not a
 // visual scale trick. Each preset keeps a fraction of each category
 // (Rides/Games/Food/Grounds independently), chosen by a seeded sample
 // so the same seed+size always keeps the same ids, and "large" keeps

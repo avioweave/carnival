@@ -3,18 +3,14 @@
 // per-page transform, WITHOUT regenerating the whole file (which would require
 // re-deriving routes/paths for every ride and risks clobbering unrelated content).
 const fs = require('fs');
-const { parse } = require('marked');
+const renderPage = require('./render-page.cjs');
 
 const ids = JSON.parse(fs.readFileSync('tools/new-games-data.json', 'utf8')).map(g => g.id);
-const read = p => fs.readFileSync(p, 'utf8');
 
 const newPages = {};
 for (const id of ids) {
   const key = 'pages/' + id;
-  newPages[key] = parse(read('docs/' + key + '.md'))
-    .replaceAll('../', '')
-    .replace(/href="([^"]+)\.md"/g, 'href="#$1"')
-    .replace('href="#README"', 'href="#home"');
+  newPages[key] = renderPage(key);
 }
 
 let html = fs.readFileSync('docs/index.html', 'utf8');

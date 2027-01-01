@@ -4,7 +4,7 @@
 // extending the cat array (these are brand-new catalog ids, not just re-rendered
 // existing pages) without regenerating the whole file.
 const fs = require('fs');
-const { parse } = require('marked');
+const renderPage = require('./render-page.cjs');
 const read = p => fs.readFileSync(p, 'utf8');
 
 const ids = [
@@ -37,10 +37,7 @@ html = html.slice(0, arrEnd - 1) + ',' + newEntries + html.slice(arrEnd - 1);
 const newPages = {};
 for (const id of ids) {
   const key = 'pages/' + id;
-  newPages[key] = parse(read('docs/' + key + '.md'))
-    .replaceAll('../', '')
-    .replace(/href="([^"]+)\.md"/g, 'href="#$1"')
-    .replace('href="#README"', 'href="#home"');
+  newPages[key] = renderPage(key);
 }
 const pagesMarker = 'pages={';
 const pi = html.indexOf(pagesMarker);

@@ -3,8 +3,7 @@
 // `pages={...}` object, since docs/index.html bakes a static HTML snapshot of
 // each markdown page rather than reading it live.
 const fs = require('fs');
-const { parse } = require('marked');
-const read = p => fs.readFileSync(p, 'utf8');
+const renderPage = require('./render-page.cjs');
 
 const ids = process.argv.slice(2);
 if (!ids.length) throw new Error('usage: node update_pages_in_index.cjs <id> [<id> ...]');
@@ -13,10 +12,7 @@ let html = fs.readFileSync('docs/index.html', 'utf8');
 
 for (const id of ids) {
   const key = 'pages/' + id;
-  const html_frag = parse(read('docs/' + key + '.md'))
-    .replaceAll('../', '')
-    .replace(/href="([^"]+)\.md"/g, 'href="#$1"')
-    .replace('href="#README"', 'href="#home"');
+  const html_frag = renderPage(key);
   const needle = JSON.stringify(key) + ':';
   const i = html.indexOf(needle);
   if (i < 0) throw new Error('key not found: ' + key);
