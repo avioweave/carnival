@@ -1,0 +1,7 @@
+{
+  "name":"avioweave-ticket-booth",
+  "private":true,
+  "version":"2.0.0",
+  "scripts":{"build":"node tools/build.cjs","test":"node tools/test.cjs","materials":"node tools/materials.cjs"},
+  "devDependencies":{"sharp":"^0.34.3"}
+}

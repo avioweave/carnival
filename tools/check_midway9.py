@@ -49,7 +49,11 @@ for pid in paper_ids:
     check(f'value="{pid}"' in viewer, f'viewer.html missing option for {pid}')
 
 # 4. Standalone tools present and non-trivial.
-check(P('docs/admissions/index.html').stat().st_size > 50_000, 'admissions/index.html missing or too small')
+# Midway Ticket Booth v2 (see tools/check_ticket_booth_v2.py) restructured
+# the admissions tool from one self-contained index.html into index.html +
+# separate src/*.js + a Midway-Ticket-Booth-v2.html offline bundle, so the
+# >50KB floor now applies to the real bundled entry point instead.
+check(P('docs/admissions/Midway-Ticket-Booth-v2.html').stat().st_size > 50_000, 'admissions tool bundle missing or too small')
 check(P('docs/designs/index.html').exists(), 'designs/index.html missing')
 check(len(list(P('docs/designs').glob('*.webp'))) >= 80, 'designs/ binder missing atlas webps')
 

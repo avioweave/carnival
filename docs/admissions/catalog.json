@@ -1,0 +1,849 @@
+{
+  "unitsPerInch": 300,
+  "entries": [
+    {
+      "id": "midway",
+      "title": "One ticket",
+      "format": "roll",
+      "reverse": "blank",
+      "motif": "carousel",
+      "style": "1996",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/midway.svg",
+      "back": "svg/back/midway.svg"
+    },
+    {
+      "id": "ride",
+      "title": "Ride ticket",
+      "format": "roll",
+      "reverse": "back-a",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/ride.svg",
+      "back": "svg/back/ride.svg"
+    },
+    {
+      "id": "star-ride",
+      "title": "Ride ticket",
+      "format": "roll",
+      "reverse": "back-a",
+      "motif": "wheel",
+      "style": "star",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/star-ride.svg",
+      "back": "svg/back/star-ride.svg"
+    },
+    {
+      "id": "block-ride",
+      "title": "Ride ticket",
+      "format": "roll",
+      "reverse": "back-a",
+      "motif": "wheel",
+      "style": "block",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/block-ride.svg",
+      "back": "svg/back/block-ride.svg"
+    },
+    {
+      "id": "game",
+      "title": "Game ticket",
+      "format": "roll",
+      "reverse": "back-a",
+      "motif": "star",
+      "style": "classic",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/game.svg",
+      "back": "svg/back/game.svg"
+    },
+    {
+      "id": "star-game",
+      "title": "Game ticket",
+      "format": "roll",
+      "reverse": "back-b",
+      "motif": "star",
+      "style": "star",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/star-game.svg",
+      "back": "svg/back/star-game.svg"
+    },
+    {
+      "id": "block-game",
+      "title": "Game ticket",
+      "format": "roll",
+      "reverse": "back-b",
+      "motif": "star",
+      "style": "block",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/block-game.svg",
+      "back": "svg/back/block-game.svg"
+    },
+    {
+      "id": "admit-one",
+      "title": "Admit one",
+      "format": "roll",
+      "reverse": "back-a",
+      "motif": "tent",
+      "style": "classic",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/admit-one.svg",
+      "back": "svg/back/admit-one.svg"
+    },
+    {
+      "id": "star-admit-one",
+      "title": "Admit one",
+      "format": "roll",
+      "reverse": "back-c",
+      "motif": "tent",
+      "style": "star",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/star-admit-one.svg",
+      "back": "svg/back/star-admit-one.svg"
+    },
+    {
+      "id": "block-admit-one",
+      "title": "Admit one",
+      "format": "roll",
+      "reverse": "back-c",
+      "motif": "tent",
+      "style": "block",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/block-admit-one.svg",
+      "back": "svg/back/block-admit-one.svg"
+    },
+    {
+      "id": "carousel",
+      "title": "Ticket",
+      "format": "roll",
+      "reverse": "back-a",
+      "motif": "carousel",
+      "style": "classic",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/carousel.svg",
+      "back": "svg/back/carousel.svg"
+    },
+    {
+      "id": "star-carousel",
+      "title": "Ticket",
+      "format": "roll",
+      "reverse": "back-d",
+      "motif": "carousel",
+      "style": "star",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/star-carousel.svg",
+      "back": "svg/back/star-carousel.svg"
+    },
+    {
+      "id": "block-carousel",
+      "title": "Ticket",
+      "format": "roll",
+      "reverse": "back-d",
+      "motif": "carousel",
+      "style": "block",
+      "width": 600,
+      "height": 300,
+      "stock": "pulp",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/block-carousel.svg",
+      "back": "svg/back/block-carousel.svg"
+    },
+    {
+      "id": "day",
+      "title": "Day pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "swings",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/day.svg",
+      "back": "svg/back/day.svg"
+    },
+    {
+      "id": "star-day",
+      "title": "Day pass",
+      "format": "pass",
+      "reverse": "dates",
+      "motif": "swings",
+      "style": "star",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/star-day.svg",
+      "back": "svg/back/star-day.svg"
+    },
+    {
+      "id": "block-day",
+      "title": "Day pass",
+      "format": "pass",
+      "reverse": "dates",
+      "motif": "swings",
+      "style": "block",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/block-day.svg",
+      "back": "svg/back/block-day.svg"
+    },
+    {
+      "id": "weekend",
+      "title": "Weekend pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/weekend.svg",
+      "back": "svg/back/weekend.svg"
+    },
+    {
+      "id": "star-weekend",
+      "title": "Weekend pass",
+      "format": "pass",
+      "reverse": "punch",
+      "motif": "wheel",
+      "style": "star",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/star-weekend.svg",
+      "back": "svg/back/star-weekend.svg"
+    },
+    {
+      "id": "block-weekend",
+      "title": "Weekend pass",
+      "format": "pass",
+      "reverse": "punch",
+      "motif": "wheel",
+      "style": "block",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/block-weekend.svg",
+      "back": "svg/back/block-weekend.svg"
+    },
+    {
+      "id": "week",
+      "title": "Week pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "coaster",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/week.svg",
+      "back": "svg/back/week.svg"
+    },
+    {
+      "id": "star-week",
+      "title": "Week pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "coaster",
+      "style": "star",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/star-week.svg",
+      "back": "svg/back/star-week.svg"
+    },
+    {
+      "id": "block-week",
+      "title": "Week pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "coaster",
+      "style": "block",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/block-week.svg",
+      "back": "svg/back/block-week.svg"
+    },
+    {
+      "id": "employee",
+      "title": "Employee pass",
+      "format": "pass",
+      "reverse": "blank",
+      "motif": "carousel",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/employee.svg",
+      "back": "svg/back/employee.svg"
+    },
+    {
+      "id": "star-employee",
+      "title": "Employee pass",
+      "format": "pass",
+      "reverse": "staff",
+      "motif": "carousel",
+      "style": "star",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/star-employee.svg",
+      "back": "svg/back/star-employee.svg"
+    },
+    {
+      "id": "block-employee",
+      "title": "Employee pass",
+      "format": "pass",
+      "reverse": "staff",
+      "motif": "carousel",
+      "style": "block",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/block-employee.svg",
+      "back": "svg/back/block-employee.svg"
+    },
+    {
+      "id": "raffle-a",
+      "title": "Raffle",
+      "format": "double",
+      "reverse": "contact",
+      "motif": "star",
+      "style": "classic",
+      "width": 600,
+      "height": 600,
+      "stock": "pulp",
+      "inches": [
+        2,
+        2
+      ],
+      "front": "svg/front/raffle-a.svg",
+      "back": "svg/back/raffle-a.svg"
+    },
+    {
+      "id": "raffle-b",
+      "title": "Prize draw",
+      "format": "double",
+      "reverse": "address",
+      "motif": "tent",
+      "style": "classic",
+      "width": 600,
+      "height": 600,
+      "stock": "pulp",
+      "inches": [
+        2,
+        2
+      ],
+      "front": "svg/front/raffle-b.svg",
+      "back": "svg/back/raffle-b.svg"
+    },
+    {
+      "id": "raffle-c",
+      "title": "Lucky draw",
+      "format": "double",
+      "reverse": "draw",
+      "motif": "balloons",
+      "style": "classic",
+      "width": 600,
+      "height": 600,
+      "stock": "pulp",
+      "inches": [
+        2,
+        2
+      ],
+      "front": "svg/front/raffle-c.svg",
+      "back": "svg/back/raffle-c.svg"
+    },
+    {
+      "id": "raffle-d",
+      "title": "Gift raffle",
+      "format": "double",
+      "reverse": "blank",
+      "motif": "bow",
+      "style": "classic",
+      "width": 600,
+      "height": 600,
+      "stock": "pulp",
+      "inches": [
+        2,
+        2
+      ],
+      "front": "svg/front/raffle-d.svg",
+      "back": "svg/back/raffle-d.svg"
+    },
+    {
+      "id": "fifty-fifty",
+      "title": "50 / 50",
+      "format": "double",
+      "reverse": "contact",
+      "motif": "star",
+      "style": "star",
+      "width": 600,
+      "height": 600,
+      "stock": "pulp",
+      "inches": [
+        2,
+        2
+      ],
+      "front": "svg/front/fifty-fifty.svg",
+      "back": "svg/back/fifty-fifty.svg"
+    },
+    {
+      "id": "coat-check",
+      "title": "Claim check",
+      "format": "double",
+      "reverse": "blank",
+      "motif": "bow",
+      "style": "block",
+      "width": 600,
+      "height": 600,
+      "stock": "pulp",
+      "inches": [
+        2,
+        2
+      ],
+      "front": "svg/front/coat-check.svg",
+      "back": "svg/back/coat-check.svg"
+    },
+    {
+      "id": "ride-book",
+      "title": "Ride coupon",
+      "format": "book",
+      "reverse": "blank",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 1800,
+      "height": 600,
+      "stock": "coupon",
+      "inches": [
+        6,
+        2
+      ],
+      "front": "svg/front/ride-book.svg",
+      "back": "svg/back/ride-book.svg"
+    },
+    {
+      "id": "benefit-book",
+      "title": "Benefit raffle",
+      "format": "book",
+      "reverse": "entry",
+      "motif": "tent",
+      "style": "classic",
+      "width": 1800,
+      "height": 600,
+      "stock": "coupon",
+      "inches": [
+        6,
+        2
+      ],
+      "front": "svg/front/benefit-book.svg",
+      "back": "svg/back/benefit-book.svg"
+    },
+    {
+      "id": "family-sheet",
+      "title": "Ride ticket",
+      "format": "sheet",
+      "reverse": "blank",
+      "motif": "carousel",
+      "style": "star",
+      "width": 600,
+      "height": 300,
+      "stock": "coupon",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/family-sheet.svg",
+      "back": "svg/back/family-sheet.svg"
+    },
+    {
+      "id": "game-sheet",
+      "title": "Game ticket",
+      "format": "sheet",
+      "reverse": "back-d",
+      "motif": "star",
+      "style": "block",
+      "width": 600,
+      "height": 300,
+      "stock": "coupon",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/game-sheet.svg",
+      "back": "svg/back/game-sheet.svg"
+    },
+    {
+      "id": "meal-sheet",
+      "title": "Food coupon",
+      "format": "sheet",
+      "reverse": "back-b",
+      "motif": "tent",
+      "style": "classic",
+      "width": 600,
+      "height": 300,
+      "stock": "coupon",
+      "inches": [
+        2,
+        1
+      ],
+      "front": "svg/front/meal-sheet.svg",
+      "back": "svg/back/meal-sheet.svg"
+    },
+    {
+      "id": "day-child",
+      "title": "Day pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "group": "Child",
+      "period": "day",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/day-child.svg",
+      "back": "svg/back/day-child.svg"
+    },
+    {
+      "id": "day-adult",
+      "title": "Day pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "group": "Adult",
+      "period": "day",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/day-adult.svg",
+      "back": "svg/back/day-adult.svg"
+    },
+    {
+      "id": "day-senior",
+      "title": "Day pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "group": "Senior",
+      "period": "day",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/day-senior.svg",
+      "back": "svg/back/day-senior.svg"
+    },
+    {
+      "id": "band-day",
+      "title": "Day pass",
+      "format": "band",
+      "reverse": "seal",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 3000,
+      "height": 300,
+      "stock": "band",
+      "inches": [
+        10,
+        1
+      ],
+      "front": "svg/front/band-day.svg",
+      "back": "svg/back/band-day.svg"
+    },
+    {
+      "id": "weekend-child",
+      "title": "Weekend pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "group": "Child",
+      "period": "weekend",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/weekend-child.svg",
+      "back": "svg/back/weekend-child.svg"
+    },
+    {
+      "id": "weekend-adult",
+      "title": "Weekend pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "group": "Adult",
+      "period": "weekend",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/weekend-adult.svg",
+      "back": "svg/back/weekend-adult.svg"
+    },
+    {
+      "id": "weekend-senior",
+      "title": "Weekend pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "group": "Senior",
+      "period": "weekend",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/weekend-senior.svg",
+      "back": "svg/back/weekend-senior.svg"
+    },
+    {
+      "id": "band-weekend",
+      "title": "Weekend pass",
+      "format": "band",
+      "reverse": "seal",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 3000,
+      "height": 300,
+      "stock": "band",
+      "inches": [
+        10,
+        1
+      ],
+      "front": "svg/front/band-weekend.svg",
+      "back": "svg/back/band-weekend.svg"
+    },
+    {
+      "id": "week-child",
+      "title": "Week pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "group": "Child",
+      "period": "week",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/week-child.svg",
+      "back": "svg/back/week-child.svg"
+    },
+    {
+      "id": "week-adult",
+      "title": "Week pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "group": "Adult",
+      "period": "week",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/week-adult.svg",
+      "back": "svg/back/week-adult.svg"
+    },
+    {
+      "id": "week-senior",
+      "title": "Week pass",
+      "format": "pass",
+      "reverse": "terms",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 1050,
+      "height": 600,
+      "stock": "card",
+      "group": "Senior",
+      "period": "week",
+      "inches": [
+        3.5,
+        2
+      ],
+      "front": "svg/front/week-senior.svg",
+      "back": "svg/back/week-senior.svg"
+    },
+    {
+      "id": "band-week",
+      "title": "Week pass",
+      "format": "band",
+      "reverse": "seal",
+      "motif": "wheel",
+      "style": "classic",
+      "width": 3000,
+      "height": 300,
+      "stock": "band",
+      "inches": [
+        10,
+        1
+      ],
+      "front": "svg/front/band-week.svg",
+      "back": "svg/back/band-week.svg"
+    }
+  ],
+  "rides": [
+    "carousel",
+    "wheel",
+    "coaster",
+    "swings",
+    "ship",
+    "tower",
+    "spinner",
+    "bumper"
+  ]
+}
